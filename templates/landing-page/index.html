@@ -1,0 +1,557 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Ensures relative paths work at /templates/landing-page without a trailing slash. Safe to remove when hosting at a domain root. -->
+  <script>if(!/\/$|\.html?$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
+  <script>document.documentElement.classList.add('js')</script>
+
+  <title>Launchpad: Plan less, focus more. Ship your best week yet.</title>
+  <meta name="description" content="Launchpad is the habit and focus planner that turns a messy to-do list into a calm, doable week. Join the waitlist for early access on iOS and Android.">
+  <meta name="theme-color" content="#0D0B1E">
+
+  <meta property="og:title" content="Launchpad: Ship your best week yet">
+  <meta property="og:description" content="The habit + focus planner for people with big plans and 24-hour days. Join the waitlist for early access.">
+  <meta property="og:type" content="website">
+  <!-- og:image should be an absolute URL once deployed, e.g. https://launchpadapp.com/images/og-launchpad.jpg -->
+  <meta property="og:image" content="images/og-launchpad.jpg">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230D0B1E'/%3E%3Cpath d='M16 5c4 3 6 7.5 6 12.5L19 21h-6l-3-3.5C10 12.5 12 8 16 5z' fill='%238B7CFF'/%3E%3Ccircle cx='16' cy='13' r='2.2' fill='%230D0B1E'/%3E%3Cpath d='M13.5 23h5l-2.5 5z' fill='%233EE6C4'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Space+Grotesk:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Reusable SVG symbols -->
+  <svg width="0" height="0" class="sr-only" aria-hidden="true" focusable="false">
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z" fill="currentColor"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 2.5c1 3.2 5.5 5.6 5.5 11a5.5 5.5 0 0 1-11 0c0-2.6 1.3-4.3 2.6-5.5.2 1.8 1 3 2.2 3.4C10.8 8.6 11 5.4 12 2.5z" fill="currentColor"/></symbol>
+    <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M12 2c3.6 2.6 5.3 6.6 5.3 11L14.8 16H9.2l-2.5-3C6.7 8.6 8.4 4.6 12 2z" fill="currentColor"/><circle cx="12" cy="9.5" r="1.9" fill="#0D0B1E"/><path d="M10 18h4l-2 4z" fill="#3EE6C4"/></symbol>
+  </svg>
+
+  <header class="site-header" data-header>
+    <div class="site-header__bar">
+      <a class="brand" href="#top" aria-label="Launchpad home">
+        <svg class="brand__mark" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><use href="#i-rocket"/></svg>
+        <span class="brand__name">Launchpad</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span class="nav-toggle__lines" aria-hidden="true"><span></span><span></span></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary" data-nav>
+        <ul class="site-nav__list">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#preview">Preview</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+        <a class="btn btn--small btn--primary site-nav__cta" href="#join">Join the waitlist</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <p class="pill pill--glass reveal"><span class="pill__new">New</span> Launching spring 2027 on iOS &amp; Android</p>
+        <h1 class="hero__title reveal" id="hero-title">Ship your <span class="grad-text">best week</span> yet.</h1>
+        <p class="hero__lead reveal">Launchpad turns a messy to-do list into a calm, doable week. Plan in 90&nbsp;seconds, focus in sprints, and build habits that forgive the occasional Tuesday.</p>
+
+        <form class="waitlist reveal" novalidate data-waitlist>
+          <div class="waitlist__row">
+            <label class="sr-only" for="hero-email">Email address</label>
+            <input class="waitlist__input" id="hero-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@email.com" aria-describedby="hero-email-error hero-email-hint" required>
+            <button class="btn btn--primary waitlist__btn" type="submit">
+              <span class="btn__label">Get early access</span>
+              <span class="btn__spinner" aria-hidden="true"></span>
+            </button>
+          </div>
+          <p class="waitlist__error" id="hero-email-error" aria-live="polite"></p>
+          <p class="waitlist__hint" id="hero-email-hint">No spam. One email when we launch. Maybe two if we get excited.</p>
+          <div class="waitlist__success" tabindex="-1" hidden data-success></div>
+        </form>
+
+        <ul class="stores reveal" aria-label="App stores (coming soon)">
+          <li>
+            <span class="store-badge">
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.2-2.8.9-3.5.9-.8 0-1.9-.8-3.1-.8-1.6 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3.1.7c1.3 0 2.1-1.2 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6s-2.5-1-2.5-3.7zM14.1 5.6c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.8 1 .1 2.1-.5 2.7-1.2z"/></svg>
+              <span><small>Coming soon to the</small>App Store</span>
+            </span>
+          </li>
+          <li>
+            <span class="store-badge">
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="#3EE6C4" d="M4 2.8l10.2 9.2L4 21.2c-.4-.2-.6-.6-.6-1.1V3.9c0-.5.2-.9.6-1.1z"/><path fill="#8B7CFF" d="M17.4 8.9L14.2 12l3.2 3.1 3.6-2c.8-.5.8-1.7 0-2.2z"/><path fill="#F1EFFF" d="M4 2.8c.3-.2.8-.2 1.2 0l12.2 6.1L14.2 12z"/><path fill="#B6ABFF" d="M14.2 12l3.2 3.1-12.2 6.1c-.4.2-.9.2-1.2 0z"/></svg>
+              <span><small>Coming soon on</small>Google Play</span>
+            </span>
+          </li>
+        </ul>
+
+        <!-- Phone mockup: built entirely in HTML/CSS. The habit rows really toggle. -->
+        <div class="hero__stage reveal">
+          <div class="float-chip float-chip--a" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24"><use href="#i-flame"/></svg>
+            <span><b>12-day</b> streak</span>
+          </div>
+          <div class="float-chip float-chip--b" aria-hidden="true">
+            <span class="float-chip__dot"></span>
+            <span>Deep work <b>2h 15m</b> today</span>
+          </div>
+          <div class="float-chip float-chip--c" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24"><use href="#i-check"/></svg>
+            <span>Week planned in <b>84s</b></span>
+          </div>
+
+          <div class="phone" role="group" aria-label="Launchpad app preview: today's habits">
+            <div class="phone__island" aria-hidden="true"></div>
+            <div class="phone__screen">
+              <div class="app-status" aria-hidden="true"><span>9:41</span><span class="app-status__icons"><i></i><i></i><i></i></span></div>
+              <div class="app-head">
+                <div>
+                  <p class="app-head__date">Tuesday, Mar 4</p>
+                  <p class="app-head__hello">Morning, Sam</p>
+                </div>
+                <div class="ring" data-ring style="--p:.6" aria-hidden="true"><span data-ring-label>3/5</span></div>
+              </div>
+
+              <div class="app-focus" aria-hidden="true">
+                <div class="app-focus__top"><span>Focus sprint</span><span class="app-focus__time" data-timer>24:12</span></div>
+                <p class="app-focus__task">Draft launch email</p>
+                <div class="app-focus__bar"><span></span></div>
+              </div>
+
+              <p class="app-label" id="habits-label">Today's habits <span class="app-label__count" data-habit-count>3 of 5 done</span></p>
+              <ul class="habits" aria-labelledby="habits-label">
+                <li><button class="habit" type="button" aria-pressed="true" data-habit><span class="habit__check"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span><span class="habit__name">Morning pages</span><span class="habit__meta">7:00</span></button></li>
+                <li><button class="habit" type="button" aria-pressed="true" data-habit><span class="habit__check"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span><span class="habit__name">Drink 2L water</span><span class="habit__meta">8/8</span></button></li>
+                <li><button class="habit" type="button" aria-pressed="false" data-habit><span class="habit__check"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span><span class="habit__name">20-minute walk</span><span class="habit__meta">12:30</span></button></li>
+                <li><button class="habit" type="button" aria-pressed="true" data-habit><span class="habit__check"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span><span class="habit__name">Read 10 pages</span><span class="habit__meta">Book</span></button></li>
+                <li><button class="habit" type="button" aria-pressed="false" data-habit><span class="habit__check"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span><span class="habit__name">Inbox zero by 5</span><span class="habit__meta">17:00</span></button></li>
+              </ul>
+
+              <div class="app-tabbar" aria-hidden="true">
+                <span class="is-active"></span><span></span><span class="app-tabbar__fab"><svg viewBox="0 0 24 24"><use href="#i-plus"/></svg></span><span></span><span></span>
+              </div>
+            </div>
+          </div>
+          <p class="hero__tryit" aria-hidden="true">
+            <svg width="44" height="28" viewBox="0 0 44 28"><path d="M2 4c10 0 20 4 26 14l-3-1m3 1l1-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            go on, tap a habit
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SOCIAL PROOF ============ -->
+    <section class="proof" aria-labelledby="proof-title">
+      <div class="container">
+        <h2 class="proof__title" id="proof-title">In private beta with 2,300+ planners at</h2>
+        <ul class="logos" aria-label="Companies whose teams are beta testing (fictional)">
+          <li class="logo logo--orbit"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="16" cy="5" r="2.4" fill="currentColor"/></svg>Orbitly</li>
+          <li class="logo logo--north">NORTHWIND</li>
+          <li class="logo logo--pebble"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 12c0-5 4-8 8-8s6 3 6 7-3 6-7 6-7-1-7-5z" fill="currentColor"/></svg>pebble</li>
+          <li class="logo logo--quanta">Quanta<span>/</span>Labs</li>
+          <li class="logo logo--mint"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 15L10 4l7 11z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Mintpeak</li>
+          <li class="logo logo--hello">hello&nbsp;studio</li>
+        </ul>
+        <div class="rating">
+          <span class="rating__stars" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg>
+          </span>
+          <p><strong>4.9 out of 5</strong> from 612 TestFlight reviews <span class="rating__sep" aria-hidden="true">·</span> <strong>87%</strong> still using it after 30 days</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BENTO FEATURES ============ -->
+    <section class="section" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow__num">01</span> Features</p>
+          <h2 class="section-title" id="features-title">Everything your week needs. <span class="muted">Nothing it doesn't.</span></h2>
+        </header>
+
+        <div class="bento">
+          <article class="bento-card bento-card--plan reveal" data-glow>
+            <div class="bento-card__text">
+              <h3>Plan your week in 90 seconds</h3>
+              <p>Brain-dump everything. Launchpad sorts it into realistic days, with buffer time built in, because nobody actually works 9 to 5 straight.</p>
+            </div>
+            <div class="mini-dump" aria-hidden="true">
+              <span class="mini-dump__chip">Pitch deck</span><span class="mini-dump__chip">Dentist Thu</span><span class="mini-dump__chip">Call Mom</span><span class="mini-dump__chip">Gym x3</span><span class="mini-dump__chip">Taxes (ugh)</span>
+              <span class="mini-dump__btn">Plan my week <svg width="14" height="14" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></span>
+            </div>
+            <div class="mini-week" aria-hidden="true">
+              <div class="mini-week__col"><span>M</span><i class="b b--v" style="--h:3"></i><i class="b" style="--h:2"></i><i class="b b--a" style="--h:1"></i></div>
+              <div class="mini-week__col"><span>T</span><i class="b" style="--h:2"></i><i class="b b--v" style="--h:2"></i></div>
+              <div class="mini-week__col"><span>W</span><i class="b b--a" style="--h:1"></i><i class="b b--v" style="--h:3"></i><i class="b" style="--h:1"></i></div>
+              <div class="mini-week__col"><span>T</span><i class="b" style="--h:1"></i><i class="b b--v" style="--h:2"></i><i class="b" style="--h:2"></i></div>
+              <div class="mini-week__col"><span>F</span><i class="b b--v" style="--h:2"></i><i class="b b--a" style="--h:1"></i></div>
+            </div>
+          </article>
+
+          <article class="bento-card bento-card--focus reveal" data-glow>
+            <div class="mini-ring" aria-hidden="true"><span>25:00</span></div>
+            <h3>Focus sprints</h3>
+            <p>Pomodoro, but kinder. Sprints stretch or shrink to how you're actually feeling.</p>
+          </article>
+
+          <article class="bento-card bento-card--streak reveal" data-glow>
+            <span class="pill pill--new">New</span>
+            <div class="mini-streak" aria-hidden="true">
+              <i class="on"></i><i class="on"></i><i class="on"></i><i class="freeze"></i><i class="on"></i><i class="on"></i><i class="today"></i>
+            </div>
+            <h3>Streaks that forgive</h3>
+            <p>Earn freeze days. A sick day shouldn't erase a 40-day streak.</p>
+          </article>
+
+          <article class="bento-card bento-card--sync reveal" data-glow>
+            <span class="pill pill--new">New</span>
+            <h3>Two-way calendar sync</h3>
+            <p>Google, Outlook and iCloud. Meetings land in your plan automatically.</p>
+            <ul class="mini-chips" aria-label="Supported calendars">
+              <li>Google</li><li>Outlook</li><li>iCloud</li>
+            </ul>
+          </article>
+
+          <article class="bento-card bento-card--widget reveal" data-glow>
+            <div class="mini-widget" aria-hidden="true">
+              <span class="mini-widget__k">Up next</span>
+              <span class="mini-widget__v">Design review</span>
+              <span class="mini-widget__t">in 12 min</span>
+            </div>
+            <h3>Widgets &amp; Live Activities</h3>
+            <p>Your next block, right on the lock screen. No unlocking, no doom-scrolling.</p>
+          </article>
+
+          <article class="bento-card bento-card--nudge reveal" data-glow>
+            <div class="bento-card__text">
+              <h3>Nudges, not nagging</h3>
+              <p>Smart reminders that know when you're in a meeting, on a streak, or just need a gentle &ldquo;hey, water?&rdquo;</p>
+            </div>
+            <div class="mini-notes" aria-hidden="true">
+              <div class="mini-note"><svg width="22" height="22" viewBox="0 0 24 24"><use href="#i-rocket"/></svg><span><b>Launchpad</b>Sprint done. Stretch, then sprint 3?</span><em>now</em></div>
+              <div class="mini-note mini-note--back"><svg width="22" height="22" viewBox="0 0 24 24"><use href="#i-flame"/></svg><span><b>Launchpad</b>12 days! Your streak is on fire.</span><em>2m</em></div>
+            </div>
+          </article>
+
+          <article class="bento-card bento-card--review reveal" data-glow>
+            <div class="bento-card__text">
+              <h3>A Sunday review that takes 3 minutes</h3>
+              <p>See what moved the needle, what slipped, and roll the rest forward with one swipe.</p>
+            </div>
+            <svg class="mini-spark" viewBox="0 0 240 80" aria-hidden="true" preserveAspectRatio="none">
+              <defs><linearGradient id="spark-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8B7CFF" stop-opacity=".45"/><stop offset="1" stop-color="#8B7CFF" stop-opacity="0"/></linearGradient></defs>
+              <path d="M0 62 C20 58 30 40 50 44 S80 60 100 40 S140 18 160 30 S200 12 240 8 V80 H0Z" fill="url(#spark-fill)"/>
+              <path class="mini-spark__line" d="M0 62 C20 58 30 40 50 44 S80 60 100 40 S140 18 160 30 S200 12 240 8" fill="none" stroke="#8B7CFF" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="240" cy="8" r="4" fill="#3EE6C4"/>
+            </svg>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="section section--alt" id="how" aria-labelledby="how-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow__num">02</span> How it works</p>
+          <h2 class="section-title" id="how-title">Three steps. Zero productivity guilt.</h2>
+        </header>
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__num" aria-hidden="true">1</span>
+            <h3>Dump it all</h3>
+            <p>Type, paste or talk. Groceries, the big deck, &ldquo;call Mom&rdquo;. Launchpad doesn't judge.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num" aria-hidden="true">2</span>
+            <h3>Hit &ldquo;Plan my week&rdquo;</h3>
+            <p>We balance deadlines, energy and meetings into days you can actually finish.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num" aria-hidden="true">3</span>
+            <h3>Launch, one sprint at a time</h3>
+            <p>Start a focus sprint, check things off, and watch your week fill up with green.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ APP PREVIEW (tabs switch the phone screen) ============ -->
+    <section class="section" id="preview" aria-labelledby="preview-title">
+      <div class="container preview">
+        <div class="preview__copy">
+          <header class="section-head section-head--left reveal">
+            <p class="eyebrow"><span class="eyebrow__num">03</span> Take a peek</p>
+            <h2 class="section-title" id="preview-title">Four screens. One calmer brain.</h2>
+          </header>
+          <div class="ptabs reveal" role="tablist" aria-label="App screens" data-tabs>
+            <button class="ptab" role="tab" id="tab-plan" aria-controls="screen-plan" aria-selected="true" type="button">
+              <span class="ptab__title">Plan</span><span class="ptab__desc">Your day as time blocks, auto-arranged.</span>
+            </button>
+            <button class="ptab" role="tab" id="tab-focus" aria-controls="screen-focus" aria-selected="false" tabindex="-1" type="button">
+              <span class="ptab__title">Focus</span><span class="ptab__desc">A timer, a task, and nothing else.</span>
+            </button>
+            <button class="ptab" role="tab" id="tab-streaks" aria-controls="screen-streaks" aria-selected="false" tabindex="-1" type="button">
+              <span class="ptab__title">Streaks</span><span class="ptab__desc">Every habit, every day, at a glance.</span>
+            </button>
+            <button class="ptab" role="tab" id="tab-review" aria-controls="screen-review" aria-selected="false" tabindex="-1" type="button">
+              <span class="ptab__title">Review</span><span class="ptab__desc">Your week, summed up in one chart.</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="preview__stage reveal">
+          <div class="phone phone--preview">
+            <div class="phone__island" aria-hidden="true"></div>
+            <div class="phone__screen">
+              <div class="app-status" aria-hidden="true"><span>9:41</span><span class="app-status__icons"><i></i><i></i><i></i></span></div>
+
+              <div class="pscreen" role="tabpanel" id="screen-plan" aria-labelledby="tab-plan" tabindex="0">
+                <p class="pscreen__title">Wednesday</p>
+                <p class="pscreen__sub">6 blocks · 2 meetings · 1h buffer</p>
+                <ol class="timeline">
+                  <li style="--c:#8B7CFF"><time>8:30</time><span><b>Morning pages</b>Habit · 15 min</span></li>
+                  <li style="--c:#3EE6C4"><time>9:00</time><span><b>Deep work: Pitch deck</b>Focus · 2 sprints</span></li>
+                  <li style="--c:#F1EFFF"><time>11:00</time><span><b>Stand-up</b>Google Calendar</span></li>
+                  <li style="--c:#8B7CFF"><time>12:30</time><span><b>Walk + lunch</b>Habit · 45 min</span></li>
+                  <li style="--c:#3EE6C4"><time>14:00</time><span><b>Edit podcast notes</b>Focus · 1 sprint</span></li>
+                  <li style="--c:#5E5590"><time>16:00</time><span><b>Buffer</b>For the unexpected</span></li>
+                </ol>
+              </div>
+
+              <div class="pscreen" role="tabpanel" id="screen-focus" aria-labelledby="tab-focus" tabindex="0" hidden>
+                <p class="pscreen__title">Focus sprint</p>
+                <p class="pscreen__sub">Sprint 2 of 4 · Pitch deck</p>
+                <div class="big-ring" aria-hidden="true"><span class="big-ring__time">18:42</span><span class="big-ring__lbl">remaining</span></div>
+                <div class="focus-meta"><span class="chip-sm">Rain sounds</span><span class="chip-sm">Do Not Disturb</span></div>
+                <p class="focus-quote">&ldquo;The secret of getting ahead is getting started.&rdquo;</p>
+              </div>
+
+              <div class="pscreen" role="tabpanel" id="screen-streaks" aria-labelledby="tab-streaks" tabindex="0" hidden>
+                <p class="pscreen__title">Streaks</p>
+                <p class="pscreen__sub">Longest: 41 days · 2 freezes left</p>
+                <div class="heat" data-heat aria-label="Habit heatmap for the last 5 weeks" role="img"></div>
+                <ul class="streak-list">
+                  <li><span>Morning pages</span><b>12d</b></li>
+                  <li><span>Walk</span><b>8d</b></li>
+                  <li><span>Read</span><b>23d</b></li>
+                </ul>
+              </div>
+
+              <div class="pscreen" role="tabpanel" id="screen-review" aria-labelledby="tab-review" tabindex="0" hidden>
+                <p class="pscreen__title">Week 9 review</p>
+                <p class="pscreen__sub">31 of 36 tasks shipped</p>
+                <div class="bars" role="img" aria-label="Focus hours per day: Monday 3, Tuesday 4, Wednesday 2.5, Thursday 5, Friday 3.5">
+                  <span style="--v:.6"><i>M</i></span><span style="--v:.8"><i>T</i></span><span style="--v:.5"><i>W</i></span><span class="top" style="--v:1"><i>T</i></span><span style="--v:.7"><i>F</i></span>
+                </div>
+                <div class="insight"><b>Best day: Thursday.</b> You focus 40% longer before noon. Want to move deep work earlier?</div>
+              </div>
+
+              <div class="app-tabbar" aria-hidden="true">
+                <span class="is-active"></span><span></span><span class="app-tabbar__fab"><svg viewBox="0 0 24 24"><use href="#i-plus"/></svg></span><span></span><span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="section section--alt" aria-labelledby="love-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow__num">04</span> Beta love</p>
+          <h2 class="section-title" id="love-title">Early testers, suspiciously productive.</h2>
+        </header>
+        <div class="quotes">
+          <figure class="quote reveal">
+            <blockquote><p>I used to spend Sunday night planning and Monday morning ignoring the plan. Launchpad fixed both in about two minutes.</p></blockquote>
+            <figcaption><span class="avatar" style="--a:#8B7CFF" aria-hidden="true">PR</span><span><b>Priya R.</b>Product designer</span></figcaption>
+          </figure>
+          <figure class="quote quote--tilt reveal">
+            <blockquote><p>The forgiving streaks are genius. I got the flu, used two freeze days, and my 60-day reading streak survived. I may have cried.</p></blockquote>
+            <figcaption><span class="avatar" style="--a:#3EE6C4" aria-hidden="true">MO</span><span><b>Marcus O.</b>Grad student</span></figcaption>
+          </figure>
+          <figure class="quote reveal">
+            <blockquote><p>Finally a planner that assumes I'm a human and not a machine. The buffer blocks alone gave me my evenings back.</p></blockquote>
+            <figcaption><span class="avatar" style="--a:#F1EFFF" aria-hidden="true">JL</span><span><b>Jess L.</b>Founder, two-person studio</span></figcaption>
+          </figure>
+        </div>
+        <p class="quotes__note">Fictional demo testimonials.</p>
+      </div>
+    </section>
+
+    <!-- ============ PRICING ============ -->
+    <section class="section" id="pricing" aria-labelledby="pricing-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow__num">05</span> Pricing</p>
+          <h2 class="section-title" id="pricing-title">Free to start. Cheaper than one fancy latte a month.</h2>
+        </header>
+
+        <div class="billing reveal">
+          <span class="billing__label" id="lbl-monthly" data-bill-set="monthly">Monthly</span>
+          <button class="switch" type="button" role="switch" aria-checked="false" aria-labelledby="lbl-yearly" data-billing>
+            <span class="switch__thumb" aria-hidden="true"></span>
+          </button>
+          <span class="billing__label" id="lbl-yearly" data-bill-set="yearly">Yearly <span class="pill pill--aqua">2 months free</span></span>
+        </div>
+        <p class="sr-only" aria-live="polite" data-billing-status></p>
+
+        <div class="plans">
+          <article class="plan reveal">
+            <h3 class="plan__name">Free</h3>
+            <p class="plan__pitch">For trying the launch sequence.</p>
+            <p class="plan__price"><span class="plan__cur">$</span><span class="plan__amt" data-price data-monthly="0" data-yearly="0">0</span><span class="plan__per">/mo</span></p>
+            <p class="plan__note" data-note data-monthly="Free forever" data-yearly="Free forever">Free forever</p>
+            <ul class="plan__list">
+              <li>Up to 5 habits</li>
+              <li>Daily planner</li>
+              <li>Focus sprints</li>
+              <li>1 calendar</li>
+            </ul>
+            <a class="btn btn--ghost plan__cta" href="#join">Join the waitlist</a>
+          </article>
+
+          <article class="plan plan--featured reveal">
+            <span class="plan__flag">Most loved</span>
+            <h3 class="plan__name">Pro</h3>
+            <p class="plan__pitch">For people with big plans and 24-hour days.</p>
+            <p class="plan__price"><span class="plan__cur">$</span><span class="plan__amt" data-price data-monthly="6" data-yearly="5">6</span><span class="plan__per">/mo</span></p>
+            <p class="plan__note" data-note data-monthly="Billed monthly" data-yearly="Billed $60 yearly (save $12)">Billed monthly</p>
+            <ul class="plan__list">
+              <li>Unlimited habits &amp; plans</li>
+              <li>Auto-plan my week</li>
+              <li>Streak freezes</li>
+              <li>All calendars, two-way sync</li>
+              <li>Widgets &amp; Live Activities</li>
+            </ul>
+            <a class="btn btn--primary plan__cta" href="#join">Get early access</a>
+          </article>
+
+          <article class="plan reveal">
+            <h3 class="plan__name">Team</h3>
+            <p class="plan__pitch">For small crews shipping together.</p>
+            <p class="plan__price"><span class="plan__cur">$</span><span class="plan__amt" data-price data-monthly="12" data-yearly="10">12</span><span class="plan__per">/user/mo</span></p>
+            <p class="plan__note" data-note data-monthly="Billed monthly, 3+ seats" data-yearly="Billed $120 per user yearly">Billed monthly, 3+ seats</p>
+            <ul class="plan__list">
+              <li>Everything in Pro</li>
+              <li>Shared focus hours</li>
+              <li>Team weekly review</li>
+              <li>Priority support</li>
+            </ul>
+            <a class="btn btn--ghost plan__cta" href="#join">Join the waitlist</a>
+          </article>
+        </div>
+        <p class="plans__fine">Waitlisters get <strong>Pro free for 3 months</strong> at launch. Prices in USD.</p>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section section--alt" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-wrap">
+        <header class="section-head section-head--left reveal">
+          <p class="eyebrow"><span class="eyebrow__num">06</span> FAQ</p>
+          <h2 class="section-title" id="faq-title">Questions, answered before you ask.</h2>
+          <p class="faq-aside">Still curious? Email <a href="mailto:hello@launchpadapp.com">hello@launchpadapp.com</a>. A real human replies, usually before lunch.</p>
+        </header>
+
+        <div class="faq" data-accordion>
+          <div class="faq__item">
+            <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-1" id="faq-1-btn">When does Launchpad launch?<span class="faq__icon" aria-hidden="true"></span></button></h3>
+            <div class="faq__panel" id="faq-1" role="region" aria-labelledby="faq-1-btn"><div class="faq__inner"><p>We're aiming for spring 2027 on iOS and Android. Waitlisters get TestFlight and Play beta invites in batches before then, oldest sign-ups first.</p></div></div>
+          </div>
+          <div class="faq__item">
+            <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-2" id="faq-2-btn">What do I get for joining the waitlist?<span class="faq__icon" aria-hidden="true"></span></button></h3>
+            <div class="faq__panel" id="faq-2" role="region" aria-labelledby="faq-2-btn"><div class="faq__inner"><p>Early beta access, three months of Pro free at launch, and a say in what we build next. Also a very nice welcome email. We worked hard on it.</p></div></div>
+          </div>
+          <div class="faq__item">
+            <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-3" id="faq-3-btn">Is the free plan actually free?<span class="faq__icon" aria-hidden="true"></span></button></h3>
+            <div class="faq__panel" id="faq-3" role="region" aria-labelledby="faq-3-btn"><div class="faq__inner"><p>Yes. No trial timer, no credit card. Five habits, daily planning and focus sprints are free forever. Pro is for when you want the week planned for you.</p></div></div>
+          </div>
+          <div class="faq__item">
+            <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-4" id="faq-4-btn">Does it work with my calendar?<span class="faq__icon" aria-hidden="true"></span></button></h3>
+            <div class="faq__panel" id="faq-4" role="region" aria-labelledby="faq-4-btn"><div class="faq__inner"><p>Launchpad syncs both ways with Google Calendar, Outlook and iCloud. Meetings show up as fixed blocks, and your focus sprints can appear as &ldquo;busy&rdquo; so nobody books over them.</p></div></div>
+          </div>
+          <div class="faq__item">
+            <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-5" id="faq-5-btn">What happens to my data?<span class="faq__icon" aria-hidden="true"></span></button></h3>
+            <div class="faq__panel" id="faq-5" role="region" aria-labelledby="faq-5-btn"><div class="faq__inner"><p>It's yours. Plans are encrypted in transit and at rest, we never sell data, and you can export everything as CSV or delete your account in two taps.</p></div></div>
+          </div>
+          <div class="faq__item">
+            <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-6" id="faq-6-btn">Can I switch between monthly and yearly?<span class="faq__icon" aria-hidden="true"></span></button></h3>
+            <div class="faq__panel" id="faq-6" role="region" aria-labelledby="faq-6-btn"><div class="faq__inner"><p>Anytime. Switch to yearly and we credit whatever's left of your month. Switch back and yearly runs out first. No penalties, no weird fees.</p></div></div>
+          </div>
+          <div class="faq__item">
+            <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-7" id="faq-7-btn">Is there a desktop or web version?<span class="faq__icon" aria-hidden="true"></span></button></h3>
+            <div class="faq__panel" id="faq-7" role="region" aria-labelledby="faq-7-btn"><div class="faq__inner"><p>Phone first, on purpose. A lightweight web planner for Pro and Team is on the roadmap for later in 2027, and waitlisters will see it first.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FINAL CTA ============ -->
+    <section class="cta" id="join" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta__card reveal">
+          <div class="cta__orbit" aria-hidden="true"><span></span><span></span></div>
+          <svg class="cta__rocket" viewBox="0 0 24 24" width="48" height="48" aria-hidden="true"><use href="#i-rocket"/></svg>
+          <h2 class="cta__title" id="cta-title">T-minus one email.</h2>
+          <p class="cta__lead">Join 1,283 planners on the launch list. Early access, 3 months of Pro on us, and zero spam.</p>
+          <form class="waitlist waitlist--cta" novalidate data-waitlist>
+            <div class="waitlist__row">
+              <label class="sr-only" for="cta-email">Email address</label>
+              <input class="waitlist__input" id="cta-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@email.com" aria-describedby="cta-email-error" required>
+              <button class="btn btn--primary waitlist__btn" type="submit">
+                <span class="btn__label">Save my spot</span>
+                <span class="btn__spinner" aria-hidden="true"></span>
+              </button>
+            </div>
+            <p class="waitlist__error" id="cta-email-error" aria-live="polite"></p>
+            <div class="waitlist__success" tabindex="-1" hidden data-success></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a class="brand" href="#top" aria-label="Launchpad, back to top">
+          <svg class="brand__mark" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><use href="#i-rocket"/></svg>
+          <span class="brand__name">Launchpad</span>
+        </a>
+        <p>Made for people with big plans and 24-hour days.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Footer">
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="mailto:hello@launchpadapp.com">hello@launchpadapp.com</a></li>
+        </ul>
+      </nav>
+      <div class="footer__meta">
+        <p>&copy; <span data-year>2026</span> Launchpad Labs, Inc. 404 Orbit Way, Suite 12, Nowhere, CA. (555) 014-2027</p>
+        <p class="footer__status"><span class="footer__dot" aria-hidden="true"></span> All systems go for launch</p>
+        <!-- DEMO CREDIT: remove before handing this template to a client -->
+        <p class="demo-credit">Template by <a href="../../templates.html">Abel Delgadillo</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Ensures relative paths work at /templates/salon without a trailing slash. Safe to remove when hosting at a domain root. -->
+  <script>if(!/\/$|\.html?$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
+  <script>document.documentElement.classList.add("js")</script>
+  <title>Maison Rosé · Hair &amp; Beauty Salon · Beauty, slowly.</title>
+  <meta name="description" content="Maison Rosé is a hair and beauty salon in Belle Harbor. Cuts, hand-painted color, nourishing treatments, nails, brows and lashes, all given the time they deserve. Book your ritual online.">
+  <meta name="theme-color" content="#F6E9E4">
+  <meta property="og:title" content="Maison Rosé · Beauty, slowly.">
+  <meta property="og:description" content="Hair, color, treatments, nails, brows and lashes in a light-filled blush salon. Build your ritual and book online.">
+  <meta property="og:type" content="website">
+  <!-- Replace with an absolute URL (https://your-domain.com/images/hero-pink-waves.jpg) once deployed -->
+  <meta property="og:image" content="images/hero-pink-waves.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M8 62V30a24 24 0 0 1 48 0v32z' fill='%23F6E9E4' stroke='%23B76E79' stroke-width='3'/%3E%3Ctext x='32' y='50' text-anchor='middle' font-family='Georgia,serif' font-size='30' fill='%233B2430'%3ER%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Jost:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Reusable hand-drawn botanical sprig -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="sprig" viewBox="0 0 120 60">
+      <path d="M4 52 C 30 46, 58 34, 116 8" fill="none"/>
+      <path d="M26 46 C 22 36, 28 28, 36 26 C 38 34, 34 42, 26 46Z"/>
+      <path d="M30 46 C 38 52, 48 52, 52 46 C 44 40, 36 42, 30 46Z"/>
+      <path d="M52 37 C 48 26, 56 18, 64 17 C 66 25, 60 33, 52 37Z"/>
+      <path d="M56 37 C 66 42, 76 40, 80 34 C 72 29, 63 31, 56 37Z"/>
+      <path d="M80 24 C 78 15, 86 9, 92 9 C 93 16, 87 22, 80 24Z"/>
+      <path d="M83 25 C 92 28, 100 25, 102 20 C 95 17, 88 19, 83 25Z"/>
+      <circle cx="113" cy="9" r="2.6"/>
+    </symbol>
+    <symbol id="flourish" viewBox="0 0 200 20">
+      <path d="M2 10 H78 M122 10 H198" fill="none"/>
+      <path d="M84 10 C 90 2, 98 2, 100 10 C 102 18, 110 18, 116 10 M100 10 C 96 4, 92 6, 92 10 C 92 14, 96 16, 100 10 C 104 4, 108 6, 108 10 C 108 14, 104 16, 100 10" fill="none"/>
+    </symbol>
+  </svg>
+
+  <header class="site-header" data-header>
+    <div class="site-header__inner">
+      <a class="brand" href="#top" aria-label="Maison Rosé, back to top">
+        <svg class="brand__mark" aria-hidden="true" viewBox="0 0 28 34"><path d="M2 33V14a12 12 0 0 1 24 0v19" fill="none"/><path d="M14 30V16M14 22c-3-1-5-4-5-7 3 0 5 3 5 7zm0-3c3-1 5-4 5-7-3 0-5 3-5 7z"/></svg>
+        <span class="brand__name">Maison Rosé</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span class="nav-toggle__label">Menu</span>
+        <span class="nav-toggle__icon" aria-hidden="true"><span></span><span></span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main" data-nav>
+        <ul>
+          <li><a href="#philosophy">Philosophy</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#team">Stylists</a></li>
+          <li><a href="#looks">Looks</a></li>
+          <li><a href="#visit">Visit</a></li>
+        </ul>
+        <a class="btn btn--rose site-nav__cta" href="#book">Book a ritual</a>
+        <p class="site-nav__note">Mon to Sat · (555) 014-2290</p>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__text">
+        <p class="eyebrow">Hair &amp; beauty salon · Belle Harbor · since 2014</p>
+        <h1 class="hero__title" id="hero-title">Beauty, <em>slowly.</em></h1>
+        <p class="hero__lead">Sink into a velvet chair, let the tea steep, and give yourself an afternoon. We cut, colour and care for you without hurrying a single strand.</p>
+        <div class="hero__actions">
+          <a class="btn btn--plum" href="#book">Book your ritual</a>
+          <a class="link-arrow" href="#services">Browse the menu <span aria-hidden="true">→</span></a>
+        </div>
+        <svg class="hero__sprig" aria-hidden="true"><use href="#sprig"/></svg>
+      </div>
+      <div class="hero__art">
+        <div class="arch-outline" aria-hidden="true"></div>
+        <figure class="arch arch--hero" data-parallax="-0.04">
+          <img src="images/hero-pink-waves.jpg" width="1100" height="1400" alt="A woman with long, softly waved caramel hair seen from behind against a blush pink wall" fetchpriority="high">
+        </figure>
+        <figure class="hero__bloom" data-parallax="0.08">
+          <img src="images/peony-bouquet.jpg" width="700" height="880" alt="A loose bouquet of blush peonies and garden roses" loading="lazy" decoding="async">
+        </figure>
+        <a class="seal" href="#book" aria-label="Book your ritual">
+          <svg viewBox="0 0 120 120" aria-hidden="true">
+            <defs><path id="seal-ring" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs>
+            <text><textPath href="#seal-ring" textLength="272">book your ritual · maison rosé · beauty, slowly ·</textPath></text>
+          </svg>
+          <span class="seal__r" aria-hidden="true">R</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- PHILOSOPHY -->
+    <section class="philosophy" id="philosophy" aria-labelledby="philo-title">
+      <div class="philosophy__art">
+        <figure class="arch arch--tall" data-parallax="-0.03">
+          <img src="images/salon-rose-chairs.jpg" width="900" height="1100" alt="Our sunlit styling room with a dusty rose velvet chair facing a long mirror" loading="lazy" decoding="async">
+        </figure>
+        <figure class="philosophy__inset" data-parallax="0.06">
+          <img src="images/blow-dry-styling.jpg" width="700" height="880" alt="A stylist laughing as she blow-dries a client's bob" loading="lazy" decoding="async">
+        </figure>
+      </div>
+      <div class="philosophy__text">
+        <header class="label reveal">
+          <span class="label__no">Nº 01</span>
+          <h2 class="label__title" id="philo-title">Our philosophy</h2>
+          <span class="label__sub">Eau de patience · 100% unhurried</span>
+        </header>
+        <p class="dropcap reveal">Every appointment at Maison Rosé begins with a conversation, not a cape. We want to know how you wear your hair on a Tuesday, what makes you feel most like yourself, and how much time you'd like to spend on it in the morning. Then we take our time, so you don't have to.</p>
+        <ol class="tenets reveal">
+          <li><span class="tenets__n">i.</span><div><h3>Longer appointments</h3><p>We book fewer guests a day, never two at once, so your hour is truly yours.</p></div></li>
+          <li><span class="tenets__n">ii.</span><div><h3>Gentle formulas</h3><p>Ammonia-free colour, vegan care, and refills for every bottle you take home.</p></div></li>
+          <li><span class="tenets__n">iii.</span><div><h3>Small rituals</h3><p>Rose tea, warm towels and a scalp massage with every wash. Little things, done with love.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services" aria-labelledby="svc-title">
+      <div class="section-head">
+        <header class="label reveal">
+          <span class="label__no">Nº 02</span>
+          <h2 class="label__title" id="svc-title">The menu</h2>
+          <span class="label__sub">Hair · Colour · Rituals · Nails · Brows</span>
+        </header>
+        <p class="section-head__lead reveal">Gather the treatments you're dreaming of. We'll add up your time and an estimate, then carry your selection straight into the booking form.</p>
+      </div>
+
+      <div class="menu">
+        <div class="menu__list">
+          <div class="chips" role="tablist" aria-label="Service categories" data-tabs>
+            <button class="chip" role="tab" id="tab-hair" aria-controls="panel-hair" aria-selected="true">Hair</button>
+            <button class="chip" role="tab" id="tab-color" aria-controls="panel-color" aria-selected="false" tabindex="-1">Color</button>
+            <button class="chip" role="tab" id="tab-treat" aria-controls="panel-treat" aria-selected="false" tabindex="-1">Treatments</button>
+            <button class="chip" role="tab" id="tab-nails" aria-controls="panel-nails" aria-selected="false" tabindex="-1">Nails</button>
+            <button class="chip" role="tab" id="tab-brows" aria-controls="panel-brows" aria-selected="false" tabindex="-1">Brows &amp; Lashes</button>
+          </div>
+
+          <div class="panel" role="tabpanel" id="panel-hair" aria-labelledby="tab-hair" tabindex="0" data-cat="Hair">
+            <ul class="svc-list">
+              <li class="svc" data-id="cut" data-min="60" data-price="85"><div class="svc__row"><h3 class="svc__name">Signature Cut &amp; Blow-dry</h3><span class="svc__dots" aria-hidden="true"></span><p class="svc__price"><small>from</small> $85</p></div><p class="svc__desc">A considered consultation, a precise cut and a glossy finish, with a rose-tea pause in between.</p><div class="svc__meta"><span class="svc__time">60 min</span><button class="add" type="button" aria-pressed="false">Add</button></div></li>
+              <li class="svc" data-id="restyle" data-min="90" data-price="120"><div class="svc__row"><h3 class="svc__name">The Big Change</h3><span class="svc__dots" aria-hidden="true"></span><p class="svc__price"><small>from</small> $120</p></div><p class="svc__desc">For when you're ready for something new. A longer chat, a shape built for your face and a styling lesson.</p><div class="svc__meta"><span class="svc__time">90 min</span><button class="add" type="button" aria-pressed="false">Add</button></div></li>
+              <li class="svc" data-id="blowout" data-min="45" data-price="55"><div class="svc__row"><h3 class="svc__name">Silk Blowout</h3><span class="svc__dots" aria-hidden="true"></span><p class="svc__price"><small>from</small> $55</p></div><p class="svc__desc">Wash, scalp massage and a bouncy, swingy finish that lasts the week.</p><div class="svc__meta"><span class="svc__time">45 min</span><button class="add" type="button" aria-pressed="false">Add</button></div></li>
+              <li class="svc" data-id="updo" data-min="60" data-price="95"><div class="svc__row"><h3 class="svc__name">Occasion Updo</h3><span class="svc__dots" aria-hidden="true"></span><p class="svc__price"><small>from</small> $95</p></div><p class="svc__desc">Soft chignons, romantic braids and undone waves for weddings and evenings out.</p><div class="svc__meta"><span class="svc__time">60 min</span><button class="add" type="button" aria-pressed="false">Add</button></div></li>
+            </ul>
+          </div>
+
+          <div class="panel" role="tabpanel" id="panel-color" aria-labelledby="tab-color" tabindex="0" data-cat="Color" hidden>
+            <ul class="svc-list">
+              <li class="svc" data-id="gloss" data-min="90" data-price="120"><div class="svc__row"><h3 class="svc__name">Single-Process Colour</h3><span class="svc__dots" aria-hidden="true"></span><p class="svc__price"><small>from</small> $120</p></div><p class="svc__desc">All-over, ammonia-free colour for grey blending or a fresh, even tone.</p><div class="svc__meta"><span class="svc__time">90 min</span><button class="add" type="button" aria-pressed="false">Add</button></div></li>
+              <li class="svc" data-id="balayage" data-min="180" data-price="260"><div class="svc__row"><h3 class="svc__name">Hand-Painted Balayage</h3><span class="svc__dots" aria-hidden="true"></span><p class="svc__price"><small>from</small> $260</p></div><p class="svc__desc">Sun-kissed, lived-in brightness painted freehand. Includes toner and blow-dry.</p><div class="svc__meta"><span class="svc__time">3 hr</span><button class="add" type="button" aria-pressed="false">Add</button></div></li>
+              <li class="svc" data-id="highlights" data-min="120" data-price="180"><div class="svc__row"><h3 class="svc__name">Soft Highlights</h3><span class="svc__dots" aria-hidden="true"></span><p class="svc__price"><small>from</small> $180</p></div><p class="svc__desc">Delicate, fine-woven ribbons of light around the face and parting.</p><div class="svc__meta"><span class="svc__time">2 hr</span><button class="add" type="button" aria-pressed="false">Add</button></div></li>
+              <li class="svc" data-id="glaze" data-min="45" data-price="65"><div class="svc__row"><h3 class="svc__name">Toner &amp; Shine Glaze</h3><span class="svc__dots" aria-hidden="true"></span><p class="svc__price"><small>from</small> $65</p></div><p class="svc__desc">Refreshes faded colour and leaves a mirror-like gloss between appointments.</p><div class="svc__meta"><span class="svc__time">45 min</span><button class="add" type="button" aria-pressed="false">Add</button></div></li>
+            </ul>
+          </div>
+
+          <div class="panel" role="tabpanel" id="panel-treat" aria-labelledby="tab-treat" tabindex="0" data-cat="Treatments" hidden>
+            <ul class="svc-list">
+              <li class="svc" data-id="scalp" data-min="30" data-price="45"><div class="svc__row"><h3 class="svc__name">Rosewater Scalp Ritual</h3><span class="svc__dots" aria-hidden="true"></span><p class="svc__price"><small>from</small> $45</p></div><p class="svc__desc">A warm-oil massage, gentle exfoliation and a steamed towel wrap. Bliss.</p><div class="svc__meta"><span class="svc__time">30 min</span><button class="add" type="button" aria-pressed="false">Add</button></div></li>
+              <li class="svc" data-id="bond" data-min="30" data-price="40"><div class="svc__row"><h3 class="svc__name">Bond-Repair Treatment</h3><span class="svc__dots" aria-hidden="true"></span><p class="svc__price"><small>from</small> $40</p></div><p class="svc__desc">Rebuilds hair from within after colour, heat or a long summer.</p><div class="svc__meta"><span class="svc__time">30 min</span><button class="add" type="button" aria-pressed="false">Add</button></div></li>
+              <li class="svc" data-id="headspa" data-min="60" data-price="85"><div class="svc__row"><h3 class="svc__name">The Head Spa</h3><span class="svc__dots" aria-hidden="true"></span><p class="svc__price"><small>from</small> $85</p></div><p class="svc__desc">Our most indulgent hour: double cleanse, mask, pressure-point massage and a silk finish.</p><div class="svc__meta"><span class="svc__time">60 min</span><button class="add" type="button" aria-pressed="false">Add</button></div></li>
+              <li class="svc" data-id="keratin" data-min="150" data-price="280"><div class="svc__row"><h3 class="svc__name">Smoothing Keratin</h3><span class="svc__dots" aria-hidden="true"></span><p class="svc__price"><small>from</small> $280</p></div><p class="svc__desc">Formaldehyde-free smoothing that tames frizz for up to four months.</p><div class="svc__meta"><span class="svc__time">2 hr 30</span><button class="add" type="button" aria-pressed="false">Add</button></div></li>
+            </ul>
+          </div>
+
+          <div class="panel" role="tabpanel" id="panel-nails" aria-labelledby="tab-nails" tabindex="0" data-cat="Nails" hidden>
+            <ul class="svc-list">
+              <li class="svc" data-id="mani" data-min="40" data-price="38"><div class="svc__row"><h3 class="svc__name">Classic Manicure</h3><span class="svc__dots" aria-hidden="true"></span><p class="svc__price"><small>from</small> $38</p></div><p class="svc__desc">Shape, cuticle care, a hand massage and your choice of polish.</p><div class="svc__meta"><span class="svc__time">40 min</span><button class="add" type="button" aria-pressed="false">Add</button></div></li>
+              <li class="svc" data-id="gel" data-min="60" data-price="55"><div class="svc__row"><h3 class="svc__name">Gel Manicure</h3><span class="svc__dots" aria-hidden="true"></span><p class="svc__price"><small>from</small> $55</p></div><p class="svc__desc">Two weeks of chip-free shine in sheer milk, blush or a deep merlot.</p><div class="svc__meta"><span class="svc__time">60 min</span><button class="add" type="button" aria-pressed="false">Add</button></div></li>
+              <li class="svc" data-id="pedi" data-min="60" data-price="65"><div class="svc__row"><h3 class="svc__name">Pedicure Ritual</h3><span class="svc__dots" aria-hidden="true"></span><p class="svc__price"><small>from</small> $65</p></div><p class="svc__desc">A petal soak, sugar scrub and long calf massage, finished with polish.</p><div class="svc__meta"><span class="svc__time">60 min</span><button class="add" type="button" aria-pressed="false">Add</button></div></li>
+              <li class="svc" data-id="art" data-min="20" data-price="15"><div class="svc__row"><h3 class="svc__name">Delicate Nail Art</h3><span class="svc__dots" aria-hidden="true"></span><p class="svc__price"><small>from</small> $15</p></div><p class="svc__desc">Hand-painted florals, fine lines or a little gold leaf, added to any manicure.</p><div class="svc__meta"><span class="svc__time">20 min</span><button class="add" type="button" aria-pressed="false">Add</button></div></li>
+            </ul>
+          </div>
+
+          <div class="panel" role="tabpanel" id="panel-brows" aria-labelledby="tab-brows" tabindex="0" data-cat="Brows &amp; Lashes" hidden>
+            <ul class="svc-list">
+              <li class="svc" data-id="brow" data-min="30" data-price="40"><div class="svc__row"><h3 class="svc__name">Brow Shape &amp; Tint</h3><span class="svc__dots" aria-hidden="true"></span><p class="svc__price"><small>from</small> $40</p></div><p class="svc__desc">Mapped to your features, tidied with wax and thread, then softly tinted.</p><div class="svc__meta"><span class="svc__time">30 min</span><button class="add" type="button" aria-pressed="false">Add</button></div></li>
+              <li class="svc" data-id="lami" data-min="45" data-price="70"><div class="svc__row"><h3 class="svc__name">Brow Lamination</h3><span class="svc__dots" aria-hidden="true"></span><p class="svc__price"><small>from</small> $70</p></div><p class="svc__desc">Brushed-up, feathery brows that hold their shape for six weeks.</p><div class="svc__meta"><span class="svc__time">45 min</span><button class="add" type="button" aria-pressed="false">Add</button></div></li>
+              <li class="svc" data-id="lift" data-min="60" data-price="85"><div class="svc__row"><h3 class="svc__name">Lash Lift &amp; Tint</h3><span class="svc__dots" aria-hidden="true"></span><p class="svc__price"><small>from</small> $85</p></div><p class="svc__desc">Your own lashes, curled and darkened. Wake up looking rested.</p><div class="svc__meta"><span class="svc__time">60 min</span><button class="add" type="button" aria-pressed="false">Add</button></div></li>
+              <li class="svc" data-id="ext" data-min="120" data-price="160"><div class="svc__row"><h3 class="svc__name">Classic Lash Extensions</h3><span class="svc__dots" aria-hidden="true"></span><p class="svc__price"><small>from</small> $160</p></div><p class="svc__desc">One fine lash per natural lash, for a soft, fluttery definition.</p><div class="svc__meta"><span class="svc__time">2 hr</span><button class="add" type="button" aria-pressed="false">Add</button></div></li>
+            </ul>
+          </div>
+        </div>
+
+        <aside class="ritual" id="ritual" aria-labelledby="ritual-title" data-ritual>
+          <div class="ritual__card">
+            <h3 class="ritual__title" id="ritual-title">Your ritual</h3>
+            <div class="ritual__empty" data-ritual-empty>
+              <svg aria-hidden="true"><use href="#sprig"/></svg>
+              <p>Nothing chosen yet. Tap <strong>Add</strong> beside anything that tempts you, and we'll gather it here.</p>
+            </div>
+            <ul class="ritual__items" data-ritual-items></ul>
+            <dl class="ritual__totals">
+              <div><dt>Time</dt><dd data-ritual-time>0 min</dd></div>
+              <div><dt>Estimate</dt><dd data-ritual-total>$0</dd></div>
+            </dl>
+            <div class="ritual__actions">
+              <a class="btn btn--plum btn--block" href="#book" data-ritual-book aria-disabled="true">Book this ritual</a>
+              <button class="ritual__clear" type="button" data-ritual-clear hidden>Clear all</button>
+            </div>
+            <p class="ritual__fine">Prices are starting points. Your stylist confirms the final cost at consultation.</p>
+          </div>
+        </aside>
+        <p class="visually-hidden" aria-live="polite" data-ritual-live></p>
+        <a class="ritual-bar" href="#ritual" data-ritual-bar hidden><span data-ritual-bar-text>1 service</span><span class="ritual-bar__go">Review <span aria-hidden="true">↓</span></span></a>
+      </div>
+    </section>
+
+    <!-- TEAM -->
+    <section class="team" id="team" aria-labelledby="team-title">
+      <div class="section-head">
+        <header class="label reveal">
+          <span class="label__no">Nº 03</span>
+          <h2 class="label__title" id="team-title">The stylists</h2>
+          <span class="label__sub">Four pairs of gentle hands</span>
+        </header>
+      </div>
+      <ul class="team__grid">
+        <li class="stylist reveal">
+          <figure class="arch arch--card"><img src="images/stylist-camille.jpg" width="600" height="760" alt="Camille, smiling, her dark hair in a loose top knot" loading="lazy" decoding="async"></figure>
+          <h3 class="stylist__name">Camille Laurent</h3>
+          <p class="stylist__role">Founder · Creative Director</p>
+          <p class="stylist__quote">"The best haircut is the one you forget about until someone compliments it."</p>
+          <button class="stylist__book" type="button" data-book-stylist="Camille">Book with Camille</button>
+        </li>
+        <li class="stylist reveal">
+          <figure class="arch arch--card"><img src="images/stylist-amara.jpg" width="600" height="760" alt="Amara, with a short natural crop, looking calmly at the camera" loading="lazy" decoding="async"></figure>
+          <h3 class="stylist__name">Amara Okafor</h3>
+          <p class="stylist__role">Curl &amp; Texture Specialist</p>
+          <p class="stylist__quote">"Curls aren't something to tame. They're something to understand."</p>
+          <button class="stylist__book" type="button" data-book-stylist="Amara">Book with Amara</button>
+        </li>
+        <li class="stylist reveal">
+          <figure class="arch arch--card"><img src="images/stylist-elodie.jpg" width="600" height="760" alt="Élodie, with a glossy auburn bob, resting her hand against her cheek" loading="lazy" decoding="async"></figure>
+          <h3 class="stylist__name">Élodie March</h3>
+          <p class="stylist__role">Senior Colourist</p>
+          <p class="stylist__quote">"I paint colour the way the sun would, if it had a little more patience."</p>
+          <button class="stylist__book" type="button" data-book-stylist="Élodie">Book with Élodie</button>
+        </li>
+        <li class="stylist reveal">
+          <figure class="arch arch--card"><img src="images/stylist-noor.jpg" width="600" height="760" alt="Noor, with dark tousled hair and a denim jacket, against a pink wall" loading="lazy" decoding="async"></figure>
+          <h3 class="stylist__name">Noor Haddad</h3>
+          <p class="stylist__role">Brows, Lashes &amp; Nails</p>
+          <p class="stylist__quote">"Small details change a whole face. I live for the tiny things."</p>
+          <button class="stylist__book" type="button" data-book-stylist="Noor">Book with Noor</button>
+        </li>
+      </ul>
+    </section>
+
+    <!-- LOOKS -->
+    <section class="looks" id="looks" aria-labelledby="looks-title">
+      <div class="section-head">
+        <header class="label reveal">
+          <span class="label__no">Nº 04</span>
+          <h2 class="label__title" id="looks-title">Recent looks</h2>
+          <span class="label__sub">From our chairs, this season</span>
+        </header>
+      </div>
+      <ul class="looks__grid" data-gallery>
+        <li class="look look--a reveal"><button type="button" class="look__btn" data-caption="Undone waves · by Camille"><img src="images/look-soft-curls.jpg" width="800" height="1000" alt="Long honey-blonde hair in loose, undone waves" loading="lazy" decoding="async"><span class="look__cap">Undone waves</span></button></li>
+        <li class="look look--b reveal"><button type="button" class="look__btn" data-caption="Defined natural volume · by Amara"><img src="images/look-natural-volume.jpg" width="800" height="1000" alt="Full, defined natural curls framing a woman's face against a pink backdrop" loading="lazy" decoding="async"><span class="look__cap">Natural volume</span></button></li>
+        <li class="look look--c reveal"><button type="button" class="look__btn" data-caption="Silver lilac melt · by Élodie"><img src="images/look-lavender.jpg" width="800" height="1000" alt="Long hair coloured a soft silver lilac, in mermaid waves" loading="lazy" decoding="async"><span class="look__cap">Lilac melt</span></button></li>
+        <li class="look look--d reveal"><button type="button" class="look__btn" data-caption="Milk &amp; mauve gel set · by Noor"><img src="images/look-nails.jpg" width="800" height="1000" alt="A hand with almond nails painted milky white, lilac and silver glitter, resting on cream knit" loading="lazy" decoding="async"><span class="look__cap">Milk &amp; mauve</span></button></li>
+        <li class="look look--e reveal"><button type="button" class="look__btn" data-caption="Classic lash set · by Noor"><img src="images/look-lashes.jpg" width="800" height="1000" alt="Close-up of a lash artist applying classic extensions with fine tweezers" loading="lazy" decoding="async"><span class="look__cap">Classic lashes</span></button></li>
+        <li class="look look--f reveal"><button type="button" class="look__btn" data-caption="Bouncy round-brush blowout · by Camille"><img src="images/look-blowout.jpg" width="800" height="1000" alt="A stylist using a round brush and dryer to give a client a bouncy blowout" loading="lazy" decoding="async"><span class="look__cap">The bouncy blowout</span></button></li>
+        <li class="look look--g reveal"><button type="button" class="look__btn" data-caption="Rose-gold evening glow · by Noor"><img src="images/look-makeup.jpg" width="800" height="1000" alt="A woman with winged liner and rosy lips having lip colour applied" loading="lazy" decoding="async"><span class="look__cap">Evening glow</span></button></li>
+        <li class="look look--h reveal"><button type="button" class="look__btn" data-caption="The Head Spa ritual"><img src="images/ritual-wash.jpg" width="800" height="1000" alt="A client relaxing at the basin while her hair is rinsed during a head spa" loading="lazy" decoding="async"><span class="look__cap">The Head Spa</span></button></li>
+      </ul>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="words" aria-labelledby="words-title">
+      <svg class="words__flourish" aria-hidden="true"><use href="#flourish"/></svg>
+      <h2 class="words__title" id="words-title">Kind <em>words</em></h2>
+      <ul class="words__list">
+        <li class="reveal"><blockquote><p>I came in for a trim and left feeling like I'd been on holiday. The scalp ritual should be prescribed by doctors.</p></blockquote><p class="words__who">Hannah R. <span>Head Spa &amp; Blowout</span></p></li>
+        <li class="reveal"><blockquote><p>Élodie listened to every "not too warm, not too ashy" and somehow found the exact colour I had in my head.</p></blockquote><p class="words__who">Priya S. <span>Balayage</span></p></li>
+        <li class="reveal"><blockquote><p>Amara is the first stylist who has ever cut my curls dry. I finally understand my own hair. Thank you!</p></blockquote><p class="words__who">Jasmine T. <span>Curl cut</span></p></li>
+      </ul>
+      <p class="words__note">Demo testimonials for illustration.</p>
+    </section>
+
+    <!-- BOOKING -->
+    <section class="book" id="book" aria-labelledby="book-title">
+      <div class="book__intro">
+        <header class="label label--left reveal">
+          <span class="label__no">Nº 05</span>
+          <h2 class="label__title" id="book-title">Book a ritual</h2>
+          <span class="label__sub">We'll confirm within a day</span>
+        </header>
+        <p class="reveal">Tell us what you'd love and when suits you. We'll reply with a confirmed time, usually the same afternoon. New guests: please arrive ten minutes early for tea.</p>
+        <svg class="book__sprig" aria-hidden="true"><use href="#sprig"/></svg>
+      </div>
+
+      <div class="book__card">
+        <form class="form" novalidate data-form>
+          <div class="field">
+            <label for="bk-name">Your name</label>
+            <input id="bk-name" name="name" type="text" autocomplete="name" required aria-describedby="bk-name-err">
+            <p class="field__err" id="bk-name-err"></p>
+          </div>
+          <div class="form__pair">
+            <div class="field">
+              <label for="bk-email">Email</label>
+              <input id="bk-email" name="email" type="email" autocomplete="email" required aria-describedby="bk-email-err">
+              <p class="field__err" id="bk-email-err"></p>
+            </div>
+            <div class="field">
+              <label for="bk-phone">Phone</label>
+              <input id="bk-phone" name="phone" type="tel" autocomplete="tel" required aria-describedby="bk-phone-err" placeholder="(555) 000-0000">
+              <p class="field__err" id="bk-phone-err"></p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="bk-services-add">Services</label>
+            <ul class="picked" data-picked aria-label="Selected services"></ul>
+            <select id="bk-services-add" aria-describedby="bk-services-hint bk-services-err" data-svc-select>
+              <option value="">Add a service…</option>
+            </select>
+            <input type="hidden" name="services" data-svc-hidden>
+            <p class="field__hint" id="bk-services-hint">Pre-filled from your ritual. Add or remove anything.</p>
+            <p class="field__err" id="bk-services-err"></p>
+          </div>
+
+          <div class="form__pair">
+            <div class="field">
+              <label for="bk-stylist">Preferred stylist</label>
+              <select id="bk-stylist" name="stylist">
+                <option>No preference</option>
+                <option>Camille</option>
+                <option>Amara</option>
+                <option>Élodie</option>
+                <option>Noor</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="bk-date">Preferred date</label>
+              <input id="bk-date" name="date" type="date" required aria-describedby="bk-date-hint bk-date-err">
+              <p class="field__hint" id="bk-date-hint">We rest on Sundays.</p>
+              <p class="field__err" id="bk-date-err"></p>
+            </div>
+          </div>
+
+          <fieldset class="field seg-field" aria-describedby="bk-time-err">
+            <legend>Time of day</legend>
+            <div class="seg">
+              <input type="radio" id="bk-t1" name="time" value="Morning" checked><label for="bk-t1">Morning <small>9 – 12</small></label>
+              <input type="radio" id="bk-t2" name="time" value="Afternoon"><label for="bk-t2">Afternoon <small>12 – 4</small></label>
+              <input type="radio" id="bk-t3" name="time" value="Evening"><label for="bk-t3">Evening <small>4 – 8</small></label>
+              <span class="seg__pill" aria-hidden="true"></span>
+            </div>
+            <p class="field__err" id="bk-time-err"></p>
+          </fieldset>
+
+          <div class="field">
+            <label for="bk-notes">Anything we should know? <span class="optional">optional</span></label>
+            <textarea id="bk-notes" name="notes" rows="3" placeholder="Inspiration, allergies, a special occasion…"></textarea>
+          </div>
+
+          <button class="btn btn--plum btn--block form__submit" type="submit" data-submit><span class="form__submit-text">Request my appointment</span></button>
+          <p class="form__fine">No payment needed now. We'll only use your details to arrange your visit.</p>
+        </form>
+
+        <div class="success" data-success hidden tabindex="-1">
+          <svg class="success__sprig" aria-hidden="true"><use href="#sprig"/></svg>
+          <p class="success__kicker">Merci</p>
+          <h3 class="success__title" data-success-title>Your ritual is requested.</h3>
+          <p class="success__body" data-success-body></p>
+          <button class="link-arrow" type="button" data-success-reset>Book another <span aria-hidden="true">→</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISIT -->
+    <section class="visit" id="visit" aria-labelledby="visit-title">
+      <div class="visit__map" aria-hidden="true">
+        <svg viewBox="0 0 400 480" preserveAspectRatio="xMidYMid slice">
+          <rect width="400" height="480" fill="#F6E9E4"/>
+          <g fill="none" stroke="#FFF8F5" stroke-linecap="round">
+            <path d="M-20 140 C 120 120, 260 170, 420 130" stroke-width="22"/>
+            <path d="M-20 330 C 140 350, 250 300, 420 340" stroke-width="16"/>
+            <path d="M120 -20 C 140 160, 110 320, 150 500" stroke-width="18"/>
+            <path d="M300 -20 C 280 120, 320 300, 290 500" stroke-width="12"/>
+          </g>
+          <g fill="none" stroke="#D8C3A5" stroke-width="1" stroke-dasharray="2 5">
+            <path d="M-20 230 C 120 220, 260 250, 420 220"/>
+            <path d="M210 -20 C 220 160, 200 320, 220 500"/>
+          </g>
+          <ellipse cx="330" cy="420" rx="70" ry="44" fill="#EBD6CF"/>
+          <text x="330" y="424" text-anchor="middle" font-family="Jost, sans-serif" font-size="11" letter-spacing="2" fill="#8E4A55">ROSE GARDEN</text>
+          <text x="40" y="124" font-family="Jost, sans-serif" font-size="10" letter-spacing="2" fill="#6E5560">ROSEWATER LANE</text>
+          <g transform="translate(214 236)">
+            <circle r="34" fill="#B76E79" opacity=".15"/>
+            <path d="M0 14 C -14 2, -16 -10, -8 -15 C -3 -18, 0 -14, 0 -10 C 0 -14, 3 -18, 8 -15 C 16 -10, 14 2, 0 14Z" fill="#B76E79"/>
+          </g>
+        </svg>
+      </div>
+      <div class="visit__text">
+        <header class="label label--left reveal">
+          <span class="label__no">Nº 06</span>
+          <h2 class="label__title" id="visit-title">Come and visit</h2>
+          <span class="label__sub">Three doors down from the rose garden</span>
+        </header>
+        <div class="visit__cols">
+          <address class="visit__addr">
+            <p>27 Rosewater Lane<br>Belle Harbor, CA 90000</p>
+            <p><a href="tel:+15550142290">(555) 014-2290</a><br><a href="mailto:hello@maisonrose.com">hello@maisonrose.com</a></p>
+            <p class="visit__park">Free parking behind the florist. Step-free entrance.</p>
+          </address>
+          <div>
+            <h3 class="visit__h">Opening hours</h3>
+            <p class="visit__status" data-open-status></p>
+            <table class="hours" data-hours>
+              <caption class="visually-hidden">Weekly opening hours</caption>
+              <tbody>
+                <tr data-day="1" data-open="10" data-close="18"><th scope="row">Monday</th><td>10 – 6</td></tr>
+                <tr data-day="2" data-open="10" data-close="19"><th scope="row">Tuesday</th><td>10 – 7</td></tr>
+                <tr data-day="3" data-open="10" data-close="19"><th scope="row">Wednesday</th><td>10 – 7</td></tr>
+                <tr data-day="4" data-open="10" data-close="20"><th scope="row">Thursday</th><td>10 – 8</td></tr>
+                <tr data-day="5" data-open="10" data-close="20"><th scope="row">Friday</th><td>10 – 8</td></tr>
+                <tr data-day="6" data-open="9" data-close="17"><th scope="row">Saturday</th><td>9 – 5</td></tr>
+                <tr data-day="0"><th scope="row">Sunday</th><td>Closed</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <svg class="site-footer__sprig" aria-hidden="true"><use href="#sprig"/></svg>
+    <p class="site-footer__brand">Maison Rosé</p>
+    <p class="site-footer__tag">Beauty, <em>slowly.</em></p>
+    <ul class="site-footer__links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#book">Book</a></li>
+      <li><a href="#visit">Visit</a></li>
+      <li><a href="#top">Instagram</a></li>
+    </ul>
+    <p class="site-footer__small">© <span data-year>2026</span> Maison Rosé. A fictional salon, lovingly made up.</p>
+    <!-- DEMO CREDIT: remove before handing this template to a client -->
+    <p class="demo-credit">Template by <a href="../../templates.html">Abel Delgadillo</a></p>
+  </footer>
+
+  <dialog class="lightbox" aria-label="Look gallery" data-lightbox>
+    <figure class="lightbox__fig">
+      <div class="lightbox__frame"><img src="" alt="" width="800" height="1000" data-lb-img></div>
+      <figcaption data-lb-cap></figcaption>
+    </figure>
+    <button class="lightbox__btn lightbox__prev" type="button" aria-label="Previous look" data-lb-prev>‹</button>
+    <button class="lightbox__btn lightbox__next" type="button" aria-label="Next look" data-lb-next>›</button>
+    <button class="lightbox__close" type="button" aria-label="Close gallery" data-lb-close>×</button>
+  </dialog>
+</body>
+</html>

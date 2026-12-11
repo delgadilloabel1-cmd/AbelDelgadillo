@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Ensures relative paths work at /templates/real-estate without a trailing slash. Safe to remove when hosting at a domain root. -->
+  <script>if(!/\/$|\.html?$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
+  <script>document.documentElement.classList.add('js')</script>
+
+  <title>Haven Estates | Luxury Homes in Port Alder</title>
+  <meta name="description" content="Haven Estates is a boutique real estate agency in Port Alder. Coastal and hillside residences, private viewings and discreet valuations. Homes with a sense of place.">
+  <meta name="theme-color" content="#1F2A2E">
+
+  <meta property="og:title" content="Haven Estates | Homes with a sense of place">
+  <meta property="og:description" content="Coastal and hillside residences in Port Alder, presented quietly and sold with care.">
+  <meta property="og:type" content="website">
+  <!-- Replace with an absolute URL once deployed, e.g. https://havenestates.com/images/hero-dusk-residence.jpg -->
+  <meta property="og:image" content="images/hero-dusk-residence.jpg">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%231F2A2E'/%3E%3Cpath d='M16 52V28a16 16 0 0 1 32 0v24' fill='none' stroke='%23C9A46E' stroke-width='3'/%3E%3Cpath d='M26 52V34h12v18M26 42h12' fill='none' stroke='%23FBF8F3' stroke-width='3'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="images/hero-dusk-residence.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Reusable SVG symbols drawn for Haven -->
+  <svg width="0" height="0" class="sr-only" aria-hidden="true" focusable="false">
+    <symbol id="i-bed" viewBox="0 0 24 24"><path d="M3 18V7M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5M6.5 11.5a1.5 1.5 0 1 0 0-.01" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-bath" viewBox="0 0 24 24"><path d="M3 12h18v2a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5v-2ZM6 12V6a2 2 0 0 1 4 0M7 19l-1 2M17 19l1 2" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-area" viewBox="0 0 24 24"><path d="M4 4h16v16H4zM4 9h4M16 4v4M20 15h-4M9 20v-4" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.1A4.2 4.2 0 0 1 12 7.4a4.2 4.2 0 0 1 7.5 2.5C19.5 15.4 12 20 12 20Z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M14 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-mark" viewBox="0 0 40 40"><path d="M7 37V17a13 13 0 0 1 26 0v20" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M15 37V22h10v15M15 29h10" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+  </svg>
+
+  <header class="site-header" data-header>
+    <div class="site-header__inner">
+      <a class="brand" href="#top" aria-label="Haven Estates, home">
+        <svg class="brand__mark" width="30" height="30" aria-hidden="true"><use href="#i-mark"/></svg>
+        <span class="brand__name">Haven <em>Estates</em></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" data-menu-toggle>
+        <span class="menu-toggle__label" data-menu-label>Menu</span>
+        <span class="menu-toggle__lines" aria-hidden="true"><span></span><span></span></span>
+      </button>
+      <nav class="site-nav" id="site-menu" aria-label="Primary" data-menu>
+        <ol class="site-nav__list">
+          <li><a href="#residences"><span class="site-nav__no">01</span>Residences</a></li>
+          <li><a href="#difference"><span class="site-nav__no">02</span>The Haven difference</a></li>
+          <li><a href="#neighborhoods"><span class="site-nav__no">03</span>Neighborhoods</a></li>
+          <li><a href="#advisors"><span class="site-nav__no">04</span>Advisors</a></li>
+          <li class="site-nav__cta"><a href="#viewing"><span class="site-nav__no">05</span>Private viewing</a></li>
+        </ol>
+        <p class="site-nav__aside">4 Harbour Row, Port Alder<br><a href="tel:+15550142290">(555) 014-2290</a></p>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__media">
+        <img src="images/hero-dusk-residence.jpg" alt="A timber and white modern house at dusk, its glass living rooms glowing warm beneath an old gum tree" width="1600" height="1067" fetchpriority="high" decoding="async">
+      </div>
+      <div class="hero__inner">
+        <p class="eyebrow eyebrow--light">Port Alder &middot; Est. 1998</p>
+        <h1 class="hero__title" id="hero-title">Homes with a sense of <em>place.</em></h1>
+        <p class="hero__lede">Coastal and hillside residences, presented quietly and sold with care. Twelve homes this season, each one walked, measured and known by us.</p>
+        <p class="hero__coords">
+          <span class="hero__coords-tick" aria-hidden="true"></span>
+          <span><span class="tnum">38&deg;04&prime;12&Prime; N &nbsp; 122&deg;48&prime;31&Prime; W</span> &mdash; Gumtree House, Larkspur Hills, at dusk</span>
+        </p>
+      </div>
+
+      <form class="quick-search" data-quick-search aria-label="Search residences">
+        <div class="qs-field">
+          <label for="qs-area">Neighborhood</label>
+          <select id="qs-area" name="area" class="select">
+            <option value="all">All of Port Alder</option>
+            <option>Saltmarsh Bay</option>
+            <option>Old Harbour</option>
+            <option>Larkspur Hills</option>
+            <option>Lantern Steps</option>
+          </select>
+        </div>
+        <div class="qs-field">
+          <label for="qs-type">Residence</label>
+          <select id="qs-type" name="type" class="select">
+            <option value="all">Any type</option>
+            <option>House</option>
+            <option>Villa</option>
+            <option>Penthouse</option>
+            <option>Townhouse</option>
+          </select>
+        </div>
+        <div class="qs-field">
+          <label for="qs-max">Up to</label>
+          <select id="qs-max" name="max" class="select">
+            <option value="0">Any price</option>
+            <option value="2000000">$2&#8239;000&#8239;000</option>
+            <option value="3000000">$3&#8239;000&#8239;000</option>
+            <option value="5000000">$5&#8239;000&#8239;000</option>
+            <option value="8000000">$8&#8239;000&#8239;000</option>
+          </select>
+        </div>
+        <button class="btn btn--dark qs-submit" type="submit">
+          Search residences <svg width="18" height="18" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </button>
+      </form>
+    </section>
+
+    <!-- 01 RESIDENCES -->
+    <section class="section residences" id="residences" aria-labelledby="res-title">
+      <div class="wrap">
+        <header class="section-head" data-reveal>
+          <p class="section-no"><span>01</span> Residences</p>
+          <h2 class="section-title" id="res-title">Currently <em>in our care</em></h2>
+          <p class="section-intro">Each home is offered by appointment. Refine by neighborhood, size or price, and keep a quiet shortlist with the heart. It stays on this device.</p>
+        </header>
+
+        <div class="filters" data-filters>
+          <div class="filters__bar">
+            <button class="filters__toggle" type="button" aria-expanded="false" aria-controls="filter-panel" data-filter-toggle>
+              <span>Refine</span> <span class="filters__active" data-active-count></span>
+            </button>
+            <p class="filters__count" aria-live="polite" data-count>Showing 12 of 12 residences</p>
+            <button class="saved-toggle" type="button" aria-pressed="false" data-saved-only>
+              <svg width="16" height="16" aria-hidden="true"><use href="#i-heart"/></svg>
+              Saved <span class="tnum" data-saved-count>0</span>
+            </button>
+          </div>
+
+          <form class="filters__panel" id="filter-panel" data-filter-form aria-label="Filter residences">
+            <div class="field">
+              <label for="f-area">Neighborhood</label>
+              <select id="f-area" name="area" class="select">
+                <option value="all">All neighborhoods</option>
+                <option>Saltmarsh Bay</option>
+                <option>Old Harbour</option>
+                <option>Larkspur Hills</option>
+                <option>Lantern Steps</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-type">Residence type</label>
+              <select id="f-type" name="type" class="select">
+                <option value="all">Any type</option>
+                <option>House</option>
+                <option>Villa</option>
+                <option>Penthouse</option>
+                <option>Townhouse</option>
+              </select>
+            </div>
+            <fieldset class="field beds">
+              <legend>Bedrooms</legend>
+              <div class="beds__opts">
+                <input type="radio" name="beds" id="b0" value="0" checked><label for="b0">Any</label>
+                <input type="radio" name="beds" id="b2" value="2"><label for="b2">2+</label>
+                <input type="radio" name="beds" id="b3" value="3"><label for="b3">3+</label>
+                <input type="radio" name="beds" id="b4" value="4"><label for="b4">4+</label>
+                <input type="radio" name="beds" id="b5" value="5"><label for="b5">5+</label>
+              </div>
+            </fieldset>
+            <div class="field field--pair">
+              <div>
+                <label for="f-min">Min price</label>
+                <select id="f-min" name="min" class="select">
+                  <option value="0">Any</option>
+                  <option value="1000000">$1&#8239;000&#8239;000</option>
+                  <option value="2000000">$2&#8239;000&#8239;000</option>
+                  <option value="3000000">$3&#8239;000&#8239;000</option>
+                  <option value="5000000">$5&#8239;000&#8239;000</option>
+                </select>
+              </div>
+              <span class="field__dash" aria-hidden="true">&ndash;</span>
+              <div>
+                <label for="f-max">Max price</label>
+                <select id="f-max" name="max" class="select">
+                  <option value="0">Any</option>
+                  <option value="2000000">$2&#8239;000&#8239;000</option>
+                  <option value="3000000">$3&#8239;000&#8239;000</option>
+                  <option value="5000000">$5&#8239;000&#8239;000</option>
+                  <option value="8000000">$8&#8239;000&#8239;000</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="f-sort">Order by</label>
+              <select id="f-sort" name="sort" class="select">
+                <option value="featured">Our selection</option>
+                <option value="newest">Newest to market</option>
+                <option value="price-asc">Price, low to high</option>
+                <option value="price-desc">Price, high to low</option>
+              </select>
+            </div>
+            <button class="link-btn filters__reset" type="reset" data-reset>Reset all</button>
+          </form>
+        </div>
+
+        <ul class="listings" data-listings aria-label="Residences"></ul>
+        <noscript><p class="section-intro">Please enable JavaScript to browse our residences, or call (555) 014-2290.</p></noscript>
+
+        <div class="empty" data-empty hidden>
+          <svg class="empty__art" viewBox="0 0 160 110" width="160" height="110" aria-hidden="true">
+            <path d="M8 102h144" stroke="#E6DFD3" stroke-width="1"/>
+            <path d="M42 102V56a38 38 0 0 1 76 0v46" fill="none" stroke="#A9824B" stroke-width="1.2" class="empty__arch"/>
+            <path d="M66 102V72h28v30" fill="none" stroke="#1F2A2E" stroke-width="1.2"/>
+            <circle cx="88" cy="88" r="1.8" fill="#A9824B"/>
+            <path d="M80 18v-8M80 18l-4-3M80 18l4-3" stroke="#8A9A86" stroke-width="1" stroke-linecap="round" class="empty__spark"/>
+          </svg>
+          <h3 class="empty__title">Nothing here <em>just yet.</em></h3>
+          <p class="empty__text">No residence matches those preferences. Many of our finest homes are never listed publicly, so tell us what you are looking for and we will search quietly on your behalf.</p>
+          <div class="empty__actions">
+            <button class="btn btn--dark" type="button" data-reset-empty>Reset filters</button>
+            <a class="link-btn" href="#viewing" data-offmarket>Request an off-market search</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 DIFFERENCE -->
+    <section class="section difference" id="difference" aria-labelledby="diff-title">
+      <div class="wrap difference__grid">
+        <div class="difference__copy" data-reveal>
+          <p class="section-no section-no--light"><span>02</span> The Haven difference</p>
+          <h2 class="section-title" id="diff-title">Fewer homes, <em>known well.</em></h2>
+          <p class="dropcap">We take on a small number of residences each season, so that every one receives our full attention. We walk the boundaries at first light, learn which rooms hold the afternoon sun, and find the buyer who will love the house for the reasons its owners did.</p>
+          <ol class="pillars">
+            <li><span class="pillars__no">i.</span><h3>Discretion</h3><p>Nearly half our sales happen privately, never advertised.</p></li>
+            <li><span class="pillars__no">ii.</span><h3>Provenance</h3><p>Architect, history and every renovation, documented.</p></li>
+            <li><span class="pillars__no">iii.</span><h3>Patience</h3><p>We advise on timing as carefully as on price.</p></li>
+          </ol>
+        </div>
+        <figure class="difference__media" data-reveal>
+          <img src="images/interior-living-light.jpg" alt="A sunlit living room with a leather sofa, a round oak table and a wall of framed black-and-white photographs" width="900" height="1100" loading="lazy" decoding="async">
+          <figcaption>Afternoon light, Whitcombe House</figcaption>
+        </figure>
+        <dl class="stats" data-stats>
+          <div class="stat"><dt>In residences placed since 1998</dt><dd><span class="stat__num" data-count-to="1.2" data-decimals="1" data-prefix="$" data-suffix="B">$1.2B</span></dd></div>
+          <div class="stat"><dt>Sold at or above guidance</dt><dd><span class="stat__num" data-count-to="97" data-suffix="%">97%</span></dd></div>
+          <div class="stat"><dt>Median days to agreement</dt><dd><span class="stat__num" data-count-to="26">26</span></dd></div>
+          <div class="stat"><dt>Placed privately, off-market</dt><dd><span class="stat__num" data-count-to="41" data-suffix="%">41%</span></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 03 NEIGHBORHOODS -->
+    <section class="section areas" id="neighborhoods" aria-labelledby="areas-title">
+      <div class="wrap">
+        <header class="section-head" data-reveal>
+          <p class="section-no"><span>03</span> Neighborhoods</p>
+          <h2 class="section-title" id="areas-title">Four corners <em>of Port Alder</em></h2>
+          <p class="section-intro">From the salt air of the bay to the quiet of the hills, each part of town keeps its own hours.</p>
+        </header>
+        <ul class="areas__grid">
+          <li class="area" data-reveal>
+            <figure class="area__media"><img src="images/area-saltmarsh-bay.jpg" alt="Soft waves on a pale sand beach at sunrise" width="800" height="1000" loading="lazy" decoding="async"></figure>
+            <p class="area__coords tnum">38&deg;02&prime; N &middot; 122&deg;51&prime; W</p>
+            <h3 class="area__name">Saltmarsh Bay</h3>
+            <p class="area__text">Beach houses on stilts, morning swimmers, and the best light on the coast.</p>
+            <p class="area__meta"><span>3 residences</span><span>from $1.85M</span></p>
+            <button class="link-btn" type="button" data-area="Saltmarsh Bay">View homes <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </li>
+          <li class="area" data-reveal>
+            <figure class="area__media"><img src="images/area-old-harbour.jpg" alt="Pastel houses stacked on a rocky headland above a small harbour" width="800" height="1000" loading="lazy" decoding="async"></figure>
+            <p class="area__coords tnum">38&deg;03&prime; N &middot; 122&deg;49&prime; W</p>
+            <h3 class="area__name">Old Harbour</h3>
+            <p class="area__text">Shingled houses, cobbled lanes and a fish market that opens at five.</p>
+            <p class="area__meta"><span>3 residences</span><span>from $2.38M</span></p>
+            <button class="link-btn" type="button" data-area="Old Harbour">View homes <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </li>
+          <li class="area" data-reveal>
+            <figure class="area__media"><img src="images/area-larkspur-hills.jpg" alt="A wooden boathouse on a still green lake beneath a misty mountain" width="800" height="1000" loading="lazy" decoding="async"></figure>
+            <p class="area__coords tnum">38&deg;06&prime; N &middot; 122&deg;46&prime; W</p>
+            <h3 class="area__name">Larkspur Hills</h3>
+            <p class="area__text">Timber homes among the pines, ten minutes and a world away from town.</p>
+            <p class="area__meta"><span>3 residences</span><span>from $2.65M</span></p>
+            <button class="link-btn" type="button" data-area="Larkspur Hills">View homes <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </li>
+          <li class="area" data-reveal>
+            <figure class="area__media"><img src="images/area-lantern-steps.jpg" alt="Whitewashed steps with bougainvillea leading down to a deep blue sea" width="800" height="1000" loading="lazy" decoding="async"></figure>
+            <p class="area__coords tnum">38&deg;01&prime; N &middot; 122&deg;50&prime; W</p>
+            <h3 class="area__name">Lantern Steps</h3>
+            <p class="area__text">White villas on the cliff stairs, every terrace turned toward the sea.</p>
+            <p class="area__meta"><span>3 residences</span><span>from $1.48M</span></p>
+            <button class="link-btn" type="button" data-area="Lantern Steps">View homes <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 04 ADVISORS -->
+    <section class="section advisors" id="advisors" aria-labelledby="adv-title">
+      <div class="wrap">
+        <header class="section-head" data-reveal>
+          <p class="section-no"><span>04</span> Advisors</p>
+          <h2 class="section-title" id="adv-title">The people <em>at the door</em></h2>
+        </header>
+        <div class="advisors__grid">
+          <article class="advisor" data-reveal>
+            <figure class="advisor__photo"><img src="images/agent-eleanor.jpg" alt="Eleanor Vance smiling, in a grey tweed blazer by a tall window" width="600" height="750" loading="lazy" decoding="async"></figure>
+            <div class="advisor__body">
+              <p class="advisor__role">Founding partner</p>
+              <h3 class="advisor__name">Eleanor Vance</h3>
+              <p class="advisor__quote">&ldquo;A house tells you how it wants to be shown. My job is to listen first.&rdquo;</p>
+              <dl class="advisor__facts">
+                <div><dt>Specialism</dt><dd>Coastal &amp; waterfront</dd></div>
+                <div><dt>Languages</dt><dd>English, French</dd></div>
+                <div><dt>Placed in 2026</dt><dd>14 homes</dd></div>
+              </dl>
+              <p class="advisor__contact"><a href="tel:+15550142291">(555) 014-2291</a><a href="mailto:eleanor@havenestates.com">eleanor@havenestates.com</a></p>
+            </div>
+          </article>
+          <article class="advisor advisor--alt" data-reveal>
+            <figure class="advisor__photo"><img src="images/agent-julian.jpg" alt="Julian Ashby in dark-rimmed glasses and a navy blazer" width="600" height="750" loading="lazy" decoding="async"></figure>
+            <div class="advisor__body">
+              <p class="advisor__role">Senior advisor</p>
+              <h3 class="advisor__name">Julian Ashby</h3>
+              <p class="advisor__quote">&ldquo;The right buyer is rarely the first one. Patience is a negotiating position.&rdquo;</p>
+              <dl class="advisor__facts">
+                <div><dt>Specialism</dt><dd>Hillside &amp; architectural</dd></div>
+                <div><dt>Languages</dt><dd>English, Italian</dd></div>
+                <div><dt>Placed in 2026</dt><dd>11 homes</dd></div>
+              </dl>
+              <p class="advisor__contact"><a href="tel:+15550142292">(555) 014-2292</a><a href="mailto:julian@havenestates.com">julian@havenestates.com</a></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIAL -->
+    <section class="testimonial" aria-labelledby="testi-title">
+      <h2 class="sr-only" id="testi-title">A word from our clients</h2>
+      <figure class="testimonial__fig wrap" data-reveal>
+        <svg class="testimonial__mark" viewBox="0 0 60 44" width="60" height="44" aria-hidden="true"><path d="M2 42V26C2 12 9 4 22 2l2 5c-7 2-11 7-11 14h10v21Zm34 0V26c0-14 7-22 20-24l2 5c-7 2-11 7-11 14h10v21Z" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+        <blockquote>
+          <p>We had lived in the house for thirty-one years. Eleanor understood that we were not only selling rooms, we were handing over the mornings we had loved there. It went to a family who <em>felt the same.</em></p>
+        </blockquote>
+        <figcaption><span class="testimonial__rule" aria-hidden="true"></span>Margaret &amp; Tom H. <span>Sold privately in Old Harbour, spring 2026</span></figcaption>
+      </figure>
+    </section>
+
+    <!-- 05 VIEWING FORM -->
+    <section class="section viewing" id="viewing" aria-labelledby="view-title">
+      <div class="wrap viewing__grid">
+        <div class="viewing__intro" data-reveal>
+          <p class="section-no"><span>05</span> By appointment</p>
+          <h2 class="section-title" id="view-title">Request a <em>private viewing</em></h2>
+          <p class="section-intro">Tell us which home has caught your eye, or ask for a confidential valuation of your own. An advisor will reply personally within one business day.</p>
+          <ul class="viewing__notes">
+            <li>Viewings Monday to Saturday, 9&nbsp;am to 6&nbsp;pm</li>
+            <li>Evening and weekend visits on request</li>
+            <li>Valuations are complimentary and confidential</li>
+          </ul>
+        </div>
+
+        <div class="viewing__panel" data-reveal>
+          <form class="form" data-viewing-form novalidate>
+            <fieldset class="intent">
+              <legend class="sr-only">I would like to</legend>
+              <input type="radio" name="intent" id="intent-view" value="viewing" checked><label for="intent-view">Arrange a viewing</label>
+              <input type="radio" name="intent" id="intent-value" value="valuation"><label for="intent-value">Request a valuation</label>
+            </fieldset>
+
+            <div class="form__row">
+              <div class="form-field">
+                <label for="v-name">Full name</label>
+                <input id="v-name" name="name" type="text" autocomplete="name" required aria-describedby="v-name-err">
+                <p class="form-field__error" id="v-name-err"></p>
+              </div>
+              <div class="form-field">
+                <label for="v-email">Email</label>
+                <input id="v-email" name="email" type="email" autocomplete="email" required aria-describedby="v-email-err">
+                <p class="form-field__error" id="v-email-err"></p>
+              </div>
+            </div>
+            <div class="form__row">
+              <div class="form-field">
+                <label for="v-phone">Telephone <span class="opt">optional</span></label>
+                <input id="v-phone" name="phone" type="tel" autocomplete="tel" aria-describedby="v-phone-err">
+                <p class="form-field__error" id="v-phone-err"></p>
+              </div>
+              <div class="form-field">
+                <label for="v-date">Preferred date <span class="opt">optional</span></label>
+                <input id="v-date" name="date" type="date" aria-describedby="v-date-err">
+                <p class="form-field__error" id="v-date-err"></p>
+              </div>
+            </div>
+            <div class="form-field" data-for="viewing">
+              <label for="v-home">Residence</label>
+              <select id="v-home" name="home" class="select" aria-describedby="v-home-err">
+                <option value="">Choose a residence</option>
+                <option value="any">Not sure yet, I would like advice</option>
+              </select>
+              <p class="form-field__error" id="v-home-err"></p>
+            </div>
+            <div class="form-field" data-for="valuation" hidden>
+              <label for="v-address">Address of your property</label>
+              <input id="v-address" name="address" type="text" autocomplete="street-address" aria-describedby="v-address-err">
+              <p class="form-field__error" id="v-address-err"></p>
+            </div>
+            <div class="form-field">
+              <label for="v-msg">Anything we should know <span class="opt">optional</span></label>
+              <textarea id="v-msg" name="message" rows="3"></textarea>
+            </div>
+            <button class="btn btn--dark btn--wide" type="submit" data-submit>
+              <span data-submit-label>Send request</span>
+              <svg width="18" height="18" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </button>
+            <p class="form__fine">We never share your details. Replies come from a person, not a mailing list.</p>
+          </form>
+
+          <div class="success" data-success hidden tabindex="-1">
+            <svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="none" stroke="#A9824B" stroke-width="1.2" class="success__ring"/><path d="M21 33l7 7 15-16" fill="none" stroke="#1F2A2E" stroke-width="1.4" class="success__tick"/></svg>
+            <h3 class="success__title">Thank you, <em data-success-name>truly.</em></h3>
+            <p data-success-text>Your request is with us. An advisor will be in touch within one business day.</p>
+            <button class="link-btn" type="button" data-success-reset>Send another request</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="footer__tag">Homes with a sense of <em>place.</em></p>
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <svg class="brand__mark" width="40" height="40" aria-hidden="true"><use href="#i-mark"/></svg>
+          <p>Haven Estates is a fictional boutique agency representing coastal and hillside homes in Port Alder since 1998.</p>
+        </div>
+        <div>
+          <h2 class="footer__h">Visit</h2>
+          <address>4 Harbour Row<br>Port Alder, CA 90000</address>
+          <p>Mon&ndash;Sat, 9&nbsp;am&ndash;6&nbsp;pm<br>Sundays by appointment</p>
+        </div>
+        <div>
+          <h2 class="footer__h">Contact</h2>
+          <p><a href="tel:+15550142290">(555) 014-2290</a><br><a href="mailto:hello@havenestates.com">hello@havenestates.com</a></p>
+        </div>
+        <div>
+          <h2 class="footer__h">Explore</h2>
+          <ul class="footer__links">
+            <li><a href="#residences">Residences</a></li>
+            <li><a href="#neighborhoods">Neighborhoods</a></li>
+            <li><a href="#viewing">Valuations</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__base">
+        <p>&copy; 2026 Haven Estates. Licensed real estate broker, DRE No. 00000000 (demo).</p>
+        <p class="tnum">38&deg;03&prime;N &middot; 122&deg;49&prime;W</p>
+        <a class="footer__top" href="#top">Back to top &uarr;</a>
+      </div>
+      <!-- DEMO CREDIT: remove before handing this template to a client -->
+      <p class="demo-credit">Template by <a href="../../templates.html">Abel Delgadillo</a></p>
+    </div>
+  </footer>
+</body>
+</html>

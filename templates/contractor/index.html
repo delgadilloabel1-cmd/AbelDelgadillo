@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Ensures relative paths work at /templates/contractor without a trailing slash. Safe to remove when hosting at a domain root. -->
+  <script>if(!/\/$|\.html?$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Forge Build Co. | Remodels, Additions &amp; Custom Homes in Harlan Valley</title>
+  <meta name="description" content="Forge Build Co. is a licensed and insured general contractor for kitchens, bathrooms, additions, decks, basements and custom homes. Fixed bids, daily updates, on budget or we eat the difference.">
+  <meta name="theme-color" content="#1C1C1A">
+  <meta property="og:title" content="Forge Build Co. | Built right. Built to last.">
+  <meta property="og:description" content="Kitchens, baths, additions and custom homes. Fixed bids. On budget, or we eat the difference.">
+  <meta property="og:type" content="website">
+  <!-- og:image should be an absolute URL once deployed, e.g. https://forgebuild.co/images/hero-framed-house-telehandler.jpg -->
+  <meta property="og:image" content="images/hero-framed-house-telehandler.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231C1C1A'/%3E%3Cpath d='M0 52 12 64H0zM8 64 20 52h10L18 64zM26 64 38 52h10L36 64zM44 64 56 52h8v2L54 64z' fill='%23F2B705'/%3E%3Cpath d='M16 10h34v10H28v7h18v10H28v11H16z' fill='%23F2B705'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo+Narrow:wght@500;600;700&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="header" data-header>
+    <div class="header__bar wrap">
+      <a class="logo" href="#top" aria-label="Forge Build Co. home">
+        <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1.5" y="1.5" width="37" height="37" fill="none" stroke="currentColor" stroke-width="3"/><path d="M11 8h19v6H18v4h10v6H18v8h-7z" fill="currentColor"/><circle cx="6" cy="6" r="1.6" fill="currentColor"/><circle cx="34" cy="34" r="1.6" fill="currentColor"/></svg>
+        <span class="logo__text">Forge<span> Build Co.</span></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" data-nav-toggle>
+          <span class="nav__toggle-label">Menu</span>
+          <span class="nav__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+        <ul class="nav__menu" id="nav-menu" data-nav-menu>
+          <li><a href="#services"><span class="nav__num">01</span>Services</a></li>
+          <li><a href="#before-after"><span class="nav__num">02</span>Before / After</a></li>
+          <li><a href="#projects"><span class="nav__num">03</span>Projects</a></li>
+          <li><a href="#process"><span class="nav__num">04</span>Process</a></li>
+          <li><a href="#area"><span class="nav__num">05</span>Service Area</a></li>
+          <li class="nav__cta-item"><a class="btn btn--yellow btn--sm" href="#estimate">Free estimate</a></li>
+        </ul>
+      </nav>
+    </div>
+    <!-- Tape-measure scroll progress (decorative) -->
+    <div class="tape" aria-hidden="true">
+      <div class="tape__blade" data-tape><span class="tape__hook"></span><span class="tape__read" data-tape-read>0&Prime;</span></div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <img class="hero__img" src="images/hero-framed-house-telehandler.jpg" alt="A two-story house in framing stage with green sheathing while a yellow telehandler lifts materials on the job site" width="1600" height="1109" fetchpriority="high">
+      <div class="hero__grid" aria-hidden="true"></div>
+
+      <!-- Blueprint callout pinned to the photo (desktop) -->
+      <div class="callout" aria-hidden="true">
+        <svg viewBox="0 0 220 120" class="callout__svg"><circle cx="20" cy="100" r="14" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 3"/><path d="M31 91 90 30h120" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+        <span class="callout__text">2&times;6 framing @ 16&Prime; O.C.<br>Day 14 of 120 &middot; on schedule</span>
+      </div>
+
+      <div class="hero__inner wrap">
+        <p class="eyebrow eyebrow--yellow"><span class="eyebrow__tick"></span>General contractor &middot; Harlan Valley &middot; Est. 2004</p>
+        <h1 class="hero__title" id="hero-title">Built right.<br>Built to <span class="hl">last.</span></h1>
+
+        <!-- Dimension line annotation -->
+        <svg class="dim dim--hero" viewBox="0 0 400 24" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M1 2v20M399 2v20M4 12h392" stroke="currentColor" stroke-width="1.5" fill="none"/>
+          <path d="M4 12l10-5v10zM396 12l-10-5v10z" fill="currentColor"/>
+        </svg>
+        <p class="dim-label" aria-hidden="true">22&prime;-0&Prime; &nbsp;of finished work, every year since &rsquo;04</p>
+
+        <p class="hero__lede">Kitchens, baths, additions and custom homes. Fixed bids, one foreman from start to finish, and a photo update every workday. <strong>On budget, or we eat the difference.</strong></p>
+        <div class="hero__ctas">
+          <a class="btn btn--yellow" href="#estimate">Get a free estimate <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h12M10 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"/></svg></a>
+          <a class="btn btn--ghost" href="#projects">See the work</a>
+        </div>
+
+        <div class="hero__badges">
+          <svg class="stamp" viewBox="0 0 160 160" role="img" aria-labelledby="stamp-title">
+            <title id="stamp-title">Licensed and insured, license number CBC-104229</title>
+            <defs><path id="stamp-ring" d="M80 80m-58 0a58 58 0 1 1 116 0a58 58 0 1 1-116 0"/></defs>
+            <circle cx="80" cy="80" r="74" fill="none" stroke="currentColor" stroke-width="4"/>
+            <circle cx="80" cy="80" r="44" fill="none" stroke="currentColor" stroke-width="2"/>
+            <text class="stamp__ring"><textPath href="#stamp-ring">LICENSED &amp; INSURED &#9733; LIC. #CBC-104229 &#9733;</textPath></text>
+            <text x="80" y="76" text-anchor="middle" class="stamp__big">FORGE</text>
+            <text x="80" y="96" text-anchor="middle" class="stamp__small">EST. 2004</text>
+          </svg>
+          <ul class="badges">
+            <li><span class="badges__k">Lic.</span> #CBC-104229</li>
+            <li><span class="badges__k">Liability</span> $2M general</li>
+            <li><span class="badges__k">Warranty</span> 5-yr workmanship</li>
+          </ul>
+        </div>
+      </div>
+      <div class="hazard hazard--bottom" aria-hidden="true"></div>
+    </section>
+
+    <!-- Promise ticker -->
+    <div class="ticker" aria-label="Our promises">
+      <ul class="ticker__track">
+        <li>Fixed-bid pricing</li><li>One foreman, start to finish</li><li>Daily photo updates</li><li>Clean site every night</li><li>Permits pulled by us</li><li>5-year workmanship warranty</li>
+        <li aria-hidden="true">Fixed-bid pricing</li><li aria-hidden="true">One foreman, start to finish</li><li aria-hidden="true">Daily photo updates</li><li aria-hidden="true">Clean site every night</li><li aria-hidden="true">Permits pulled by us</li><li aria-hidden="true">5-year workmanship warranty</li>
+      </ul>
+    </div>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section section--concrete" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="titleblock"><span>Sheet A-01</span><span>Services</span><span>Scale 1:1</span></p>
+          <h2 class="sec-title" id="services-title">Six trades. <span class="u-rust">One crew</span> that answers the phone.</h2>
+          <p class="sec-lede">We self-perform framing, finish carpentry and tile. Licensed subs handle electrical and plumbing, and they answer to us, not you.</p>
+        </header>
+
+        <ul class="services">
+          <li class="svc reveal">
+            <span class="stencil svc__num" aria-hidden="true">01</span>
+            <svg class="svc__icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="14" width="36" height="28" /><path d="M6 22h36M14 30h20v8H14zM12 18h2M18 18h2M28 18h8M14 14V6h20v8"/></svg>
+            <h3 class="svc__title">Kitchens</h3>
+            <p>Gut-to-studs remodels, island moves, new panels and venting done to code. We protect the rest of your house like it&rsquo;s ours.</p>
+            <dl class="spec"><div><dt>From</dt><dd>$38k</dd></div><div><dt>Typical</dt><dd>5&ndash;8 wks</dd></div></dl>
+          </li>
+          <li class="svc reveal">
+            <span class="stencil svc__num" aria-hidden="true">02</span>
+            <svg class="svc__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 24h40v6a10 10 0 0 1-10 10H14A10 10 0 0 1 4 30zM12 40l-2 4M36 40l2 4M10 24V9a4 4 0 0 1 8 0v1M15 13h6"/></svg>
+            <h3 class="svc__title">Bathrooms</h3>
+            <p>Tub-to-shower conversions, curbless entries, heated floors and waterproofing that&rsquo;s tested before a single tile goes up.</p>
+            <dl class="spec"><div><dt>From</dt><dd>$18k</dd></div><div><dt>Typical</dt><dd>3&ndash;5 wks</dd></div></dl>
+          </li>
+          <li class="svc reveal">
+            <span class="stencil svc__num" aria-hidden="true">03</span>
+            <svg class="svc__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 22 18 10l14 12M8 19v23h20V19M32 26h12v16H28M38 30v8M34 34h8"/></svg>
+            <h3 class="svc__title">Additions</h3>
+            <p>Bump-outs, second stories and in-law suites. Engineering, permits and tie-ins handled in-house so the seam never shows.</p>
+            <dl class="spec"><div><dt>From</dt><dd>$120k</dd></div><div><dt>Typical</dt><dd>12&ndash;20 wks</dd></div></dl>
+          </li>
+          <li class="svc reveal">
+            <span class="stencil svc__num" aria-hidden="true">04</span>
+            <svg class="svc__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 24h40M4 29h40M4 34h40M8 34v10M40 34v10M24 34v10M8 24V10M40 24V10M8 14h32"/></svg>
+            <h3 class="svc__title">Decks</h3>
+            <p>Pressure-treated, cedar or composite. Footings dug below frost line and flashed ledgers, because rot starts where nobody looks.</p>
+            <dl class="spec"><div><dt>From</dt><dd>$9k</dd></div><div><dt>Typical</dt><dd>1&ndash;3 wks</dd></div></dl>
+          </li>
+          <li class="svc reveal">
+            <span class="stencil svc__num" aria-hidden="true">05</span>
+            <svg class="svc__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 14h40M4 14v30h40V14M10 14v8h7v7h7v7h7v8M36 22h4M36 28h4"/></svg>
+            <h3 class="svc__title">Basements</h3>
+            <p>Dry first, finished second. Egress windows, sump backups and insulated walls before we hang a single sheet of drywall.</p>
+            <dl class="spec"><div><dt>From</dt><dd>$45k</dd></div><div><dt>Typical</dt><dd>6&ndash;10 wks</dd></div></dl>
+          </li>
+          <li class="svc reveal">
+            <span class="stencil svc__num" aria-hidden="true">06</span>
+            <svg class="svc__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 44V24l12-10 12 10v20zM14 44v-9h8v9M30 6v38M30 6h14M40 6v6M36 12h8v5h-8zM24 6h6"/></svg>
+            <h3 class="svc__title">Custom Homes</h3>
+            <p>Lot to keys. We build from your architect&rsquo;s plans or bring ours, with open-book costing on every line item.</p>
+            <dl class="spec"><div><dt>Priced</dt><dd>By bid</dd></div><div><dt>Typical</dt><dd>9&ndash;14 mo</dd></div></dl>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ BEFORE / AFTER ============ -->
+    <section class="section section--dark blueprint" id="before-after" aria-labelledby="ba-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="titleblock titleblock--dark"><span>Sheet A-02</span><span>Before / After</span><span>Drag to compare</span></p>
+          <h2 class="sec-title" id="ba-title">Same room. <span class="hl">Different century.</span></h2>
+          <p class="sec-lede">Grab the handle and drag. Or tab to it and use your arrow keys. No filters, no staging tricks.</p>
+        </header>
+
+        <div class="ba-tabs" role="tablist" aria-label="Choose a project" data-ba-tabs>
+          <button class="ba-tab" role="tab" id="ba-tab-0" aria-selected="true" aria-controls="ba-panel" data-ba-index="0"><span class="ba-tab__no">A</span>Kitchen</button>
+          <button class="ba-tab" role="tab" id="ba-tab-1" aria-selected="false" aria-controls="ba-panel" tabindex="-1" data-ba-index="1"><span class="ba-tab__no">B</span>Bathroom</button>
+          <button class="ba-tab" role="tab" id="ba-tab-2" aria-selected="false" aria-controls="ba-panel" tabindex="-1" data-ba-index="2"><span class="ba-tab__no">C</span>Addition</button>
+        </div>
+
+        <div class="ba-panel reveal" id="ba-panel" role="tabpanel" aria-labelledby="ba-tab-0" data-ba-panel>
+          <div class="ba" data-ba style="--pos:50%">
+            <img class="ba__img" data-ba-after src="images/after-kitchen-white-island.jpg" alt="After: bright white kitchen with a quartz island, black counter stools and pendant lights" width="1200" height="800" loading="lazy" decoding="async">
+            <div class="ba__before">
+              <img class="ba__img" data-ba-before src="images/before-kitchen-oak.jpg" alt="Before: cramped 1980s galley kitchen with yellowed cabinets, laminate counters and a coil-top range" width="1200" height="800" loading="lazy" decoding="async">
+            </div>
+            <span class="ba__tag ba__tag--before" aria-hidden="true">Before</span>
+            <span class="ba__tag ba__tag--after" aria-hidden="true">After</span>
+            <div class="ba__handle" aria-hidden="true">
+              <span class="ba__knob"><svg viewBox="0 0 32 16"><path d="M10 2 2 8l8 6zM22 2l8 6-8 6z" fill="currentColor"/><path d="M14 2v12M18 2v12" stroke="currentColor" stroke-width="2"/></svg></span>
+            </div>
+            <label class="sr-only" for="ba-range">Comparison slider: percent of the before photo shown</label>
+            <input class="ba__range" id="ba-range" type="range" min="0" max="100" step="1" value="50" data-ba-range aria-valuetext="50% before, 50% after">
+          </div>
+
+          <div class="ba-meter" aria-hidden="true">
+            <svg class="dim" viewBox="0 0 400 24" preserveAspectRatio="none"><path d="M1 2v20M399 2v20M4 12h392" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M4 12l10-5v10zM396 12l-10-5v10z" fill="currentColor"/></svg>
+            <p><span data-ba-readout-b>50</span>% before &nbsp;/&nbsp; <span data-ba-readout-a>50</span>% after</p>
+          </div>
+
+          <dl class="ba-spec" data-ba-spec>
+            <div><dt>Project</dt><dd data-ba-f="name">The Hollis Kitchen</dd></div>
+            <div><dt>Location</dt><dd data-ba-f="loc">Oakmont Ave, Cedar Falls</dd></div>
+            <div><dt>Duration</dt><dd data-ba-f="dur">6 weeks</dd></div>
+            <div><dt>Budget</dt><dd data-ba-f="budget">$54k&ndash;$60k</dd></div>
+            <div class="ba-spec__wide"><dt>Scope</dt><dd data-ba-f="scope">Gutted to studs, moved the sink to a new island, upgraded to a 200A panel, added pendants on their own circuit.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECT GALLERY ============ -->
+    <section class="section section--paper" id="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="titleblock"><span>Sheet A-03</span><span>Project log</span><span>9 of 1,140</span></p>
+          <h2 class="sec-title" id="projects-title">Recent jobs. <span class="u-rust">Real numbers.</span></h2>
+          <p class="sec-lede">Every project lists what it actually took: weeks on site and the final budget range. Tap one for the full card.</p>
+        </header>
+
+        <div class="chips" role="group" aria-label="Filter projects" data-filters>
+          <button class="chip" type="button" aria-pressed="true" data-filter="all">All <span class="chip__n">9</span></button>
+          <button class="chip" type="button" aria-pressed="false" data-filter="kitchens">Kitchens <span class="chip__n">2</span></button>
+          <button class="chip" type="button" aria-pressed="false" data-filter="bathrooms">Bathrooms <span class="chip__n">2</span></button>
+          <button class="chip" type="button" aria-pressed="false" data-filter="additions">Additions <span class="chip__n">3</span></button>
+          <button class="chip" type="button" aria-pressed="false" data-filter="outdoor">Outdoor <span class="chip__n">2</span></button>
+        </div>
+        <p class="sr-only" aria-live="polite" data-filter-status></p>
+
+        <ul class="gallery" data-gallery data-active="all">
+          <li class="job" data-cat="kitchens">
+            <button class="job__btn" type="button" data-title="Chef&rsquo;s Kitchen Gut Remodel" data-loc="Cedar Falls" data-dur="7 weeks" data-budget="$68k&ndash;$75k">
+              <img src="images/gallery-kitchen-white-gas-range.jpg" alt="White flat-panel kitchen with a gas cooktop, built-in wall ovens and a marble counter" width="900" height="539" loading="lazy" decoding="async">
+              <span class="job__no">No. 01</span>
+              <span class="job__meta"><span class="job__cat">Kitchen</span><span class="job__title">Chef&rsquo;s Kitchen Gut Remodel</span><span class="job__loc">Cedar Falls &middot; 7 wks</span></span>
+            </button>
+          </li>
+          <li class="job" data-cat="additions">
+            <button class="job__btn" type="button" data-title="Cedar-Clad Rear Wing" data-loc="Stone Ridge" data-dur="16 weeks" data-budget="$210k&ndash;$235k">
+              <img src="images/gallery-addition-timber-wing.jpg" alt="Modern cedar-clad addition with a tall glass wall beside a black-sided house" width="900" height="600" loading="lazy" decoding="async">
+              <span class="job__no">No. 02</span>
+              <span class="job__meta"><span class="job__cat">Addition</span><span class="job__title">Cedar-Clad Rear Wing</span><span class="job__loc">Stone Ridge &middot; 16 wks</span></span>
+            </button>
+          </li>
+          <li class="job" data-cat="bathrooms">
+            <button class="job__btn" type="button" data-title="Marble Double-Vanity Primary Bath" data-loc="Ashford" data-dur="5 weeks" data-budget="$38k&ndash;$44k">
+              <img src="images/gallery-bathroom-double-vanity.jpg" alt="Primary bath with full-height marble slab wall, two round brass mirrors and a double vanity" width="900" height="613" loading="lazy" decoding="async">
+              <span class="job__no">No. 03</span>
+              <span class="job__meta"><span class="job__cat">Bathroom</span><span class="job__title">Marble Double-Vanity Primary Bath</span><span class="job__loc">Ashford &middot; 5 wks</span></span>
+            </button>
+          </li>
+          <li class="job" data-cat="outdoor">
+            <button class="job__btn" type="button" data-title="Composite-Rail Grill Deck" data-loc="Granite Bay" data-dur="3 weeks" data-budget="$18k&ndash;$22k">
+              <img src="images/gallery-outdoor-deck-grill.jpg" alt="Raised wood deck with a dining set, grill and railing under a blue sky" width="900" height="600" loading="lazy" decoding="async">
+              <span class="job__no">No. 04</span>
+              <span class="job__meta"><span class="job__cat">Outdoor</span><span class="job__title">Composite-Rail Grill Deck</span><span class="job__loc">Granite Bay &middot; 3 wks</span></span>
+            </button>
+          </li>
+          <li class="job" data-cat="kitchens">
+            <button class="job__btn" type="button" data-title="A-Frame Loft Kitchen" data-loc="Kettle Creek" data-dur="9 weeks" data-budget="$82k&ndash;$90k">
+              <img src="images/gallery-kitchen-loft-timber.jpg" alt="Kitchen under exposed timber A-frame beams with a stainless fridge and white cabinets" width="900" height="675" loading="lazy" decoding="async">
+              <span class="job__no">No. 05</span>
+              <span class="job__meta"><span class="job__cat">Kitchen</span><span class="job__title">A-Frame Loft Kitchen</span><span class="job__loc">Kettle Creek &middot; 9 wks</span></span>
+            </button>
+          </li>
+          <li class="job" data-cat="additions">
+            <button class="job__btn" type="button" data-title="Two-Story Rear Addition" data-loc="Brookhaven" data-dur="22 weeks" data-budget="$340k&ndash;$370k">
+              <img src="images/gallery-addition-modern-rear.jpg" alt="Two-story dark-clad rear addition with lit floor-to-ceiling windows at dusk under a large tree" width="900" height="600" loading="lazy" decoding="async">
+              <span class="job__no">No. 06</span>
+              <span class="job__meta"><span class="job__cat">Addition</span><span class="job__title">Two-Story Rear Addition</span><span class="job__loc">Brookhaven &middot; 22 wks</span></span>
+            </button>
+          </li>
+          <li class="job" data-cat="bathrooms">
+            <button class="job__btn" type="button" data-title="Soaking-Tub Spa Bath" data-loc="Millbrook" data-dur="4 weeks" data-budget="$29k&ndash;$34k">
+              <img src="images/gallery-bathroom-soaking-tub.jpg" alt="Bright bathroom with a freestanding soaking tub, vessel sink and wall-mounted faucet" width="900" height="601" loading="lazy" decoding="async">
+              <span class="job__no">No. 07</span>
+              <span class="job__meta"><span class="job__cat">Bathroom</span><span class="job__title">Soaking-Tub Spa Bath</span><span class="job__loc">Millbrook &middot; 4 wks</span></span>
+            </button>
+          </li>
+          <li class="job" data-cat="additions">
+            <button class="job__btn" type="button" data-title="Sunroom &amp; Great Room Bump-Out" data-loc="Fairmont" data-dur="12 weeks" data-budget="$145k&ndash;$160k">
+              <img src="images/gallery-addition-sunroom.jpg" alt="Sunlit great room addition with tall windows, leather sofa and a gallery wall" width="900" height="675" loading="lazy" decoding="async">
+              <span class="job__no">No. 08</span>
+              <span class="job__meta"><span class="job__cat">Addition</span><span class="job__title">Sunroom &amp; Great Room Bump-Out</span><span class="job__loc">Fairmont &middot; 12 wks</span></span>
+            </button>
+          </li>
+          <li class="job" data-cat="outdoor">
+            <button class="job__btn" type="button" data-title="Ground-Level Platform Deck" data-loc="Millbrook" data-dur="10 days" data-budget="$9k&ndash;$12k">
+              <img src="images/gallery-outdoor-platform-deck.jpg" alt="Low stained-wood platform deck with built-in benches in a green backyard" width="900" height="600" loading="lazy" decoding="async">
+              <span class="job__no">No. 09</span>
+              <span class="job__meta"><span class="job__cat">Outdoor</span><span class="job__title">Ground-Level Platform Deck</span><span class="job__loc">Millbrook &middot; 10 days</span></span>
+            </button>
+          </li>
+        </ul>
+
+        <div class="empty" hidden data-empty>
+          <svg viewBox="0 0 120 70" aria-hidden="true"><rect x="6" y="14" width="108" height="20" fill="url(#hz)"/><path d="M18 34v32M102 34v32M10 66h16M94 66h16" stroke="currentColor" stroke-width="4"/><defs><pattern id="hz" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="16" fill="#F2B705"/><rect x="8" width="8" height="16" fill="#1C1C1A"/></pattern></defs></svg>
+          <p class="empty__title">Nothing on this sheet yet.</p>
+          <p>That crew&rsquo;s still on site. <button class="link-btn" type="button" data-reset-filter>Show all projects</button></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section section--dark blueprint" id="process" aria-labelledby="process-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="titleblock titleblock--dark"><span>Sheet A-04</span><span>Process</span><span>4 steps, no surprises</span></p>
+          <h2 class="sec-title" id="process-title">How a job runs. <span class="hl">Every time.</span></h2>
+        </header>
+
+        <div class="process">
+          <figure class="process__fig reveal">
+            <img src="images/process-blueprint-drafting.jpg" alt="Estimator marking up a set of construction drawings with a pencil and straightedge" width="1000" height="563" loading="lazy" decoding="async">
+            <figcaption>Every bid starts on paper, line by line.</figcaption>
+          </figure>
+          <ol class="steps">
+            <li class="step reveal">
+              <span class="stencil step__num" aria-hidden="true">01</span>
+              <div>
+                <h3 class="step__title">Walkthrough</h3>
+                <p>An estimator, not a salesperson, walks the space with you. Tape, moisture meter, honest opinions.</p>
+                <p class="step__dim"><span>Within</span> 48 hrs of your call</p>
+              </div>
+            </li>
+            <li class="step reveal">
+              <span class="stencil step__num" aria-hidden="true">02</span>
+              <div>
+                <h3 class="step__title">Fixed bid</h3>
+                <p>A line-item price and a calendar. If we miss something, that&rsquo;s on us, not a change order.</p>
+                <p class="step__dim"><span>Delivered</span> in 7 days</p>
+              </div>
+            </li>
+            <li class="step reveal">
+              <span class="stencil step__num" aria-hidden="true">03</span>
+              <div>
+                <h3 class="step__title">Build</h3>
+                <p>One foreman runs your job. You get photos and a short report every workday by 5 p.m.</p>
+                <p class="step__dim"><span>Site cleaned</span> every night</p>
+              </div>
+            </li>
+            <li class="step reveal">
+              <span class="stencil step__num" aria-hidden="true">04</span>
+              <div>
+                <h3 class="step__title">Punch &amp; warranty</h3>
+                <p>We walk it together, fix every item on your list, then stand behind the work in writing.</p>
+                <p class="step__dim"><span>Covered</span> 5 full years</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section class="stats" aria-label="Forge Build Co. by the numbers">
+      <div class="hazard" aria-hidden="true"></div>
+      <ul class="stats__list wrap">
+        <li class="stat"><span class="stat__n" data-count="1140" data-sep="1">1,140</span><span class="stat__l">Jobs closed out</span></li>
+        <li class="stat"><span class="stat__n" data-count="22">22</span><span class="stat__l">Years in the valley</span></li>
+        <li class="stat"><span class="stat__n"><span data-count="96">96</span>%</span><span class="stat__l">On or under bid</span></li>
+        <li class="stat"><span class="stat__n">$<span data-count="0">0</span></span><span class="stat__l">Surprise change orders</span></li>
+      </ul>
+      <div class="hazard" aria-hidden="true"></div>
+    </section>
+
+    <!-- ============ TESTIMONIALS (demo content) ============ -->
+    <section class="section section--concrete" id="reviews" aria-labelledby="reviews-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="titleblock"><span>Sheet A-05</span><span>Field reports</span><span>From the owners</span></p>
+          <h2 class="sec-title" id="reviews-title">Don&rsquo;t take our word. <span class="u-rust">Take theirs.</span></h2>
+        </header>
+        <ul class="tickets">
+          <li class="ticket reveal">
+            <p class="ticket__head"><span>Work order #2291</span><span class="ticket__rate" aria-label="Rated 5 out of 5"><i></i><i></i><i></i><i></i><i></i></span></p>
+            <blockquote><p>&ldquo;They found rot behind our sink on day two. Called me, showed me, fixed it. The final invoice matched the bid to the dollar.&rdquo;</p></blockquote>
+            <p class="ticket__who"><strong>Dana R.</strong> Kitchen remodel, Cedar Falls</p>
+          </li>
+          <li class="ticket reveal">
+            <p class="ticket__head"><span>Work order #2417</span><span class="ticket__rate" aria-label="Rated 5 out of 5"><i></i><i></i><i></i><i></i><i></i></span></p>
+            <blockquote><p>&ldquo;Twenty-two weeks quoted, twenty-one delivered. Marco texted photos every single evening. My neighbors now ask for his number.&rdquo;</p></blockquote>
+            <p class="ticket__who"><strong>Marcus T.</strong> Two-story addition, Brookhaven</p>
+          </li>
+          <li class="ticket reveal">
+            <p class="ticket__head"><span>Work order #2503</span><span class="ticket__rate" aria-label="Rated 5 out of 5"><i></i><i></i><i></i><i></i><i></i></span></p>
+            <blockquote><p>&ldquo;No fluff, no upsell. They talked me out of a $6k add-on I didn&rsquo;t need. Shower hasn&rsquo;t leaked a drop in three years.&rdquo;</p></blockquote>
+            <p class="ticket__who"><strong>Priya S.</strong> Bathroom, Ashford</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ ESTIMATE FORM ============ -->
+    <section class="section section--dark blueprint" id="estimate" aria-labelledby="estimate-title">
+      <div class="wrap estimate">
+        <div class="estimate__intro reveal">
+          <p class="titleblock titleblock--dark"><span>Sheet A-06</span><span>Estimate request</span><span>Free</span></p>
+          <h2 class="sec-title" id="estimate-title">Get a free estimate. <span class="hl">No pressure.</span></h2>
+          <p class="sec-lede">Tell us what you&rsquo;re thinking. A real estimator calls you back within one business day to book a walkthrough.</p>
+          <ul class="checks">
+            <li>Walkthrough within 48 hours</li>
+            <li>Fixed, line-item bid in 7 days</li>
+            <li>No deposit until permits are approved</li>
+          </ul>
+          <figure class="estimate__fig">
+            <img src="images/crew-cutting-lumber.jpg" alt="Carpenter in a hard hat and safety vest measuring lumber at a job-site workbench" width="1000" height="667" loading="lazy" decoding="async">
+          </figure>
+          <p class="callnow">Rather talk? <a href="tel:+15550142290">(555) 014-2290</a></p>
+        </div>
+
+        <div class="formcard reveal">
+          <form class="form" novalidate data-form>
+            <div class="form__grid">
+              <div class="field">
+                <label for="f-name">Full name</label>
+                <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err">
+                <p class="field__err" id="f-name-err"></p>
+              </div>
+              <div class="field">
+                <label for="f-phone">Phone</label>
+                <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="f-phone-err">
+                <p class="field__err" id="f-phone-err"></p>
+              </div>
+              <div class="field">
+                <label for="f-email">Email</label>
+                <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="f-email-err">
+                <p class="field__err" id="f-email-err"></p>
+              </div>
+              <div class="field">
+                <label for="f-zip">Job site ZIP</label>
+                <input id="f-zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" required aria-describedby="f-zip-err">
+                <p class="field__err" id="f-zip-err"></p>
+              </div>
+              <div class="field">
+                <label for="f-type">Project type</label>
+                <select id="f-type" name="project" required aria-describedby="f-type-err">
+                  <option value="">Choose one</option>
+                  <option>Kitchen</option><option>Bathroom</option><option>Addition</option><option>Deck</option><option>Basement</option><option>Custom home</option><option>Something else</option>
+                </select>
+                <p class="field__err" id="f-type-err"></p>
+              </div>
+              <div class="field">
+                <label for="f-budget">Ballpark budget <span class="opt">(optional)</span></label>
+                <select id="f-budget" name="budget">
+                  <option value="">Not sure yet</option>
+                  <option>Under $25k</option><option>$25k&ndash;$75k</option><option>$75k&ndash;$150k</option><option>$150k&ndash;$400k</option><option>$400k+</option>
+                </select>
+              </div>
+              <div class="field field--wide">
+                <label for="f-details">What are we building?</label>
+                <textarea id="f-details" name="details" rows="4" required aria-describedby="f-details-hint f-details-err" placeholder="e.g. Gut the 1982 kitchen, move the sink to an island, keep the hardwood."></textarea>
+                <p class="field__hint" id="f-details-hint">A sentence or two is plenty.</p>
+                <p class="field__err" id="f-details-err"></p>
+              </div>
+            </div>
+            <button class="btn btn--yellow btn--block" type="submit" data-submit><span class="btn__label">Request my estimate</span></button>
+            <p class="form__fine">We don&rsquo;t sell your info. We barely have time to sell houses.</p>
+          </form>
+
+          <div class="success" hidden tabindex="-1" data-success>
+            <svg class="success__stamp" viewBox="0 0 200 90" aria-hidden="true"><rect x="4" y="4" width="192" height="82" fill="none" stroke="currentColor" stroke-width="5"/><rect x="12" y="12" width="176" height="66" fill="none" stroke="currentColor" stroke-width="2"/><text x="100" y="60" text-anchor="middle">RECEIVED</text></svg>
+            <h3 class="success__title">Got it. Ticket <span data-ticket>#FB-0000</span>.</h3>
+            <p>An estimator will call you within one business day. If it&rsquo;s urgent (water, structure, no heat) call <a href="tel:+15550142290">(555) 014-2290</a> now.</p>
+            <button class="btn btn--ghost-dark" type="button" data-again>Send another request</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICE AREA ============ -->
+    <section class="section section--paper" id="area" aria-labelledby="area-title">
+      <div class="wrap area">
+        <header class="sec-head reveal">
+          <p class="titleblock"><span>Sheet A-07</span><span>Service area</span><span>N &uarr;</span></p>
+          <h2 class="sec-title" id="area-title">Within 35 miles <span class="u-rust">of the yard.</span></h2>
+          <p class="sec-lede">Close enough that your foreman is never more than 45 minutes out. Outside the line? Call anyway, we&rsquo;ll be straight with you.</p>
+        </header>
+
+        <figure class="map reveal">
+          <svg viewBox="0 0 400 300" role="img" aria-labelledby="map-title">
+            <title id="map-title">Schematic map: Forge Build Co. yard in Millbrook with 15 and 35 mile service rings covering eight towns</title>
+            <defs>
+              <pattern id="mapgrid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0v20" fill="none" stroke="#1C1C1A" stroke-opacity=".08"/></pattern>
+            </defs>
+            <rect width="400" height="300" fill="url(#mapgrid)"/>
+            <path d="M0 210c60-20 90 20 150 0s110-60 170-50 60 30 80 25" fill="none" stroke="#1C1C1A" stroke-opacity=".25" stroke-width="6"/>
+            <path d="M40 0 120 300M0 120h400M260 0l60 300" stroke="#1C1C1A" stroke-opacity=".18" stroke-width="2"/>
+            <circle cx="200" cy="150" r="130" fill="#F2B705" fill-opacity=".12" stroke="#A4471E" stroke-width="2" stroke-dasharray="8 6" class="map__ring"/>
+            <circle cx="200" cy="150" r="58" fill="none" stroke="#A4471E" stroke-width="1.5" stroke-dasharray="3 4"/>
+            <path d="M200 150h130" stroke="#1C1C1A" stroke-width="1.2"/><path d="M330 150l-8-4v8z" fill="#1C1C1A"/>
+            <text x="268" y="144" class="map__dim">35 MI</text>
+            <text x="214" y="144" class="map__dim">15</text>
+            <g class="map__towns">
+              <circle cx="128" cy="96" r="5"/><text x="136" y="92">Cedar Falls</text>
+              <circle cx="262" cy="82" r="5"/><text x="270" y="78">Ashford</text>
+              <circle cx="110" cy="200" r="5"/><text x="80" y="220">Stone Ridge</text>
+              <circle cx="290" cy="214" r="5"/><text x="232" y="236">Brookhaven</text>
+              <circle cx="196" cy="48" r="5"/><text x="204" y="44">Kettle Creek</text>
+              <circle cx="318" cy="128" r="5"/><text x="310" y="114" text-anchor="end">Fairmont</text>
+              <circle cx="176" cy="250" r="5"/><text x="184" y="266">Granite Bay</text>
+            </g>
+            <rect x="190" y="140" width="20" height="20" fill="#1C1C1A"/><path d="M194 156v-6l6-5 6 5v6z" fill="#F2B705"/>
+            <text x="200" y="180" text-anchor="middle" class="map__yard">THE YARD &middot; MILLBROOK</text>
+          </svg>
+        </figure>
+
+        <ul class="towns reveal">
+          <li><span>Millbrook</span><i></i><span>the yard</span></li>
+          <li><span>Kettle Creek</span><i></i><span>9 mi</span></li>
+          <li><span>Cedar Falls</span><i></i><span>12 mi</span></li>
+          <li><span>Stone Ridge</span><i></i><span>16 mi</span></li>
+          <li><span>Ashford</span><i></i><span>18 mi</span></li>
+          <li><span>Granite Bay</span><i></i><span>22 mi</span></li>
+          <li><span>Brookhaven</span><i></i><span>27 mi</span></li>
+          <li><span>Fairmont</span><i></i><span>31 mi</span></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="hazard" aria-hidden="true"></div>
+    <div class="wrap footer__grid">
+      <div class="footer__brand">
+        <a class="logo" href="#top" aria-label="Forge Build Co., back to top">
+          <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1.5" y="1.5" width="37" height="37" fill="none" stroke="currentColor" stroke-width="3"/><path d="M11 8h19v6H18v4h10v6H18v8h-7z" fill="currentColor"/><circle cx="6" cy="6" r="1.6" fill="currentColor"/><circle cx="34" cy="34" r="1.6" fill="currentColor"/></svg>
+          <span class="logo__text">Forge<span> Build Co.</span></span>
+        </a>
+        <p class="footer__tag">Built right. Built to last.<br>On budget, or we eat the difference.</p>
+      </div>
+      <div>
+        <h2 class="footer__h">The yard</h2>
+        <address>1180 Foundry Road<br>Millbrook, HV 00412</address>
+      </div>
+      <div>
+        <h2 class="footer__h">Reach us</h2>
+        <p><a href="tel:+15550142290">(555) 014-2290</a><br><a href="mailto:hello@forgebuild.co">hello@forgebuild.co</a></p>
+      </div>
+      <div>
+        <h2 class="footer__h">Hours</h2>
+        <dl class="hours">
+          <div><dt>Mon&ndash;Fri</dt><dd>7:00a&ndash;5:00p</dd></div>
+          <div><dt>Sat</dt><dd>Walkthroughs only</dd></div>
+          <div><dt>Sun</dt><dd>Closed</dd></div>
+        </dl>
+      </div>
+    </div>
+    <div class="wrap footer__base">
+      <p>&copy; <span data-year>2026</span> Forge Build Co. &middot; Lic. #CBC-104229 &middot; Fully insured &amp; bonded. Fictional business for demo purposes.</p>
+      <!-- DEMO CREDIT: remove before handing this template to a client -->
+      <p class="demo-credit">Template by <a href="../../templates.html">Abel Delgadillo</a></p>
+    </div>
+  </footer>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <div class="lb" hidden data-lb role="dialog" aria-modal="true" aria-labelledby="lb-title">
+    <div class="lb__backdrop" data-lb-close></div>
+    <div class="lb__frame">
+      <button class="lb__close" type="button" data-lb-close aria-label="Close project viewer"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4 4 16" stroke="currentColor" stroke-width="3"/></svg></button>
+      <figure class="lb__fig">
+        <img class="lb__img" src="" alt="" data-lb-img width="900" height="600">
+        <figcaption class="lb__cap">
+          <p class="lb__count" data-lb-count>01 / 09</p>
+          <h2 class="lb__title" id="lb-title" data-lb-title></h2>
+          <dl class="lb__spec">
+            <div><dt>Location</dt><dd data-lb-loc></dd></div>
+            <div><dt>Duration</dt><dd data-lb-dur></dd></div>
+            <div><dt>Budget</dt><dd data-lb-budget></dd></div>
+          </dl>
+        </figcaption>
+      </figure>
+      <div class="lb__nav">
+        <button class="lb__arrow" type="button" data-lb-prev aria-label="Previous project"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M17 10H5M10 4 4 10l6 6" fill="none" stroke="currentColor" stroke-width="2.5"/></svg></button>
+        <button class="lb__arrow" type="button" data-lb-next aria-label="Next project"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h12M10 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5"/></svg></button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

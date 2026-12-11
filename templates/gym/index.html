@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Ensures relative paths work at /templates/gym without a trailing slash. Safe to remove when hosting at a domain root. -->
+  <script>if(!/\/$|\.html?$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
+  <title>IRONCLAD Strength &amp; Conditioning | No Excuses. Just Results.</title>
+  <meta name="description" content="IRONCLAD is a strength and conditioning gym: barbell strength, HIIT, boxing and mobility classes 7 days a week. Claim a free day pass and train with real coaches.">
+  <meta name="theme-color" content="#0A0A0A">
+  <meta property="og:title" content="IRONCLAD Strength &amp; Conditioning">
+  <meta property="og:description" content="No excuses. Just results. 64 classes a week, 18 coaches, one free day pass with your name on it.">
+  <meta property="og:type" content="website">
+  <!-- Replace with an absolute URL (https://your-domain.com/images/hero-deadlift.jpg) once deployed -->
+  <meta property="og:image" content="images/hero-deadlift.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230A0A0A'/%3E%3Cpath d='M14 10h36v8H38v28h12v8H14v-8h12V18H14z' fill='%2339FF14'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="header" data-header>
+    <div class="header__inner">
+      <a class="logo" href="#top" aria-label="IRONCLAD home">
+        <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M4 4h32v6H24v20h12v6H4v-6h12V10H4z"/><path class="logo__slash" d="M30 14l6-6v6l-6 6z"/></svg>
+        <span>IRONCLAD</span>
+      </a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="site-nav" data-burger>
+        <span class="burger__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="burger__label">Menu</span>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Main" data-nav>
+        <ul class="nav__list">
+          <li><a href="#programs"><span class="nav__num">01</span>Programs</a></li>
+          <li><a href="#schedule"><span class="nav__num">02</span>Schedule</a></li>
+          <li><a href="#coaches"><span class="nav__num">03</span>Coaches</a></li>
+          <li><a href="#pricing"><span class="nav__num">04</span>Pricing</a></li>
+          <li><a href="#results"><span class="nav__num">05</span>Results</a></li>
+        </ul>
+        <span class="nav__line" aria-hidden="true" data-nav-line></span>
+        <a class="btn btn--neon nav__cta" href="#pass">Free day pass</a>
+        <p class="nav__foot" aria-hidden="true">NO EXCUSES ✕ JUST RESULTS</p>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <img class="hero__img" src="images/hero-deadlift.jpg" alt="Athlete gripping a loaded barbell, mid-deadlift, on a rubber gym floor" width="1800" height="1200" fetchpriority="high">
+      <div class="hero__shade" aria-hidden="true"></div>
+      <p class="ghost hero__ghost" aria-hidden="true">IRONCLAD</p>
+      <div class="hero__content wrap">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Strength &amp; Conditioning ✕ Steelton</p>
+        <h1 class="hero__title" id="hero-title">
+          <span class="line">No excuses.</span>
+          <span class="line">Just <em class="neon">results.</em></span>
+        </h1>
+        <p class="hero__lede">Heavy barbells. Loud music. Coaches who know your name and your max. Walk in once and we'll show you what you're capable of.</p>
+        <div class="hero__ctas">
+          <a class="btn btn--neon" href="#pass">Claim a free day pass <span aria-hidden="true">→</span></a>
+          <a class="btn btn--ghost" href="#schedule">See today's classes</a>
+        </div>
+        <ul class="hero__facts">
+          <li><strong>5AM</strong> doors open</li>
+          <li><strong>0</strong> contracts</li>
+          <li><strong>24</strong> platforms</li>
+        </ul>
+      </div>
+      <div class="stamp" aria-hidden="true">
+        <span class="stamp__top">EST. 2014 ✕ STEELTON</span>
+        <span class="stamp__main">NO EXCUSES</span>
+        <span class="stamp__bot">IRONCLAD ✕ CERTIFIED</span>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee-wrap" aria-hidden="true"><div class="marquee">
+      <div class="marquee__track">
+        <span>LIFT HEAVY</span><i>✕</i><span>SWEAT HARDER</span><i>✕</i><span>SHOW UP</span><i>✕</i><span>NO EXCUSES</span><i>✕</i><span>CHALK UP</span><i>✕</i><span>REPEAT</span><i>✕</i>
+        <span>LIFT HEAVY</span><i>✕</i><span>SWEAT HARDER</span><i>✕</i><span>SHOW UP</span><i>✕</i><span>NO EXCUSES</span><i>✕</i><span>CHALK UP</span><i>✕</i><span>REPEAT</span><i>✕</i>
+      </div>
+    </div></div>
+
+    <!-- STATS -->
+    <section class="stats cut" aria-labelledby="stats-title">
+      <div class="wrap">
+        <h2 class="visually-hidden" id="stats-title">IRONCLAD by the numbers</h2>
+        <ul class="stats__grid">
+          <li class="stat" data-reveal>
+            <span class="stat__num"><span data-count="1240">0</span><sup>+</sup></span>
+            <span class="stat__label">Members strong</span>
+          </li>
+          <li class="stat" data-reveal>
+            <span class="stat__num"><span data-count="18">0</span></span>
+            <span class="stat__label">Certified coaches</span>
+          </li>
+          <li class="stat" data-reveal>
+            <span class="stat__num"><span data-count="22000">0</span></span>
+            <span class="stat__label">Sq ft of iron</span>
+          </li>
+          <li class="stat" data-reveal>
+            <span class="stat__num"><span data-count="64">0</span></span>
+            <span class="stat__label">Classes per week</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROGRAMS -->
+    <section class="programs section" id="programs" aria-labelledby="programs-title">
+      <p class="ghost ghost--right" aria-hidden="true">TRAIN</p>
+      <div class="wrap">
+        <header class="sec-head" data-reveal>
+          <p class="eyebrow">01 ✕ Programs</p>
+          <h2 class="sec-title" id="programs-title">Pick your <span class="neon">weapon.</span></h2>
+          <p class="sec-lede">Four disciplines. One standard. Every class is coached, scaled to you and built to make next month's you a problem.</p>
+        </header>
+        <ul class="programs__grid">
+          <li class="program" data-reveal>
+            <figure class="program__fig wipe"><img src="images/program-strength.jpg" alt="Lifter curling a barbell under hard studio light" width="800" height="1067" loading="lazy" decoding="async"></figure>
+            <div class="program__body">
+              <span class="program__num">01</span>
+              <h3 class="program__title">Strength</h3>
+              <p>Squat, bench, deadlift, press. Programmed in 8-week blocks with tracked numbers and real progressions.</p>
+              <p class="program__meta"><span>60 min</span><span>Barbell</span><span>All levels</span></p>
+            </div>
+          </li>
+          <li class="program" data-reveal>
+            <figure class="program__fig wipe"><img src="images/program-hiit.jpg" alt="Two athletes slamming battle ropes in a warehouse gym" width="800" height="531" loading="lazy" decoding="async"></figure>
+            <div class="program__body">
+              <span class="program__num">02</span>
+              <h3 class="program__title">HIIT</h3>
+              <p>Ropes, sleds, bikes and burpees. 45 minutes of intervals that leave nothing in the tank.</p>
+              <p class="program__meta"><span>45 min</span><span>Conditioning</span><span>Sweat: max</span></p>
+            </div>
+          </li>
+          <li class="program" data-reveal>
+            <figure class="program__fig wipe"><img src="images/program-boxing.jpg" alt="Boxer in wrapped hands and gloves, resting between rounds" width="800" height="1198" loading="lazy" decoding="async"></figure>
+            <div class="program__body">
+              <span class="program__num">03</span>
+              <h3 class="program__title">Boxing</h3>
+              <p>Footwork, combos, bag rounds and partner pad work. Learn to throw a real punch, then throw a thousand.</p>
+              <p class="program__meta"><span>50 min</span><span>Bags &amp; pads</span><span>Gloves provided</span></p>
+            </div>
+          </li>
+          <li class="program" data-reveal>
+            <figure class="program__fig wipe"><img src="images/program-mobility.jpg" alt="Athlete holding a deep lunge stretch on a mat in a concrete studio" width="800" height="534" loading="lazy" decoding="async"></figure>
+            <div class="program__body">
+              <span class="program__num">04</span>
+              <h3 class="program__title">Mobility</h3>
+              <p>Hips, shoulders, spine. The unglamorous work that keeps you lifting heavy into your seventies.</p>
+              <p class="program__meta"><span>40 min</span><span>Recovery</span><span>Low impact</span></p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SCHEDULE -->
+    <section class="schedule section cut cut--steel" id="schedule" aria-labelledby="schedule-title">
+      <div class="hazard" aria-hidden="true"></div>
+      <div class="wrap">
+        <header class="sec-head sec-head--row" data-reveal>
+          <div>
+            <p class="eyebrow">02 ✕ Class schedule</p>
+            <h2 class="sec-title" id="schedule-title">The week. <span class="neon">No <span class="nowrap">days off.</span></span></h2>
+          </div>
+          <p class="sec-lede">Pick a day, filter by discipline, grab a spot. Classes cap at 16 so every rep gets coached.</p>
+        </header>
+
+        <div class="sched" data-schedule>
+          <div class="sched__days" role="tablist" aria-label="Day of the week" data-days></div>
+          <div class="sched__filters" role="group" aria-label="Filter by class type" data-filters>
+            <span class="sched__filters-label">Filter</span>
+            <button type="button" class="chip" data-type="all" aria-pressed="true">All</button>
+            <button type="button" class="chip chip--strength" data-type="strength" aria-pressed="false">Strength</button>
+            <button type="button" class="chip chip--hiit" data-type="hiit" aria-pressed="false">HIIT</button>
+            <button type="button" class="chip chip--boxing" data-type="boxing" aria-pressed="false">Boxing</button>
+            <button type="button" class="chip chip--mobility" data-type="mobility" aria-pressed="false">Mobility</button>
+          </div>
+          <div class="sched__panel" role="tabpanel" tabindex="0" data-panel>
+            <p class="sched__count" aria-live="polite" data-count-label></p>
+            <ol class="sched__list" data-list></ol>
+            <div class="sched__empty" data-empty hidden>
+              <svg viewBox="0 0 160 60" aria-hidden="true"><rect x="0" y="27" width="160" height="6" fill="currentColor"/><rect x="14" y="8" width="12" height="44"/><rect x="28" y="14" width="8" height="32"/><rect x="124" y="14" width="8" height="32"/><rect x="134" y="8" width="12" height="44"/></svg>
+              <p class="sched__empty-title">Rest day for that one.</p>
+              <p data-empty-text>No classes match this filter today. Recovery counts, but so does showing up.</p>
+              <button type="button" class="btn btn--ghost btn--sm" data-reset>Show every class</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COACHES -->
+    <section class="coaches section" id="coaches" aria-labelledby="coaches-title">
+      <p class="ghost" aria-hidden="true">COACHES</p>
+      <div class="wrap">
+        <header class="sec-head" data-reveal>
+          <p class="eyebrow">03 ✕ Coaches</p>
+          <h2 class="sec-title" id="coaches-title">They'll push. <span class="neon">You'll <span class="nowrap">thank them.</span></span></h2>
+        </header>
+        <ul class="coaches__grid">
+          <li class="coach" data-reveal>
+            <figure class="coach__fig wipe"><img src="images/coach-theo.jpg" alt="Coach Theo Vance curling a dumbbell in black and white" width="700" height="525" loading="lazy" decoding="async"></figure>
+            <div class="coach__body">
+              <p class="coach__role">Head of Strength</p>
+              <h3 class="coach__name">Theo Vance</h3>
+              <dl class="coach__pr"><dt>Deadlift PR</dt><dd>285 kg</dd></dl>
+              <p class="coach__quote">“Bar speed doesn't lie. Neither do I.”</p>
+            </div>
+          </li>
+          <li class="coach" data-reveal>
+            <figure class="coach__fig wipe"><img src="images/coach-dana.jpg" alt="Coach Dana Ruiz throwing a knee strike in a boxing ring" width="700" height="1048" loading="lazy" decoding="async"></figure>
+            <div class="coach__body">
+              <p class="coach__role">Boxing Lead</p>
+              <h3 class="coach__name">Dana Ruiz</h3>
+              <dl class="coach__pr"><dt>Amateur record</dt><dd>21–3</dd></dl>
+              <p class="coach__quote">“Hands up. Chin down. Again.”</p>
+            </div>
+          </li>
+          <li class="coach" data-reveal>
+            <figure class="coach__fig wipe"><img src="images/coach-marcus.jpg" alt="Coach Marcus Bell standing in a dim gym, wrapping his hands" width="700" height="456" loading="lazy" decoding="async"></figure>
+            <div class="coach__body">
+              <p class="coach__role">HIIT &amp; Conditioning</p>
+              <h3 class="coach__name">Marcus Bell</h3>
+              <dl class="coach__pr"><dt>2K row</dt><dd>6:21</dd></dl>
+              <p class="coach__quote">“Your lungs will forgive you. Eventually.”</p>
+            </div>
+          </li>
+          <li class="coach" data-reveal>
+            <figure class="coach__fig wipe"><img src="images/coach-rae.jpg" alt="Coach Rae Lind holding a strict push-up on a dark gym floor" width="700" height="467" loading="lazy" decoding="async"></figure>
+            <div class="coach__body">
+              <p class="coach__role">Mobility &amp; Bodyweight</p>
+              <h3 class="coach__name">Rae Lind</h3>
+              <dl class="coach__pr"><dt>Strict push-ups</dt><dd>62</dd></dl>
+              <p class="coach__quote">“Range of motion is a strength.”</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="pricing section cut cut--steel" id="pricing" aria-labelledby="pricing-title">
+      <div class="wrap">
+        <header class="sec-head sec-head--center" data-reveal>
+          <p class="eyebrow">04 ✕ Membership</p>
+          <h2 class="sec-title" id="pricing-title">Pay less. <span class="neon">Lift more.</span></h2>
+          <p class="sec-lede">No contracts, no sign-up fees, no sales pitch at the front desk. Freeze any time.</p>
+        </header>
+
+        <div class="billing" role="group" aria-label="Billing period" data-billing>
+          <button type="button" class="billing__opt" data-period="monthly" aria-pressed="true">Monthly</button>
+          <button type="button" class="billing__opt" data-period="yearly" aria-pressed="false">Yearly <span class="save">Save 20%</span></button>
+          <span class="billing__thumb" aria-hidden="true"></span>
+        </div>
+        <p class="visually-hidden" aria-live="polite" data-billing-live></p>
+
+        <ul class="plans">
+          <li class="plan" data-reveal>
+            <h3 class="plan__name">Grind</h3>
+            <p class="plan__for">Open gym, your rules.</p>
+            <p class="plan__price"><span class="plan__cur">$</span><span data-price data-monthly="49" data-yearly="39">49</span><span class="plan__per">/mo</span></p>
+            <p class="plan__bill" data-bill data-monthly="Billed monthly. Cancel any time." data-yearly="Billed $468 yearly. Two months on us.">Billed monthly. Cancel any time.</p>
+            <ul class="plan__list">
+              <li>24/7 open gym access</li>
+              <li>Platforms, racks &amp; free weights</li>
+              <li>Monthly InBody scan</li>
+              <li class="is-off">Group classes</li>
+            </ul>
+            <a class="btn btn--ghost btn--block" href="#pass">Start with a free day</a>
+          </li>
+          <li class="plan plan--hot" data-reveal>
+            <p class="plan__badge">Most chosen</p>
+            <h3 class="plan__name">Ironclad</h3>
+            <p class="plan__for">Unlimited classes. Real coaching.</p>
+            <p class="plan__price"><span class="plan__cur">$</span><span data-price data-monthly="89" data-yearly="71">89</span><span class="plan__per">/mo</span></p>
+            <p class="plan__bill" data-bill data-monthly="Billed monthly. Cancel any time." data-yearly="Billed $852 yearly. Two months on us.">Billed monthly. Cancel any time.</p>
+            <ul class="plan__list">
+              <li>Everything in Grind</li>
+              <li>Unlimited group classes</li>
+              <li>Quarterly strength testing</li>
+              <li>Members-only app &amp; programming</li>
+            </ul>
+            <a class="btn btn--neon btn--block" href="#pass">Claim your free day</a>
+          </li>
+          <li class="plan" data-reveal>
+            <h3 class="plan__name">Forged</h3>
+            <p class="plan__for">One-on-one. Zero guesswork.</p>
+            <p class="plan__price"><span class="plan__cur">$</span><span data-price data-monthly="149" data-yearly="119">149</span><span class="plan__per">/mo</span></p>
+            <p class="plan__bill" data-bill data-monthly="Billed monthly. Cancel any time." data-yearly="Billed $1,428 yearly. Two months on us.">Billed monthly. Cancel any time.</p>
+            <ul class="plan__list">
+              <li>Everything in Ironclad</li>
+              <li>4 personal sessions a month</li>
+              <li>Custom nutrition plan</li>
+              <li>Recovery room &amp; sauna</li>
+            </ul>
+            <a class="btn btn--ghost btn--block" href="#pass">Book a consult</a>
+          </li>
+        </ul>
+        <p class="pricing__note">Students &amp; first responders get 15% off any plan. Show ID at the desk.</p>
+      </div>
+    </section>
+
+    <!-- RESULTS -->
+    <section class="results section" id="results" aria-labelledby="results-title">
+      <img class="results__bg" src="images/testimonial-chalk.jpg" alt="" width="1400" height="933" loading="lazy" decoding="async">
+      <div class="wrap">
+        <header class="sec-head" data-reveal>
+          <p class="eyebrow">05 ✕ Transformations</p>
+          <h2 class="sec-title" id="results-title">Receipts, <span class="neon">not promises.</span></h2>
+        </header>
+        <ul class="results__grid">
+          <li class="result" data-reveal>
+            <p class="result__metric"><span class="result__from">62</span><span class="result__arrow" aria-hidden="true">→</span><span class="result__to">140</span><span class="result__unit">kg deadlift</span></p>
+            <p class="visually-hidden">Deadlift went from 62 to 140 kilograms.</p>
+            <blockquote><p>“I walked in scared of the barbell. Ten months later Theo had me pulling 140 in front of the whole gym. I cried a little. Nobody judged.”</p></blockquote>
+            <p class="result__who"><strong>Priya S.</strong> ✕ Member since 2023 ✕ Strength</p>
+          </li>
+          <li class="result" data-reveal>
+            <p class="result__metric"><span class="result__from">118</span><span class="result__arrow" aria-hidden="true">→</span><span class="result__to">94</span><span class="result__unit">kg bodyweight</span></p>
+            <p class="visually-hidden">Bodyweight went from 118 to 94 kilograms.</p>
+            <blockquote><p>“Six AM HIIT, four days a week, for a year. Marcus never once let me coast. Down 24 kilos and I can finally run with my kids.”</p></blockquote>
+            <p class="result__who"><strong>Jordan T.</strong> ✕ Member since 2022 ✕ HIIT</p>
+          </li>
+          <li class="result" data-reveal>
+            <p class="result__metric"><span class="result__from">0</span><span class="result__arrow" aria-hidden="true">→</span><span class="result__to">3</span><span class="result__unit">amateur bouts</span></p>
+            <p class="visually-hidden">From zero to three amateur boxing bouts.</p>
+            <blockquote><p>“Came for cardio. Dana saw something and kept saying ‘again.’ Now I've had three fights and the best shape of my life at 41.”</p></blockquote>
+            <p class="result__who"><strong>Mel K.</strong> ✕ Member since 2021 ✕ Boxing</p>
+          </li>
+        </ul>
+        <p class="results__fine">Demo testimonials for a fictional gym. Individual results vary, effort does not.</p>
+      </div>
+    </section>
+
+    <!-- FREE PASS -->
+    <section class="pass section cut cut--neon" id="pass" aria-labelledby="pass-title">
+      <div class="wrap pass__grid">
+        <div class="pass__intro" data-reveal>
+          <p class="eyebrow eyebrow--dark">06 ✕ Free day pass</p>
+          <h2 class="sec-title" id="pass-title">One day. <br>On us. <br>No catch.</h2>
+          <p>Any class, full gym access and a coach to show you around. Bring water, a towel and something to prove.</p>
+          <ul class="pass__ticks">
+            <li>Valid 30 days from sign-up</li>
+            <li>No credit card required</li>
+            <li>Bring a friend for free</li>
+          </ul>
+        </div>
+
+        <div class="pass__card" data-reveal>
+          <form class="form" novalidate data-form>
+            <div class="field">
+              <label for="f-name">Full name</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err">
+              <p class="field__err" id="f-name-err"></p>
+            </div>
+            <div class="field">
+              <label for="f-email">Email</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="f-email-err">
+              <p class="field__err" id="f-email-err"></p>
+            </div>
+            <div class="field">
+              <label for="f-phone">Phone <span class="opt">(optional)</span></label>
+              <input id="f-phone" name="phone" type="tel" autocomplete="tel" aria-describedby="f-phone-err">
+              <p class="field__err" id="f-phone-err"></p>
+            </div>
+            <div class="field">
+              <label for="f-goal">Main goal</label>
+              <select id="f-goal" name="goal" required aria-describedby="f-goal-err">
+                <option value="">Choose one</option>
+                <option>Get stronger</option>
+                <option>Lose fat</option>
+                <option>Learn to box</option>
+                <option>Move without pain</option>
+                <option>All of the above</option>
+              </select>
+              <p class="field__err" id="f-goal-err"></p>
+            </div>
+            <div class="field field--full">
+              <label for="f-class">First class <span class="opt">(optional, pick one from the schedule)</span></label>
+              <input id="f-class" name="first_class" type="text" placeholder="e.g. Mon 6:00 AM, Barbell Basics">
+            </div>
+            <button class="btn btn--dark btn--block form__submit" type="submit" data-submit>
+              <span class="form__label">Claim my free pass</span>
+            </button>
+            <p class="form__fine">We'll text or email once to confirm. That's it.</p>
+          </form>
+          <div class="form__success" data-success hidden tabindex="-1">
+            <p class="form__success-kicker">Pass issued</p>
+            <p class="form__success-title">You're in.</p>
+            <p>Show this code at the front desk: <strong class="form__code" data-code>IC-0000</strong></p>
+            <p>Check your inbox for directions and what to bring. See you on the floor.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="hazard" aria-hidden="true"></div>
+    <div class="wrap footer__grid">
+      <div class="footer__brand">
+        <a class="logo" href="#top" aria-label="IRONCLAD, back to top">
+          <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M4 4h32v6H24v20h12v6H4v-6h12V10H4z"/><path class="logo__slash" d="M30 14l6-6v6l-6 6z"/></svg>
+          <span>IRONCLAD</span>
+        </a>
+        <p>Strength &amp; conditioning for people who'd rather earn it.</p>
+      </div>
+      <div>
+        <h2 class="footer__h">Find us</h2>
+        <address>400 Forge Street, Unit 9<br>Steelton, ST 00000<br><a href="tel:+15550142277">(555) 014-2277</a><br><a href="mailto:hello@ironcladgym.com">hello@ironcladgym.com</a></address>
+      </div>
+      <div>
+        <h2 class="footer__h">Hours</h2>
+        <dl class="hours">
+          <div><dt>Mon–Fri</dt><dd>5AM–11PM</dd></div>
+          <div><dt>Sat</dt><dd>7AM–8PM</dd></div>
+          <div><dt>Sun</dt><dd>8AM–6PM</dd></div>
+        </dl>
+      </div>
+      <div>
+        <h2 class="footer__h">Follow</h2>
+        <ul class="footer__social">
+          <li><a href="#top">Instagram</a></li>
+          <li><a href="#top">YouTube</a></li>
+          <li><a href="#top">TikTok</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer__bottom">
+      <p>© <span data-year>2026</span> IRONCLAD Strength &amp; Conditioning. Fictional demo business.</p>
+      <!-- DEMO CREDIT: remove before handing this template to a client -->
+      <p class="demo-credit">Template by <a href="../../templates.html">Abel Delgadillo</a></p>
+    </div>
+  </footer>
+</body>
+</html>

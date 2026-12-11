@@ -1,0 +1,627 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Ensures relative paths work at /templates/coffee-shop without a trailing slash. Safe to remove when hosting at a domain root. -->
+  <script>if(!/\/$|\.html?$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Hearth Coffee · Neighborhood Café &amp; Roastery</title>
+  <meta name="description" content="Hearth Coffee is a cozy neighborhood café and small-batch roastery. House-roasted espresso, fresh bakes, hearty breakfasts, open mics and cupping classes. Pull up a chair.">
+  <meta name="theme-color" content="#3A2A1E">
+  <meta property="og:title" content="Hearth Coffee · Slow mornings start here">
+  <meta property="og:description" content="A cozy neighborhood café and roastery. House-roasted coffee, warm bakes and a chair with your name on it.">
+  <meta property="og:type" content="website">
+  <!-- Replace with an absolute URL once deployed, e.g. https://hearthcoffee.com/images/hero-latte-pour.jpg -->
+  <meta property="og:image" content="images/hero-latte-pour.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23C0643B'/%3E%3Cpath d='M17 30h26v6a13 13 0 0 1-26 0z' fill='%23FAF5EE'/%3E%3Cpath d='M43 32h3a5 5 0 0 1 0 10h-4' fill='none' stroke='%23FAF5EE' stroke-width='3'/%3E%3Cpath d='M25 24c-3-4 3-6 0-10M33 24c-3-4 3-6 0-10' fill='none' stroke='%23FAF5EE' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&family=Young+Serif&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Reusable hand-drawn SVG symbols -->
+  <svg width="0" height="0" class="sr-only" aria-hidden="true" focusable="false">
+    <symbol id="i-bean" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="7" ry="10" transform="rotate(30 12 12)" fill="currentColor"/><path d="M8 4.5c5 3 3 11 8 15" fill="none" stroke="var(--cream)" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.5-9.3C1 8.2 3.4 4.5 7 4.5c2.1 0 3.6 1.1 5 3 1.4-1.9 2.9-3 5-3 3.6 0 6 3.7 4.5 7.2C19.5 16.4 12 21 12 21z" fill="currentColor"/></symbol>
+    <symbol id="i-bubble" viewBox="0 0 24 24"><path d="M12 3.5c5.2 0 9 3.4 9 7.7s-3.8 7.7-9 7.7c-1 0-2-.1-2.9-.4L4 20.5l1.6-4C4 15 3 13.2 3 11.2 3 6.9 6.8 3.5 12 3.5z" fill="currentColor"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12.5c5-.6 10-.3 15 .2M13.5 6.5c2 2.2 4 4 6 6-2.2 1.6-4.2 3.4-6 5.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <header class="site-header" data-header>
+    <div class="site-header__inner">
+      <a class="logo" href="#top" aria-label="Hearth Coffee, back to top">
+        <svg class="logo__cup" viewBox="0 0 48 48" aria-hidden="true">
+          <path class="logo__steam" d="M18 15c-3-4 3-6 0-10M26 15c-3-4 3-6 0-10" />
+          <path d="M8 20h28v6a14 14 0 0 1-28 0z" fill="currentColor"/>
+          <path d="M36 22h3a5 5 0 0 1 0 10h-4" fill="none" stroke="currentColor" stroke-width="3"/>
+        </svg>
+        <span class="logo__word">Hearth<span class="logo__sub">Coffee &amp; Roastery</span></span>
+      </a>
+
+      <span class="open-badge" data-open-badge><span class="open-badge__dot" aria-hidden="true"></span><span data-open-text>Checking hours…</span></span>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span class="nav-toggle__cup" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="nav-toggle__label">Menu</span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main" data-nav>
+        <ul>
+          <li><a href="#beans">Our beans</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gram">Gallery</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#visit">Visit</a></li>
+          <li class="site-nav__cta"><a href="#letter">The Hearth Letter</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero texture-kraft" id="top" aria-labelledby="hero-title">
+      <svg class="ring ring--hero" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="78" /><circle cx="100" cy="100" r="70" class="ring__inner"/><path d="M168 64c8 12 10 26 6 40" class="ring__drip"/></svg>
+      <div class="hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow"><svg class="eyebrow__bean" aria-hidden="true"><use href="#i-bean"/></svg> Neighborhood café &amp; roastery · since 2014</p>
+          <h1 class="hero__title" id="hero-title">Slow mornings start&nbsp;<em>here.</em></h1>
+          <p class="hero__lede">Pull up a chair. We roast our beans out back every Tuesday and Friday, bake from 5&nbsp;a.m., and save the comfy armchair for whoever gets here first.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#menu">See the menu <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn--ghost" href="#visit">Find us</a>
+          </div>
+
+          <div class="hours-ticket" aria-live="polite">
+            <span class="hours-ticket__label">Today</span>
+            <p class="hours-ticket__time"><span data-today-name>Open daily</span> <strong data-today-hours>7 a.m. – 6 p.m.</strong></p>
+            <p class="hours-ticket__note" data-today-note>The kettle's always on.</p>
+          </div>
+        </div>
+
+        <div class="hero__art">
+          <figure class="print print--hero">
+            <img src="images/hero-latte-pour.jpg" alt="A barista pours steamed milk into a cappuccino, forming latte art" width="1100" height="1300" fetchpriority="high">
+            <figcaption>Morning pour, 7:02 a.m.</figcaption>
+          </figure>
+          <span class="tape tape--tl" aria-hidden="true"></span>
+          <span class="tape tape--br" aria-hidden="true"></span>
+
+          <svg class="stamp" viewBox="0 0 160 160" role="img" aria-label="Roasted in-house stamp">
+            <defs><path id="stampCircle" d="M80,80 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs>
+            <circle cx="80" cy="80" r="76" class="stamp__ring"/>
+            <circle cx="80" cy="80" r="42" class="stamp__ring stamp__ring--thin"/>
+            <g class="stamp__spin"><text><textPath href="#stampCircle" startOffset="0">ROASTED IN-HOUSE · SMALL BATCH · ROASTED IN-HOUSE ·</textPath></text></g>
+            <g transform="translate(80 80)">
+              <ellipse rx="13" ry="19" transform="rotate(28)" class="stamp__bean"/>
+              <path d="M-6 -15c9 6 3 22 12 30" class="stamp__crease"/>
+            </g>
+          </svg>
+
+          <svg class="steam-cup" viewBox="0 0 140 150" aria-hidden="true">
+            <path class="steam steam--1" d="M52 62c-10-12 10-18 0-30s8-18 2-26"/>
+            <path class="steam steam--2" d="M72 62c-10-12 10-18 0-30s8-18 2-26"/>
+            <path class="steam steam--3" d="M92 62c-10-12 10-18 0-30s8-18 2-26"/>
+            <path class="steam-cup__body" d="M28 72c-1 0 0 0 0 0h86c1 22-4 44-22 54-12 6-30 6-42 0-18-10-23-32-22-54z"/>
+            <path class="steam-cup__handle" d="M113 84c18-6 26 14 6 22-4 2-8 3-12 3"/>
+            <path class="steam-cup__saucer" d="M14 132c30 10 86 10 114 0"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <svg class="wave wave--to-cream" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 34c120-22 220-26 360-8s250 34 380 22 210-40 360-36 250 30 340 26v32H0z"/></svg>
+
+    <!-- ABOUT / BEANS -->
+    <section class="beans texture-paper" id="beans" aria-labelledby="beans-title">
+      <div class="container beans__grid">
+        <div class="beans__photos reveal">
+          <figure class="print print--tilt-l">
+            <img src="images/about-pour-over.jpg" alt="Pour-over coffee brewing in glass drippers on a wooden counter" width="800" height="1000" loading="lazy" decoding="async">
+            <figcaption>Slow on purpose</figcaption>
+          </figure>
+          <figure class="print print--tilt-r print--small">
+            <img src="images/about-roasted-beans.jpg" alt="A bowl of freshly roasted coffee beans" width="700" height="700" loading="lazy" decoding="async">
+            <figcaption>Friday's batch</figcaption>
+          </figure>
+        </div>
+
+        <div class="beans__copy reveal">
+          <p class="eyebrow">Our beans</p>
+          <h2 class="section-title">Roasted thirty steps from your&nbsp;cup.</h2>
+          <p class="dropcap">Hearth started with a secondhand 5-kilo roaster, a leaky back room and a very patient landlord. Twelve years later, Marisol and Theo still roast every batch by hand, by ear and by nose, listening for first crack the way some folks listen for a kettle.</p>
+          <p>We buy green coffee directly from three farms we've visited (and plan to keep visiting), pay well above fair-trade minimums, and roast just enough for the week so nothing sits on a shelf getting sad.</p>
+
+          <ul class="bean-stats" aria-label="Roastery at a glance">
+            <li><strong>3</strong><span>partner farms in Huila, Sidama &amp; Cerrado</span></li>
+            <li><strong>2×</strong><span>roast days a week: Tue &amp; Fri</span></li>
+            <li><strong>6</strong><span>days max from roaster to cup</span></li>
+          </ul>
+
+          <div class="roast-meter" aria-label="House blend roast level: medium">
+            <span class="roast-meter__label">House blend</span>
+            <span class="roast-meter__track" aria-hidden="true"><span class="roast-meter__pin"></span></span>
+            <span class="roast-meter__ends" aria-hidden="true"><span>Light</span><span>Medium</span><span>Dark</span></span>
+            <p class="roast-meter__notes">Notes of <em>brown sugar, red apple &amp; cocoa nib</em></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <svg class="wave wave--to-oat" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40c140 20 260 26 400 10s240-38 380-34 230 34 380 32 200-22 280-28v50H0z"/></svg>
+
+    <!-- MENU -->
+    <section class="menu texture-kraft" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Main board</p>
+          <h2 class="section-title" id="menu-title">What we're pouring</h2>
+          <p class="section-lede">Prices update as you build your cup. Ask about decaf; every espresso drink can go half-caf too.</p>
+        </header>
+
+        <div class="board reveal">
+          <div class="board__frame">
+            <div class="board__top">
+              <div class="tabs" role="tablist" aria-label="Menu categories" data-tabs>
+                <button class="tab" role="tab" id="tab-coffee" aria-controls="panel-coffee" aria-selected="true" tabindex="0">Coffee <span class="tab__count" data-count="coffee"></span></button>
+                <button class="tab" role="tab" id="tab-tea" aria-controls="panel-tea" aria-selected="false" tabindex="-1">Tea &amp; Not-Coffee <span class="tab__count" data-count="tea"></span></button>
+                <button class="tab" role="tab" id="tab-bakery" aria-controls="panel-bakery" aria-selected="false" tabindex="-1">Bakery <span class="tab__count" data-count="bakery"></span></button>
+                <button class="tab" role="tab" id="tab-breakfast" aria-controls="panel-breakfast" aria-selected="false" tabindex="-1">Breakfast <span class="tab__count" data-count="breakfast"></span></button>
+              </div>
+
+              <div class="diet" role="group" aria-label="Dietary filters">
+                <span class="diet__label">Show only</span>
+                <button class="chip" type="button" aria-pressed="false" data-diet="v"><span class="chip__mark" aria-hidden="true">V</span> Vegan</button>
+                <button class="chip" type="button" aria-pressed="false" data-diet="gf"><span class="chip__mark" aria-hidden="true">GF</span> Gluten-free</button>
+              </div>
+            </div>
+
+            <div class="builder" data-builder>
+              <fieldset class="builder__set">
+                <legend>Cup size</legend>
+                <div class="seg">
+                  <input type="radio" name="size" id="size-s" value="0" checked><label for="size-s">S <small>8 oz</small></label>
+                  <input type="radio" name="size" id="size-m" value="0.6"><label for="size-m">M <small>12 oz</small></label>
+                  <input type="radio" name="size" id="size-l" value="1.1"><label for="size-l">L <small>16 oz</small></label>
+                </div>
+              </fieldset>
+              <fieldset class="builder__set">
+                <legend>Milk</legend>
+                <div class="seg">
+                  <input type="radio" name="milk" id="milk-whole" value="0" data-label="whole milk" checked><label for="milk-whole">Whole</label>
+                  <input type="radio" name="milk" id="milk-oat" value="0.75" data-label="oat milk"><label for="milk-oat">Oat <small>+75¢</small></label>
+                  <input type="radio" name="milk" id="milk-almond" value="0.75" data-label="almond milk"><label for="milk-almond">Almond <small>+75¢</small></label>
+                </div>
+              </fieldset>
+              <p class="builder__note"><span class="sr-only" aria-live="polite" data-price-status></span><span aria-hidden="true">✶</span> Espresso &amp; cortado are always one size. Milk swaps apply to drinks marked <span class="milk-dot" aria-hidden="true"></span><span class="sr-only">with milk</span>.</p>
+            </div>
+
+            <!-- COFFEE -->
+            <div class="panel" role="tabpanel" id="panel-coffee" aria-labelledby="tab-coffee" tabindex="0" data-panel="coffee">
+              <ul class="items">
+                <li class="item" data-tags="v gf" data-base="3.00">
+                  <div class="item__row"><h3 class="item__name">Espresso</h3><span class="item__dots" aria-hidden="true"></span><span class="item__price" data-price>$3.00</span></div>
+                  <p class="item__desc">A double shot of the house blend. Syrupy, chocolatey, a little bright.</p>
+                  <ul class="tags"><li class="tag">V</li><li class="tag">GF</li></ul>
+                </li>
+                <li class="item" data-tags="v gf" data-base="2.75" data-sized>
+                  <div class="item__row"><h3 class="item__name">Hearth Drip</h3><span class="item__dots" aria-hidden="true"></span><span class="item__price" data-price>$2.75</span></div>
+                  <p class="item__desc">This week's batch brew. Free refills if you're staying a while.</p>
+                  <ul class="tags"><li class="tag">V</li><li class="tag">GF</li><li class="tag tag--sticker">Refills</li></ul>
+                </li>
+                <li class="item" data-tags="v gf" data-base="3.25" data-sized>
+                  <div class="item__row"><h3 class="item__name">Americano</h3><span class="item__dots" aria-hidden="true"></span><span class="item__price" data-price>$3.25</span></div>
+                  <p class="item__desc">Two shots, hot water, nothing to hide.</p>
+                  <ul class="tags"><li class="tag">V</li><li class="tag">GF</li></ul>
+                </li>
+                <li class="item" data-tags="gf" data-base="4.00" data-milk>
+                  <div class="item__row"><h3 class="item__name">Cortado</h3><span class="item__dots" aria-hidden="true"></span><span class="item__price" data-price>$4.00</span></div>
+                  <p class="item__desc">Equal parts espresso and warm milk, served in a little glass.</p>
+                  <ul class="tags"><li class="tag">GF</li></ul>
+                </li>
+                <li class="item" data-tags="gf" data-base="4.25" data-sized data-milk>
+                  <div class="item__row"><h3 class="item__name">Cappuccino</h3><span class="item__dots" aria-hidden="true"></span><span class="item__price" data-price>$4.25</span></div>
+                  <p class="item__desc">Tall foam, short wait. Cinnamon on top if you're feeling it.</p>
+                  <ul class="tags"><li class="tag">GF</li></ul>
+                </li>
+                <li class="item" data-tags="gf" data-base="4.50" data-sized data-milk>
+                  <div class="item__row"><h3 class="item__name">Hearth Latte</h3><span class="item__dots" aria-hidden="true"></span><span class="item__price" data-price>$4.50</span></div>
+                  <p class="item__desc">Silky, steady, with a heart on top (a tulip if you ask nicely).</p>
+                  <ul class="tags"><li class="tag">GF</li><li class="tag tag--sticker">House fave</li></ul>
+                </li>
+                <li class="item" data-tags="gf" data-base="5.25" data-sized data-milk>
+                  <div class="item__row"><h3 class="item__name">Maple Brown-Butter Latte</h3><span class="item__dots" aria-hidden="true"></span><span class="item__price" data-price>$5.25</span></div>
+                  <p class="item__desc">Vermont maple, a whisper of brown butter, flaky salt.</p>
+                  <ul class="tags"><li class="tag">GF</li><li class="tag tag--sticker">Seasonal</li></ul>
+                </li>
+                <li class="item" data-tags="gf" data-base="5.00" data-sized data-milk>
+                  <div class="item__row"><h3 class="item__name">Mocha</h3><span class="item__dots" aria-hidden="true"></span><span class="item__price" data-price>$5.00</span></div>
+                  <p class="item__desc">Espresso and house-made 70% chocolate sauce.</p>
+                  <ul class="tags"><li class="tag">GF</li></ul>
+                </li>
+                <li class="item" data-tags="v gf" data-base="4.50" data-sized>
+                  <div class="item__row"><h3 class="item__name">Slow Cold Brew</h3><span class="item__dots" aria-hidden="true"></span><span class="item__price" data-price>$4.50</span></div>
+                  <p class="item__desc">Steeped 18 hours. Smooth as a Sunday.</p>
+                  <ul class="tags"><li class="tag">V</li><li class="tag">GF</li></ul>
+                </li>
+              </ul>
+            </div>
+
+            <!-- TEA -->
+            <div class="panel" role="tabpanel" id="panel-tea" aria-labelledby="tab-tea" tabindex="0" data-panel="tea" hidden>
+              <ul class="items">
+                <li class="item" data-tags="gf" data-base="4.75" data-sized data-milk>
+                  <div class="item__row"><h3 class="item__name">Stovetop Chai</h3><span class="item__dots" aria-hidden="true"></span><span class="item__price" data-price>$4.75</span></div>
+                  <p class="item__desc">Simmered in-house with ginger, clove, black pepper and a lot of love.</p>
+                  <ul class="tags"><li class="tag">GF</li><li class="tag tag--sticker">House fave</li></ul>
+                </li>
+                <li class="item" data-tags="gf" data-base="5.00" data-sized data-milk>
+                  <div class="item__row"><h3 class="item__name">Ceremonial Matcha</h3><span class="item__dots" aria-hidden="true"></span><span class="item__price" data-price>$5.00</span></div>
+                  <p class="item__desc">Whisked to order. Grassy, sweet, very green.</p>
+                  <ul class="tags"><li class="tag">GF</li></ul>
+                </li>
+                <li class="item" data-tags="v gf" data-base="3.50">
+                  <div class="item__row"><h3 class="item__name">Pot of Loose Leaf</h3><span class="item__dots" aria-hidden="true"></span><span class="item__price" data-price>$3.50</span></div>
+                  <p class="item__desc">Earl Grey, sencha, chamomile or mint. Serves one, or two who share.</p>
+                  <ul class="tags"><li class="tag">V</li><li class="tag">GF</li></ul>
+                </li>
+                <li class="item" data-tags="gf" data-base="4.00" data-sized data-milk>
+                  <div class="item__row"><h3 class="item__name">Real Hot Chocolate</h3><span class="item__dots" aria-hidden="true"></span><span class="item__price" data-price>$4.00</span></div>
+                  <p class="item__desc">Melted dark chocolate, not powder. Toasted marshmallow on request.</p>
+                  <ul class="tags"><li class="tag">GF</li></ul>
+                </li>
+                <li class="item" data-tags="v gf" data-base="4.50" data-sized>
+                  <div class="item__row"><h3 class="item__name">Golden Steamer</h3><span class="item__dots" aria-hidden="true"></span><span class="item__price" data-price>$4.50</span></div>
+                  <p class="item__desc">Turmeric, ginger and honey-free date syrup with steamed oat milk.</p>
+                  <ul class="tags"><li class="tag">V</li><li class="tag">GF</li></ul>
+                </li>
+                <li class="item" data-tags="v gf" data-base="3.75">
+                  <div class="item__row"><h3 class="item__name">Hibiscus Iced Tea</h3><span class="item__dots" aria-hidden="true"></span><span class="item__price" data-price>$3.75</span></div>
+                  <p class="item__desc">Tart, ruby red, a squeeze of orange.</p>
+                  <ul class="tags"><li class="tag">V</li><li class="tag">GF</li></ul>
+                </li>
+              </ul>
+            </div>
+
+            <!-- BAKERY -->
+            <div class="panel" role="tabpanel" id="panel-bakery" aria-labelledby="tab-bakery" tabindex="0" data-panel="bakery" hidden>
+              <ul class="items">
+                <li class="item" data-tags="" data-base="3.75">
+                  <div class="item__row"><h3 class="item__name">Butter Croissant</h3><span class="item__dots" aria-hidden="true"></span><span class="item__price">$3.75</span></div>
+                  <p class="item__desc">Three-day laminated. Expect crumbs on your sweater.</p>
+                </li>
+                <li class="item" data-tags="" data-base="4.25">
+                  <div class="item__row"><h3 class="item__name">Cardamom Morning Bun</h3><span class="item__dots" aria-hidden="true"></span><span class="item__price">$4.25</span></div>
+                  <p class="item__desc">Orange zest, cardamom sugar, gone by 10.</p>
+                  <ul class="tags"><li class="tag tag--sticker">Sells out</li></ul>
+                </li>
+                <li class="item" data-tags="" data-base="3.00">
+                  <div class="item__row"><h3 class="item__name">Brown Butter Cookie</h3><span class="item__dots" aria-hidden="true"></span><span class="item__price">$3.00</span></div>
+                  <p class="item__desc">Chunks of dark chocolate, flaky salt, chewy middle.</p>
+                </li>
+                <li class="item" data-tags="v" data-base="3.75">
+                  <div class="item__row"><h3 class="item__name">Blueberry Oat Muffin</h3><span class="item__dots" aria-hidden="true"></span><span class="item__price">$3.75</span></div>
+                  <p class="item__desc">Bursting berries and a crumbly oat lid.</p>
+                  <ul class="tags"><li class="tag">V</li></ul>
+                </li>
+                <li class="item" data-tags="gf" data-base="4.50">
+                  <div class="item__row"><h3 class="item__name">Olive Oil Orange Cake</h3><span class="item__dots" aria-hidden="true"></span><span class="item__price">$4.50</span></div>
+                  <p class="item__desc">Almond flour, candied peel, a slice that's somehow still moist on day two.</p>
+                  <ul class="tags"><li class="tag">GF</li></ul>
+                </li>
+                <li class="item" data-tags="v gf" data-base="3.50">
+                  <div class="item__row"><h3 class="item__name">Banana Walnut Loaf</h3><span class="item__dots" aria-hidden="true"></span><span class="item__price">$3.50</span></div>
+                  <p class="item__desc">Toasted and buttered (with vegan butter) if you like.</p>
+                  <ul class="tags"><li class="tag">V</li><li class="tag">GF</li></ul>
+                </li>
+              </ul>
+            </div>
+
+            <!-- BREAKFAST -->
+            <div class="panel" role="tabpanel" id="panel-breakfast" aria-labelledby="tab-breakfast" tabindex="0" data-panel="breakfast" hidden>
+              <ul class="items">
+                <li class="item" data-tags="v" data-base="9.50">
+                  <div class="item__row"><h3 class="item__name">Smashed Avo Toast</h3><span class="item__dots" aria-hidden="true"></span><span class="item__price">$9.50</span></div>
+                  <p class="item__desc">Sourdough, lime, chili crisp, pickled shallot.</p>
+                  <ul class="tags"><li class="tag">V</li></ul>
+                </li>
+                <li class="item" data-tags="" data-base="8.75">
+                  <div class="item__row"><h3 class="item__name">The Hearth Sandwich</h3><span class="item__dots" aria-hidden="true"></span><span class="item__price">$8.75</span></div>
+                  <p class="item__desc">Soft egg, sharp cheddar, tomato jam on a toasted bun.</p>
+                  <ul class="tags"><li class="tag tag--sticker">House fave</li></ul>
+                </li>
+                <li class="item" data-tags="" data-base="7.50">
+                  <div class="item__row"><h3 class="item__name">Ricotta &amp; Honey Toast</h3><span class="item__dots" aria-hidden="true"></span><span class="item__price">$7.50</span></div>
+                  <p class="item__desc">Whipped ricotta, local wildflower honey, black pepper.</p>
+                </li>
+                <li class="item" data-tags="v gf" data-base="6.50">
+                  <div class="item__row"><h3 class="item__name">Overnight Oats</h3><span class="item__dots" aria-hidden="true"></span><span class="item__price">$6.50</span></div>
+                  <p class="item__desc">Oat milk, chia, roasted plums, toasted coconut.</p>
+                  <ul class="tags"><li class="tag">V</li><li class="tag">GF</li></ul>
+                </li>
+                <li class="item" data-tags="" data-base="10.50">
+                  <div class="item__row"><h3 class="item__name">Brioche French Toast</h3><span class="item__dots" aria-hidden="true"></span><span class="item__price">$10.50</span></div>
+                  <p class="item__desc">Banana, blueberries, maple, a cloud of cream. Weekends only.</p>
+                  <ul class="tags"><li class="tag tag--sticker">Sat &amp; Sun</li></ul>
+                </li>
+                <li class="item" data-tags="gf" data-base="11.00">
+                  <div class="item__row"><h3 class="item__name">Shakshuka Skillet</h3><span class="item__dots" aria-hidden="true"></span><span class="item__price">$11.00</span></div>
+                  <p class="item__desc">Two eggs baked in spiced tomato, feta, herbs. Bread on the side (or not).</p>
+                  <ul class="tags"><li class="tag">GF</li></ul>
+                </li>
+              </ul>
+            </div>
+
+            <div class="empty" data-empty hidden>
+              <svg class="empty__cup" viewBox="0 0 80 70" aria-hidden="true"><path d="M12 24h48v10a24 24 0 0 1-48 0z"/><path d="M60 28h5a7 7 0 0 1 0 14h-6"/><path d="M28 14c-3-4 3-6 0-10M42 14c-3-4 3-6 0-10" class="empty__steam"/></svg>
+              <p class="empty__title">Nothing on this board fits <span data-empty-filters>that</span>, yet.</p>
+              <p class="empty__text">Our bakers are working on it. Try another board, or ask at the counter; we can usually make a swap.</p>
+              <button class="btn btn--chalk" type="button" data-clear-diet>Clear filters</button>
+            </div>
+          </div>
+          <p class="board__chalk-note" aria-hidden="true">~ ask about today's single origin ~</p>
+        </div>
+      </div>
+    </section>
+
+    <svg class="wave wave--to-olive" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30c160-26 300-24 440-4s260 34 400 20 240-34 380-30 160 16 220 20v34H0z"/></svg>
+
+    <!-- SPECIAL + PUNCH CARD -->
+    <section class="special" aria-labelledby="special-title">
+      <div class="container special__grid">
+        <article class="special-card reveal">
+          <figure class="special-card__photo">
+            <img src="images/special-iced-latte.jpg" alt="An iced latte with milk swirling into espresso in a tall glass" width="800" height="900" loading="lazy" decoding="async">
+          </figure>
+          <div class="special-card__body">
+            <p class="special-card__flag"><span>Today's special</span></p>
+            <h2 class="special-card__title" id="special-title">Honey-Cardamom Iced Latte</h2>
+            <p>Local clover honey, freshly cracked cardamom and our Sidama espresso over slow-melting ice. Tastes like a porch swing.</p>
+            <p class="special-card__price"><span class="special-card__amount">$5.75</span> <span class="special-card__until">until the honey runs out</span></p>
+          </div>
+        </article>
+
+        <aside class="punch reveal" aria-labelledby="punch-title">
+          <div class="punch__card">
+            <div class="punch__head">
+              <h2 class="punch__title" id="punch-title">Hearth Regulars</h2>
+              <span class="punch__no">No. 0427</span>
+            </div>
+            <p class="punch__text">Ten cups, one on us. No app, no account, just a little card that lives in your wallet.</p>
+            <ol class="punch__holes" aria-label="Sample card: 7 of 10 cups stamped">
+              <li class="is-punched"></li><li class="is-punched"></li><li class="is-punched"></li><li class="is-punched"></li><li class="is-punched"></li>
+              <li class="is-punched"></li><li class="is-punched"></li><li></li><li></li><li class="punch__free"><span>free!</span></li>
+            </ol>
+            <p class="punch__sign">Barista initials: <span>M.R.</span></p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <svg class="wave wave--from-olive" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0h1440v28c-120 26-260 34-420 20S760 8 600 14 300 50 160 46 40 30 0 26z"/></svg>
+
+    <!-- GALLERY -->
+    <section class="gram texture-paper" id="gram" aria-labelledby="gram-title">
+      <div class="container gram__wrap">
+        <header class="gram__profile reveal">
+          <div class="gram__avatar" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><path d="M18 15c-3-4 3-6 0-10M26 15c-3-4 3-6 0-10" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M8 20h28v6a14 14 0 0 1-28 0z" fill="currentColor"/><path d="M36 22h3a5 5 0 0 1 0 10h-4" fill="none" stroke="currentColor" stroke-width="3"/></svg>
+          </div>
+          <div class="gram__who">
+            <h2 class="section-title gram__title" id="gram-title">@hearthcoffee</h2>
+            <ul class="gram__stats" aria-label="Account stats (demo)">
+              <li><strong>1,284</strong> posts</li>
+              <li><strong>9.6k</strong> neighbors</li>
+              <li><strong>∞</strong> lattes</li>
+            </ul>
+            <p class="gram__bio">Latte art, warm bakes &amp; the people who make our mornings. Tag us <span class="gram__tag">#slowmorningsathearth</span></p>
+          </div>
+        </header>
+
+        <ul class="gram__grid" data-gram>
+          <li><button class="gram__item" type="button" data-caption="Two rosettas walk into a café…" data-likes="412" data-comments="23"><img src="images/gallery-01-latte-art-duo.jpg" alt="Two lattes with rosetta latte art on a round wooden table among plants" width="700" height="700" loading="lazy" decoding="async"><span class="gram__overlay" aria-hidden="true"><span><svg><use href="#i-heart"/></svg>412</span><span><svg><use href="#i-bubble"/></svg>23</span></span></button></li>
+          <li><button class="gram__item" type="button" data-caption="Croissants, fresh out at 6:40. Powdered sugar optional, crumbs guaranteed." data-likes="538" data-comments="41"><img src="images/gallery-02-croissants.jpg" alt="Golden croissants dusted with falling powdered sugar on a dark board" width="700" height="700" loading="lazy" decoding="async"><span class="gram__overlay" aria-hidden="true"><span><svg><use href="#i-heart"/></svg>538</span><span><svg><use href="#i-bubble"/></svg>41</span></span></button></li>
+          <li><button class="gram__item" type="button" data-caption="Cheers to the Thursday regulars. You know who you are." data-likes="297" data-comments="18"><img src="images/gallery-03-cheers.jpg" alt="Three friends clinking cups of coffee with latte art" width="700" height="700" loading="lazy" decoding="async"><span class="gram__overlay" aria-hidden="true"><span><svg><use href="#i-heart"/></svg>297</span><span><svg><use href="#i-bubble"/></svg>18</span></span></button></li>
+          <li><button class="gram__item" type="button" data-caption="Iced mocha season never really ends around here." data-likes="356" data-comments="27"><img src="images/gallery-04-iced-mocha.jpg" alt="An iced mocha in a glass on a warm wooden table" width="700" height="700" loading="lazy" decoding="async"><span class="gram__overlay" aria-hidden="true"><span><svg><use href="#i-heart"/></svg>356</span><span><svg><use href="#i-bubble"/></svg>27</span></span></button></li>
+          <li><button class="gram__item" type="button" data-caption="Brown butter cookies, still warm. Do not tell the bakers we posted this." data-likes="621" data-comments="54"><img src="images/gallery-05-cookies.jpg" alt="A basket of chocolate chip cookies lined with parchment" width="700" height="700" loading="lazy" decoding="async"><span class="gram__overlay" aria-hidden="true"><span><svg><use href="#i-heart"/></svg>621</span><span><svg><use href="#i-bubble"/></svg>54</span></span></button></li>
+          <li><button class="gram__item" type="button" data-caption="The greenhouse corner: best seat for rainy afternoons." data-likes="389" data-comments="22"><img src="images/gallery-06-greenhouse-corner.jpg" alt="A plant-filled café corner with a glass roof, wooden tables and hanging lights" width="700" height="700" loading="lazy" decoding="async"><span class="gram__overlay" aria-hidden="true"><span><svg><use href="#i-heart"/></svg>389</span><span><svg><use href="#i-bubble"/></svg>22</span></span></button></li>
+          <li><button class="gram__item" type="button" data-caption="Theo's rosetta has gotten suspiciously good." data-likes="471" data-comments="36"><img src="images/gallery-07-rosetta.jpg" alt="A cappuccino with a rosetta pattern on a white saucer, seen from above" width="700" height="700" loading="lazy" decoding="async"><span class="gram__overlay" aria-hidden="true"><span><svg><use href="#i-heart"/></svg>471</span><span><svg><use href="#i-bubble"/></svg>36</span></span></button></li>
+          <li><button class="gram__item" type="button" data-caption="Weekend brioche French toast. Bring a friend, bring a fork." data-likes="702" data-comments="63"><img src="images/gallery-08-french-toast.jpg" alt="A stack of French toast with bananas and blueberries" width="700" height="700" loading="lazy" decoding="async"><span class="gram__overlay" aria-hidden="true"><span><svg><use href="#i-heart"/></svg>702</span><span><svg><use href="#i-bubble"/></svg>63</span></span></button></li>
+          <li><button class="gram__item" type="button" data-caption="Beans → grounds → the good stuff." data-likes="264" data-comments="12"><img src="images/gallery-09-portafilter.jpg" alt="Portafilters holding whole beans and ground coffee beside a latte" width="700" height="700" loading="lazy" decoding="async"><span class="gram__overlay" aria-hidden="true"><span><svg><use href="#i-heart"/></svg>264</span><span><svg><use href="#i-bubble"/></svg>12</span></span></button></li>
+          <li><button class="gram__item" type="button" data-caption="Our windowsill herb garden has opinions about latte art." data-likes="333" data-comments="19"><img src="images/gallery-10-plants-and-lattes.jpg" alt="Lattes surrounded by potted herbs on a café table" width="700" height="700" loading="lazy" decoding="async"><span class="gram__overlay" aria-hidden="true"><span><svg><use href="#i-heart"/></svg>333</span><span><svg><use href="#i-bubble"/></svg>19</span></span></button></li>
+          <li><button class="gram__item" type="button" data-caption="6:58 a.m. The calm before the regulars." data-likes="248" data-comments="15"><img src="images/gallery-11-morning-room.jpg" alt="An empty café dining room with long wooden tables in morning light" width="700" height="700" loading="lazy" decoding="async"><span class="gram__overlay" aria-hidden="true"><span><svg><use href="#i-heart"/></svg>248</span><span><svg><use href="#i-bubble"/></svg>15</span></span></button></li>
+          <li><button class="gram__item" type="button" data-caption="Lights on, kettle on, door's open." data-likes="305" data-comments="21"><img src="images/gallery-12-cafe-sign.jpg" alt="A lit café sign and pendant lamps on a brick wall" width="700" height="700" loading="lazy" decoding="async"><span class="gram__overlay" aria-hidden="true"><span><svg><use href="#i-heart"/></svg>305</span><span><svg><use href="#i-bubble"/></svg>21</span></span></button></li>
+        </ul>
+        <p class="gram__more"><a class="link-squiggle" href="#gram">Follow along @hearthcoffee</a></p>
+      </div>
+    </section>
+
+    <svg class="wave wave--to-oat" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40c140 20 260 26 400 10s240-38 380-34 230 34 380 32 200-22 280-28v50H0z"/></svg>
+
+    <!-- EVENTS -->
+    <section class="events texture-kraft" id="events" aria-labelledby="events-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Community table</p>
+          <h2 class="section-title" id="events-title">Things happening after the morning rush</h2>
+          <p class="section-lede">All events are free unless noted. Grab a seat early; the good chairs go fast.</p>
+        </header>
+        <ul class="events__list">
+          <li class="ticket reveal">
+            <img class="ticket__img" src="images/event-open-mic.jpg" alt="A busy café full of people chatting under pendant lights" width="800" height="560" loading="lazy" decoding="async">
+            <div class="ticket__body">
+              <p class="ticket__date"><span class="ticket__day">Every Thu</span><span class="ticket__time">7–9 p.m.</span></p>
+              <h3 class="ticket__title">Open Mic Night</h3>
+              <p>Songs, poems, a nervous first stand-up set. Sign-up sheet goes up at 6:30. Decaf flows freely.</p>
+              <p class="ticket__meta">Free · all ages</p>
+            </div>
+          </li>
+          <li class="ticket reveal">
+            <img class="ticket__img" src="images/event-cupping.jpg" alt="Eight cups of coffee arranged in a circle on a wooden board for a tasting" width="800" height="560" loading="lazy" decoding="async">
+            <div class="ticket__body">
+              <p class="ticket__date"><span class="ticket__day">1st Sat</span><span class="ticket__time">10–11:30 a.m.</span></p>
+              <h3 class="ticket__title">Cupping Class with Marisol</h3>
+              <p>Slurp, sniff and score six coffees side by side with our head roaster. You'll never taste coffee the same way again.</p>
+              <p class="ticket__meta">$18 · includes a bag of beans · 12 seats</p>
+            </div>
+          </li>
+          <li class="ticket reveal">
+            <img class="ticket__img" src="images/event-sketch-club.jpg" alt="A notebook, pen and cup of coffee on a sunny wooden window table" width="800" height="560" loading="lazy" decoding="async">
+            <div class="ticket__body">
+              <p class="ticket__date"><span class="ticket__day">Sundays</span><span class="ticket__time">9–11 a.m.</span></p>
+              <h3 class="ticket__title">Sketch &amp; Sip Club</h3>
+              <p>Bring a notebook, draw the room, trade tips. Beginners extremely welcome; stick figures count.</p>
+              <p class="ticket__meta">Free · 10% off drinks for members</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <svg class="wave wave--to-cream" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 34c120-22 220-26 360-8s250 34 380 22 210-40 360-36 250 30 340 26v32H0z"/></svg>
+
+    <!-- VISIT -->
+    <section class="visit texture-paper" id="visit" aria-labelledby="visit-title">
+      <div class="container visit__grid">
+        <div class="visit__info reveal">
+          <p class="eyebrow">Visit us</p>
+          <h2 class="section-title" id="visit-title">Come as you are, stay as long as you like.</h2>
+          <address class="visit__address">
+            <strong>Hearth Coffee</strong><br>
+            214 Larkspur Lane<br>
+            Maple Hollow, OR 97000
+          </address>
+          <p class="visit__contact"><a href="tel:+15550142290">(555) 014-2290</a><br><a href="mailto:hello@hearthcoffee.com">hello@hearthcoffee.com</a></p>
+
+          <table class="hours" data-hours>
+            <caption>Opening hours</caption>
+            <tbody>
+              <tr data-day="1"><th scope="row">Monday</th><td>7 a.m. – 6 p.m.</td></tr>
+              <tr data-day="2"><th scope="row">Tuesday</th><td>7 a.m. – 6 p.m.</td></tr>
+              <tr data-day="3"><th scope="row">Wednesday</th><td>7 a.m. – 6 p.m.</td></tr>
+              <tr data-day="4"><th scope="row">Thursday</th><td>7 a.m. – 9 p.m.</td></tr>
+              <tr data-day="5"><th scope="row">Friday</th><td>7 a.m. – 6 p.m.</td></tr>
+              <tr data-day="6"><th scope="row">Saturday</th><td>8 a.m. – 5 p.m.</td></tr>
+              <tr data-day="0"><th scope="row">Sunday</th><td>8 a.m. – 3 p.m.</td></tr>
+            </tbody>
+          </table>
+          <p class="visit__perks"><span>Dog-friendly patio</span><span>Free Wi-Fi (password on the chalkboard)</span><span>Step-free entrance</span></p>
+        </div>
+
+        <div class="visit__map reveal">
+          <figure class="print print--tilt-r visit__photo">
+            <img src="images/visit-window-table.jpg" alt="A small round café table by a big window with a French press and potted flowers" width="900" height="1100" loading="lazy" decoding="async">
+            <figcaption>The window seat. Worth the wait.</figcaption>
+          </figure>
+          <div class="map" role="img" aria-label="Illustrated map placeholder showing Hearth Coffee at Larkspur Lane and 3rd Street, near Willow Park">
+            <svg viewBox="0 0 400 260" aria-hidden="true">
+              <rect width="400" height="260" class="map__bg"/>
+              <path d="M250 150c30-14 80-16 120 0 20 30 10 70-30 90-40 10-80-6-96-30-10-22-6-46 6-60z" class="map__park"/>
+              <path d="M-10 110c120-10 260 6 420-8" class="map__road map__road--main"/>
+              <path d="M120 -10c-6 90 8 180-4 280" class="map__road"/>
+              <path d="M300 -10c10 50-4 100 6 140" class="map__road"/>
+              <path d="M-10 200c60 6 100-4 150 0" class="map__road"/>
+              <path d="M30 40l40 0M60 150l10 30" class="map__road map__road--thin"/>
+              <text x="14" y="100" class="map__label">Larkspur Ln</text>
+              <text x="128" y="246" class="map__label" transform="rotate(-88 128 246)">3rd St</text>
+              <text x="282" y="212" class="map__label map__label--park">Willow Park</text>
+              <g class="map__pin" transform="translate(120 110)"><path d="M0 0c-14-18-20-26-20-36a20 20 0 0 1 40 0c0 10-6 18-20 36z"/><circle cy="-36" r="7"/></g>
+            </svg>
+            <p class="map__note">Map placeholder · swap in your embed</p>
+          </div>
+          <a class="btn btn--ghost visit__dir" href="https://maps.google.com/?q=214+Larkspur+Lane" rel="noopener">Get directions <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="letter" id="letter" aria-labelledby="letter-title">
+      <div class="container">
+        <div class="postcard reveal">
+          <div class="postcard__msg">
+            <p class="eyebrow eyebrow--light">The Hearth Letter</p>
+            <h2 class="postcard__title" id="letter-title">A little note from the roastery, once a month.</h2>
+            <p>New single origins, event dates, the occasional recipe and absolutely no spam. Subscribers get first dibs on cupping class seats.</p>
+          </div>
+          <div class="postcard__form">
+            <svg class="bag-sticker" viewBox="0 0 120 120" aria-hidden="true">
+              <defs><path id="stickerCircle" d="M60,60 m-42,0 a42,42 0 1,1 84,0 a42,42 0 1,1 -84,0"/></defs>
+              <circle cx="60" cy="60" r="56" class="bag-sticker__bg"/>
+              <text><textPath href="#stickerCircle">ONCE A MONTH · NEVER SPAM · ONCE A MONTH ·</textPath></text>
+              <path d="M44 58h32v6a16 16 0 0 1-32 0z" class="bag-sticker__cup"/>
+              <path d="M54 52c-2-3 2-5 0-8M66 52c-2-3 2-5 0-8" class="bag-sticker__steam"/>
+            </svg>
+            <form class="form" novalidate data-newsletter>
+              <div class="field">
+                <label for="nl-name">First name <span class="field__opt">(optional)</span></label>
+                <input id="nl-name" name="name" type="text" autocomplete="given-name" placeholder="Robin">
+              </div>
+              <div class="field">
+                <label for="nl-email">Email address</label>
+                <input id="nl-email" name="email" type="email" autocomplete="email" placeholder="robin@example.com" required aria-describedby="nl-email-error">
+                <p class="field__error" id="nl-email-error" data-error></p>
+              </div>
+              <button class="btn btn--primary btn--block" type="submit" data-submit><span class="btn__text">Send me the letter</span><span class="btn__spinner" aria-hidden="true"></span></button>
+              <p class="form__fine">Unsubscribe any time with one click.</p>
+            </form>
+            <div class="form-success" data-success hidden tabindex="-1">
+              <svg viewBox="0 0 64 64" aria-hidden="true" class="form-success__icon"><circle cx="32" cy="32" r="28"/><path d="M20 33l8 8 16-18"/></svg>
+              <p class="form-success__title">You're on the list<span data-success-name></span>!</p>
+              <p>Your first letter arrives with the next roast. In the meantime, the first drip refill's on us.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <svg class="wave wave--footer" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 34c120-22 220-26 360-8s250 34 380 22 210-40 360-36 250 30 340 26v32H0z"/></svg>
+    <div class="container site-footer__grid">
+      <div>
+        <p class="site-footer__logo">Hearth</p>
+        <p class="site-footer__tag">Slow mornings start here.<br>Roasting in Maple Hollow since 2014.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="site-footer__links">
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#visit">Hours &amp; directions</a></li>
+          <li><a href="#gram">Instagram</a></li>
+        </ul>
+      </nav>
+      <div class="site-footer__hours">
+        <p><strong>Mon–Fri</strong> 7–6 <small>(Thu till 9)</small></p>
+        <p><strong>Sat</strong> 8–5 · <strong>Sun</strong> 8–3</p>
+      </div>
+    </div>
+    <div class="container site-footer__base">
+      <p>© <span data-year>2026</span> Hearth Coffee &amp; Roastery. A fictional café, made with warm hands.</p>
+      <!-- DEMO CREDIT: remove before handing this template to a client -->
+      <p class="demo-credit">Template by <a href="../../templates.html">Abel Delgadillo</a></p>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-handle" data-lightbox hidden>
+    <div class="lightbox__backdrop" data-lb-close></div>
+    <div class="lightbox__frame">
+      <figure class="lightbox__figure">
+        <div class="lightbox__imgwrap"><img alt="" data-lb-img width="700" height="700"></div>
+        <figcaption class="lightbox__cap">
+          <p><strong id="lb-handle">@hearthcoffee</strong> <span data-lb-caption></span></p>
+          <p class="lightbox__meta"><span><svg aria-hidden="true"><use href="#i-heart"/></svg> <span data-lb-likes></span> likes</span><span><svg aria-hidden="true"><use href="#i-bubble"/></svg> <span data-lb-comments></span> comments</span><span class="lightbox__count" data-lb-count></span></p>
+        </figcaption>
+      </figure>
+      <button class="lb-btn lb-btn--prev" type="button" data-lb-prev aria-label="Previous photo"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      <button class="lb-btn lb-btn--next" type="button" data-lb-next aria-label="Next photo"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      <button class="lb-btn lb-btn--close" type="button" data-lb-close aria-label="Close photo viewer"><span aria-hidden="true">×</span></button>
+    </div>
+  </div>
+</body>
+</html>

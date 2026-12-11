@@ -1,0 +1,664 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Ensures relative paths work at /templates/law-firm without a trailing slash. Safe to remove when hosting at a domain root. -->
+  <script>if(!/\/$|\.html?$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Whitmore &amp; Hale | Attorneys at Law in Calder Bay</title>
+  <meta name="description" content="Whitmore & Hale is a small, full-service law firm offering plain-English counsel in family law, estate planning, business, real estate, personal injury and employment. Request a free consultation.">
+  <meta name="theme-color" content="#0F1F3D">
+  <meta property="og:title" content="Whitmore &amp; Hale | Clear counsel when it matters most">
+  <meta property="og:description" content="A small, full-service law firm. Six practice areas, three attorneys, one standard of care. Free 30-minute consultations.">
+  <meta property="og:type" content="website">
+  <!-- og:image should be an absolute URL (https://your-domain.com/images/hero-law-library.jpg) once deployed -->
+  <meta property="og:image" content="images/hero-law-library.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%230F1F3D'/%3E%3Ccircle cx='32' cy='32' r='26' fill='none' stroke='%23C5A253' stroke-width='1.5'/%3E%3Cpath d='M32 15v32M20 21h24M20 21l-6 12h12zM44 21l-6 12h12zM24 47h16' fill='none' stroke='%23C5A253' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&amp;family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Icon set drawn for Whitmore & Hale: 1.5px line, round joins, 48px grid -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-scales" viewBox="0 0 48 48"><path d="M24 7v33M15 41h18M9 13.5h30M24 7a1.8 1.8 0 1 0 0 .1M9 13.5 4 26M9 13.5 14 26M39 13.5 34 26M39 13.5 44 26M3 26h12a6 6 0 0 1-12 0zM33 26h12a6 6 0 0 1-12 0z"/></symbol>
+      <symbol id="i-family" viewBox="0 0 48 48"><circle cx="15" cy="13" r="4.5"/><circle cx="33" cy="13" r="4.5"/><circle cx="24" cy="26" r="3.2"/><path d="M7 41v-9c0-6 3.6-10 8-10 2.2 0 4 .8 5.4 2.4M41 41v-9c0-6-3.6-10-8-10-2.2 0-4 .8-5.4 2.4M18.5 41v-4.5c0-3 2.4-5.5 5.5-5.5s5.5 2.5 5.5 5.5V41M4 41h40"/></symbol>
+      <symbol id="i-estate" viewBox="0 0 48 48"><path d="M11 5h18l8 8v19M37 13h-8V5M11 5v36h16M16 18h14M16 23h14M16 28h8"/><circle cx="33" cy="37" r="5.5"/><path d="M30 41.5 28 46M36 41.5l2 4.5M31.5 37h3"/></symbol>
+      <symbol id="i-business" viewBox="0 0 48 48"><path d="M5 16 24 6l19 10zM8 19h32M11 22v14M19 22v14M29 22v14M37 22v14M7 39h34M4 42h40"/></symbol>
+      <symbol id="i-realestate" viewBox="0 0 48 48"><path d="M5 22 24 7l19 15M10 18v23h28V18M20 41V30h8v11M32 12V7h4v8"/><circle cx="24" cy="21" r="3"/></symbol>
+      <symbol id="i-injury" viewBox="0 0 48 48"><path d="M24 5 39 10.5v11c0 10-6.6 16.6-15 20.5-8.4-3.9-15-10.5-15-20.5v-11z"/><path d="M24 16v14M17 23h14"/></symbol>
+      <symbol id="i-employment" viewBox="0 0 48 48"><rect x="6" y="15" width="36" height="25" rx="2"/><path d="M18 15v-3.5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2V15M6 26h15M27 26h15"/><rect x="21" y="23" width="6" height="6" rx="1"/></symbol>
+      <symbol id="i-quote" viewBox="0 0 48 48"><path d="M20 12C11 15 6 21 6 29c0 4.5 2.8 7 6.2 7 3.3 0 5.8-2.4 5.8-5.6 0-3.1-2.3-5.3-5.3-5.4.6-4.5 3.6-8 8.5-10.2zM42 12c-9 3-14 9-14 17 0 4.5 2.8 7 6.2 7 3.3 0 5.8-2.4 5.8-5.6 0-3.1-2.3-5.3-5.3-5.4.6-4.5 3.6-8 8.5-10.2z"/></symbol>
+      <symbol id="i-laurel" viewBox="0 0 48 48"><path d="M17 40C9 35 6 27 7.5 17M31 40c8-5 11-13 9.5-23M9 31c-3 0-5-1.5-6-4 3-.5 5 .5 6 4zM8 24c-2.5-1-4-3-4-5.8 2.8.6 4.2 2.6 4 5.8zM8.5 17c-1.8-1.6-2.4-3.8-1.6-6.3 2.3 1.4 2.9 3.6 1.6 6.3zM39 31c3 0 5-1.5 6-4-3-.5-5 .5-6 4zM40 24c2.5-1 4-3 4-5.8-2.8.6-4.2 2.6-4 5.8zM39.5 17c1.8-1.6 2.4-3.8 1.6-6.3-2.3 1.4-2.9 3.6-1.6 6.3zM14 37.5c-2.6.8-5 .3-6.6-1.6 2.6-1.3 5-.8 6.6 1.6zM34 37.5c2.6.8 5 .3 6.6-1.6-2.6-1.3-5-.8-6.6 1.6z"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" data-header>
+    <div class="site-header__inner wrap">
+      <a class="brand" href="#top" aria-label="Whitmore &amp; Hale, back to top">
+        <svg class="brand__seal" viewBox="0 0 64 64" aria-hidden="true">
+          <circle cx="32" cy="32" r="30.5" class="seal-ring"/>
+          <circle cx="32" cy="32" r="26" class="seal-ring seal-ring--thin"/>
+          <text x="32" y="38" text-anchor="middle" class="seal-mono">W<tspan class="seal-amp">&amp;</tspan>H</text>
+        </svg>
+        <span class="brand__text">
+          <span class="brand__name">Whitmore <em>&amp;</em> Hale</span>
+          <span class="brand__tag">Attorneys at Law<span class="brand__est"> &middot; Est. 1987</span></span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span></span>
+        <span class="nav-toggle__label" data-nav-label>Menu</span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary" data-nav>
+        <ol class="site-nav__list">
+          <li><a href="#practice"><span class="site-nav__num" aria-hidden="true">II</span>Practice areas</a></li>
+          <li><a href="#approach"><span class="site-nav__num" aria-hidden="true">III</span>Approach</a></li>
+          <li><a href="#attorneys"><span class="site-nav__num" aria-hidden="true">IV</span>Attorneys</a></li>
+          <li><a href="#results"><span class="site-nav__num" aria-hidden="true">V</span>Results</a></li>
+          <li><a href="#office"><span class="site-nav__num" aria-hidden="true">VIII</span>Office</a></li>
+        </ol>
+        <a class="btn btn--gold site-nav__cta" href="#consultation">Free consultation</a>
+        <p class="site-nav__phone">Or call <a href="tel:+15550142290">(555) 014-2290</a></p>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div class="hero__inner wrap">
+        <div class="hero__copy">
+          <p class="eyebrow eyebrow--light">Whitmore &amp; Hale &middot; Calder Bay</p>
+          <h1 class="hero__title" id="hero-title">Clear counsel <em>when it matters most.</em></h1>
+          <span class="gold-rule" aria-hidden="true"></span>
+          <p class="hero__lede">A small, full-service firm for the moments that change a family, a business or a home. We explain every option in plain English, tell you what it will cost, and stay with you until it is settled.</p>
+          <div class="hero__actions">
+            <a class="btn btn--gold" href="#consultation">Request a free consultation</a>
+            <a class="link-arrow link-arrow--light" href="#practice">See how we can help <span aria-hidden="true">&rarr;</span></a>
+          </div>
+          <ul class="hero__assure">
+            <li>Free 30-minute first meeting</li>
+            <li>Replies within one business day</li>
+          </ul>
+        </div>
+
+        <figure class="hero__media">
+          <div class="hero__img">
+            <img src="images/hero-law-library.jpg" alt="A long library aisle lined with leather-bound law books and marble busts on pedestals" width="1700" height="1133" fetchpriority="high">
+          </div>
+          <figcaption>The reading room, where every brief begins.</figcaption>
+          <svg class="hero__seal" viewBox="0 0 140 140" aria-hidden="true">
+            <defs><path id="seal-path-hero" d="M70,70 m-55,0 a55,55 0 1,1 110,0 a55,55 0 1,1 -110,0"/></defs>
+            <circle cx="70" cy="70" r="68" class="seal-fill"/>
+            <circle cx="70" cy="70" r="66" class="seal-ring"/>
+            <circle cx="70" cy="70" r="44" class="seal-ring seal-ring--thin"/>
+            <g class="seal-spin"><text class="seal-text"><textPath href="#seal-path-hero">WHITMORE &amp; HALE &#183; ATTORNEYS AT LAW &#183; MCMLXXXVII &#183;</textPath></text></g>
+            <text x="70" y="80" text-anchor="middle" class="seal-mono seal-mono--lg">W<tspan class="seal-amp">&amp;</tspan>H</text>
+          </svg>
+        </figure>
+      </div>
+    </section>
+
+    <!-- CREDIBILITY BAR -->
+    <section class="cred" aria-label="Firm credentials">
+      <div class="wrap">
+        <ul class="cred__stats">
+          <li><span class="cred__num" data-count="38">38</span><span class="cred__label">years in practice</span></li>
+          <li><span class="cred__num"><span data-count="2400">2,400</span>+</span><span class="cred__label">matters resolved</span></li>
+          <li><span class="cred__num"><span data-count="4.9" data-decimals="1">4.9</span><small>/5</small></span><span class="cred__label">from 212 client reviews</span></li>
+          <li><span class="cred__num" data-count="94" data-suffix="%">94%</span><span class="cred__label">of disputes settled out of court</span></li>
+        </ul>
+        <ul class="cred__badges" aria-label="Recognition (fictional demo badges)">
+          <li class="badge">
+            <svg class="badge__laurel" aria-hidden="true"><use href="#i-laurel"/></svg>
+            <span class="badge__text"><strong>Peerline Counsel</strong><span>Top Rated &middot; 2019&ndash;2026</span></span>
+          </li>
+          <li class="badge">
+            <svg class="badge__laurel" aria-hidden="true"><use href="#i-laurel"/></svg>
+            <span class="badge__text"><strong>Calder Bay Bar Foundation</strong><span>Distinguished Fellow</span></span>
+          </li>
+          <li class="badge">
+            <svg class="badge__laurel" aria-hidden="true"><use href="#i-laurel"/></svg>
+            <span class="badge__text"><strong>Rising Advocates List</strong><span>Marcus Reyes &middot; 2025</span></span>
+          </li>
+        </ul>
+        <p class="cred__note">Badges and ratings shown are fictional placeholders for this demo.</p>
+      </div>
+    </section>
+
+    <!-- I. THE FIRM -->
+    <section class="section firm" id="firm" aria-labelledby="firm-title">
+      <div class="wrap firm__grid">
+        <header class="sec-head reveal">
+          <p class="sec-num" aria-hidden="true">I</p>
+          <p class="eyebrow">The firm</p>
+          <h2 id="firm-title">Three attorneys. One standard of care.</h2>
+        </header>
+        <div class="firm__body reveal">
+          <p class="dropcap">When Daniel Whitmore opened a two-room office above a bookbinder in 1987, he made one promise to every client: you will always know where your matter stands, and why. Nearly four decades later, that promise is still how we work. We are deliberately small, so the attorney you meet is the attorney who answers your call, reads every page and stands beside you in the room.</p>
+          <p>Most of our clients have never hired a lawyer before. Many are in the middle of something hard. We take the time to listen first, explain the law without jargon, and give you a straight answer about cost before any work begins.</p>
+          <a class="link-arrow" href="#attorneys">Meet the attorneys <span aria-hidden="true">&rarr;</span></a>
+        </div>
+        <blockquote class="pull reveal">
+          <p>&ldquo;Good counsel is not about sounding clever. It is about making sure you never have to guess what happens next.&rdquo;</p>
+          <footer>Daniel Whitmore, <cite>founding partner</cite></footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- II. PRACTICE AREAS -->
+    <section class="section practice" id="practice" aria-labelledby="practice-title">
+      <div class="wrap practice__grid">
+        <div class="practice__aside">
+          <header class="sec-head reveal">
+            <p class="sec-num" aria-hidden="true">II</p>
+            <p class="eyebrow">Practice areas</p>
+            <h2 id="practice-title">Six areas of law, handled with the same care.</h2>
+          </header>
+          <p class="practice__intro reveal">Choose an area to see what it covers, how we usually begin and what it typically costs. Not sure where your situation fits? That is what the free consultation is for.</p>
+          <label class="switch reveal">
+            <input type="checkbox" role="switch" checked data-acc-single>
+            <span class="switch__track" aria-hidden="true"><span class="switch__thumb"></span></span>
+            <span class="switch__label">Show one area at a time</span>
+          </label>
+          <svg class="practice__scales" aria-hidden="true"><use href="#i-scales"/></svg>
+        </div>
+
+        <div class="acc" data-accordion>
+          <!-- 1 -->
+          <div class="acc__item">
+            <h3 class="acc__heading">
+              <button class="acc__trigger" type="button" id="pa-family-btn" aria-expanded="true" aria-controls="pa-family">
+                <svg class="acc__icon" aria-hidden="true"><use href="#i-family"/></svg>
+                <span class="acc__titles"><span class="acc__title">Family Law</span><span class="acc__sub">Divorce, custody, support, adoption</span></span>
+                <span class="acc__toggle" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="acc__panel is-open" id="pa-family" role="region" aria-labelledby="pa-family-btn">
+              <div class="acc__clip"><div class="acc__inner">
+                <p>Family matters are personal, and they rarely follow a script. We help you reach fair, durable agreements, in mediation where possible and in court when necessary, always with your children&rsquo;s stability in view.</p>
+                <ul class="acc__list"><li>Divorce and legal separation</li><li>Custody and parenting plans</li><li>Child and spousal support</li><li>Prenuptial agreements</li><li>Step-parent and private adoption</li></ul>
+                <dl class="leaders">
+                  <div><dt>Typical first step</dt><dd>Strategy session</dd></div>
+                  <div><dt>Fees</dt><dd>Flat fee from $1,850</dd></div>
+                </dl>
+                <button class="link-arrow acc__ask" type="button" data-ask="Family Law">Ask about family law <span aria-hidden="true">&rarr;</span></button>
+              </div></div>
+            </div>
+          </div>
+          <!-- 2 -->
+          <div class="acc__item">
+            <h3 class="acc__heading">
+              <button class="acc__trigger" type="button" id="pa-estate-btn" aria-expanded="false" aria-controls="pa-estate">
+                <svg class="acc__icon" aria-hidden="true"><use href="#i-estate"/></svg>
+                <span class="acc__titles"><span class="acc__title">Estate Planning</span><span class="acc__sub">Wills, trusts, probate, guardianship</span></span>
+                <span class="acc__toggle" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="acc__panel" id="pa-estate" role="region" aria-labelledby="pa-estate-btn">
+              <div class="acc__clip"><div class="acc__inner">
+                <p>A clear plan spares the people you love from guesswork and court delays. We draft documents you can actually read, and we review them with you every few years so they keep pace with your life.</p>
+                <ul class="acc__list"><li>Wills and living trusts</li><li>Powers of attorney and health directives</li><li>Probate and trust administration</li><li>Guardianship for minors</li><li>Planning for blended families</li></ul>
+                <dl class="leaders">
+                  <div><dt>Typical first step</dt><dd>Family &amp; asset review</dd></div>
+                  <div><dt>Fees</dt><dd>Will package from $950</dd></div>
+                </dl>
+                <button class="link-arrow acc__ask" type="button" data-ask="Estate Planning">Ask about estate planning <span aria-hidden="true">&rarr;</span></button>
+              </div></div>
+            </div>
+          </div>
+          <!-- 3 -->
+          <div class="acc__item">
+            <h3 class="acc__heading">
+              <button class="acc__trigger" type="button" id="pa-business-btn" aria-expanded="false" aria-controls="pa-business">
+                <svg class="acc__icon" aria-hidden="true"><use href="#i-business"/></svg>
+                <span class="acc__titles"><span class="acc__title">Business Law</span><span class="acc__sub">Formation, contracts, partnerships</span></span>
+                <span class="acc__toggle" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="acc__panel" id="pa-business" role="region" aria-labelledby="pa-business-btn">
+              <div class="acc__clip"><div class="acc__inner">
+                <p>We act as outside counsel for owner-run companies: setting up the right structure, putting agreements in writing, and stepping in quickly when a deal or a partnership goes sideways.</p>
+                <ul class="acc__list"><li>Entity formation and operating agreements</li><li>Contract drafting and review</li><li>Buying or selling a business</li><li>Partner disputes and buy-outs</li><li>Ongoing general counsel retainers</li></ul>
+                <dl class="leaders">
+                  <div><dt>Typical first step</dt><dd>Document review</dd></div>
+                  <div><dt>Fees</dt><dd>$285/hr or monthly retainer</dd></div>
+                </dl>
+                <button class="link-arrow acc__ask" type="button" data-ask="Business Law">Ask about business law <span aria-hidden="true">&rarr;</span></button>
+              </div></div>
+            </div>
+          </div>
+          <!-- 4 -->
+          <div class="acc__item">
+            <h3 class="acc__heading">
+              <button class="acc__trigger" type="button" id="pa-realestate-btn" aria-expanded="false" aria-controls="pa-realestate">
+                <svg class="acc__icon" aria-hidden="true"><use href="#i-realestate"/></svg>
+                <span class="acc__titles"><span class="acc__title">Real Estate</span><span class="acc__sub">Closings, leases, title, disputes</span></span>
+                <span class="acc__toggle" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="acc__panel" id="pa-realestate" role="region" aria-labelledby="pa-realestate-btn">
+              <div class="acc__clip"><div class="acc__inner">
+                <p>Whether it is your first home or your fifth rental unit, we read the fine print so you do not have to. We coordinate with lenders, agents and title companies to keep your closing on schedule.</p>
+                <ul class="acc__list"><li>Residential and commercial closings</li><li>Purchase and lease agreements</li><li>Title issues and boundary disputes</li><li>Landlord&ndash;tenant matters</li><li>HOA and zoning questions</li></ul>
+                <dl class="leaders">
+                  <div><dt>Typical first step</dt><dd>Contract review</dd></div>
+                  <div><dt>Fees</dt><dd>Residential closing $1,150 flat</dd></div>
+                </dl>
+                <button class="link-arrow acc__ask" type="button" data-ask="Real Estate">Ask about real estate <span aria-hidden="true">&rarr;</span></button>
+              </div></div>
+            </div>
+          </div>
+          <!-- 5 -->
+          <div class="acc__item">
+            <h3 class="acc__heading">
+              <button class="acc__trigger" type="button" id="pa-injury-btn" aria-expanded="false" aria-controls="pa-injury">
+                <svg class="acc__icon" aria-hidden="true"><use href="#i-injury"/></svg>
+                <span class="acc__titles"><span class="acc__title">Personal Injury</span><span class="acc__sub">Vehicle accidents, falls, negligence</span></span>
+                <span class="acc__toggle" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="acc__panel" id="pa-injury" role="region" aria-labelledby="pa-injury-btn">
+              <div class="acc__clip"><div class="acc__inner">
+                <p>After an injury, your job is to recover. Ours is to deal with the insurers, gather the evidence and pursue fair compensation for medical bills, lost wages and what you have been through.</p>
+                <ul class="acc__list"><li>Car, truck and cycling accidents</li><li>Slip-and-fall and premises liability</li><li>Dog bites</li><li>Insurance claim disputes</li><li>Wrongful death</li></ul>
+                <dl class="leaders">
+                  <div><dt>Typical first step</dt><dd>Free case evaluation</dd></div>
+                  <div><dt>Fees</dt><dd>Contingency, no fee unless we recover</dd></div>
+                </dl>
+                <button class="link-arrow acc__ask" type="button" data-ask="Personal Injury">Ask about an injury claim <span aria-hidden="true">&rarr;</span></button>
+              </div></div>
+            </div>
+          </div>
+          <!-- 6 -->
+          <div class="acc__item">
+            <h3 class="acc__heading">
+              <button class="acc__trigger" type="button" id="pa-employment-btn" aria-expanded="false" aria-controls="pa-employment">
+                <svg class="acc__icon" aria-hidden="true"><use href="#i-employment"/></svg>
+                <span class="acc__titles"><span class="acc__title">Employment</span><span class="acc__sub">Wrongful termination, wages, contracts</span></span>
+                <span class="acc__toggle" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="acc__panel" id="pa-employment" role="region" aria-labelledby="pa-employment-btn">
+              <div class="acc__clip"><div class="acc__inner">
+                <p>We represent employees and small employers alike. If you have been treated unfairly at work, or you need policies that keep your team and your company protected, we will tell you plainly where you stand.</p>
+                <ul class="acc__list"><li>Wrongful termination and retaliation</li><li>Discrimination and harassment</li><li>Unpaid wages and overtime</li><li>Severance and non-compete review</li><li>Employee handbooks for small businesses</li></ul>
+                <dl class="leaders">
+                  <div><dt>Typical first step</dt><dd>Timeline &amp; document review</dd></div>
+                  <div><dt>Fees</dt><dd>Contingency or $260/hr</dd></div>
+                </dl>
+                <button class="link-arrow acc__ask" type="button" data-ask="Employment">Ask about an employment issue <span aria-hidden="true">&rarr;</span></button>
+              </div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- III. APPROACH -->
+    <section class="section approach" id="approach" aria-labelledby="approach-title">
+      <div class="wrap approach__grid">
+        <figure class="approach__media reveal">
+          <img src="images/approach-signing-documents.jpg" alt="A client reviewing and signing a document at a desk" width="900" height="601" loading="lazy" decoding="async">
+          <figcaption>No surprises: every engagement begins with a written fee agreement.</figcaption>
+        </figure>
+        <div class="approach__body">
+          <header class="sec-head reveal">
+            <p class="sec-num" aria-hidden="true">III</p>
+            <p class="eyebrow">Our approach</p>
+            <h2 id="approach-title">How a matter moves, from first call to final signature.</h2>
+          </header>
+          <ol class="steps">
+            <li class="step reveal">
+              <span class="step__num" aria-hidden="true">1</span>
+              <h3>Listen</h3>
+              <p>A free 30-minute conversation, in person or by phone. You tell us what happened; we ask the questions that matter.</p>
+            </li>
+            <li class="step reveal">
+              <span class="step__num" aria-hidden="true">2</span>
+              <h3>Explain</h3>
+              <p>Within a week you receive a short written summary: your options, the likely timeline, and a clear estimate of cost.</p>
+            </li>
+            <li class="step reveal">
+              <span class="step__num" aria-hidden="true">3</span>
+              <h3>Act</h3>
+              <p>Once you decide, we get to work. You will hear from us at every milestone, and you can always reach your attorney directly.</p>
+            </li>
+            <li class="step reveal">
+              <span class="step__num" aria-hidden="true">4</span>
+              <h3>Resolve</h3>
+              <p>We close the file only when the matter is truly settled, with copies of everything and a plain-English recap for your records.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- IV. ATTORNEYS -->
+    <section class="section attorneys" id="attorneys" aria-labelledby="attorneys-title">
+      <div class="wrap">
+        <header class="sec-head sec-head--center reveal">
+          <p class="sec-num" aria-hidden="true">IV</p>
+          <p class="eyebrow">The attorneys</p>
+          <h2 id="attorneys-title">The people who will answer your call.</h2>
+        </header>
+        <ul class="people">
+          <li class="person reveal">
+            <figure class="person__photo">
+              <img src="images/attorney-daniel-whitmore.jpg" alt="Portrait of Daniel Whitmore in a navy blazer and glasses" width="640" height="800" loading="lazy" decoding="async">
+            </figure>
+            <h3 class="person__name">Daniel Whitmore</h3>
+            <p class="person__role">Founding Partner</p>
+            <p class="person__bio">Thirty-eight years advising families and owner-run businesses on what they are building and what they will leave behind.</p>
+            <dl class="person__facts">
+              <div><dt>Focus</dt><dd>Estate Planning, Business</dd></div>
+              <div><dt>Education</dt><dd>J.D., Harrowgate Law School</dd></div>
+              <div><dt>Admitted</dt><dd>1987</dd></div>
+            </dl>
+            <a class="person__mail" href="mailto:daniel@whitmorehale.com">daniel@whitmorehale.com</a>
+          </li>
+          <li class="person reveal">
+            <figure class="person__photo">
+              <img src="images/attorney-elena-hale.jpg" alt="Portrait of Elena Hale smiling, wearing a striped jacket" width="640" height="800" loading="lazy" decoding="async">
+            </figure>
+            <h3 class="person__name">Elena Hale</h3>
+            <p class="person__role">Partner</p>
+            <p class="person__bio">A certified family mediator who believes most disputes end better at a table than in a courtroom, and prepares for both.</p>
+            <dl class="person__facts">
+              <div><dt>Focus</dt><dd>Family Law, Real Estate</dd></div>
+              <div><dt>Education</dt><dd>J.D., Calder State University</dd></div>
+              <div><dt>Admitted</dt><dd>2002</dd></div>
+            </dl>
+            <a class="person__mail" href="mailto:elena@whitmorehale.com">elena@whitmorehale.com</a>
+          </li>
+          <li class="person reveal">
+            <figure class="person__photo">
+              <img src="images/attorney-marcus-reyes.jpg" alt="Portrait of Marcus Reyes in a grey cardigan over a blue shirt" width="640" height="800" loading="lazy" decoding="async">
+            </figure>
+            <h3 class="person__name">Marcus Reyes</h3>
+            <p class="person__role">Senior Associate</p>
+            <p class="person__bio">A former insurance defense lawyer who now uses that inside knowledge for injured people and employees.</p>
+            <dl class="person__facts">
+              <div><dt>Focus</dt><dd>Personal Injury, Employment</dd></div>
+              <div><dt>Education</dt><dd>J.D., Northmoor College of Law</dd></div>
+              <div><dt>Admitted</dt><dd>2014</dd></div>
+            </dl>
+            <a class="person__mail" href="mailto:marcus@whitmorehale.com">marcus@whitmorehale.com</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- V. RESULTS -->
+    <section class="section results" id="results" aria-labelledby="results-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="sec-num" aria-hidden="true">V</p>
+          <p class="eyebrow eyebrow--light">Case results</p>
+          <h2 id="results-title">Outcomes of the kind we work toward.</h2>
+          <p class="results__note"><span class="stamp">Illustrative</span> The examples below are placeholders for this demo, not actual cases. Replace them with real, approved results.</p>
+        </header>
+        <ul class="cases">
+          <li class="case reveal">
+            <p class="case__area">Personal Injury</p>
+            <p class="case__fig">$1.4M</p>
+            <p class="case__desc">Settlement for a cyclist struck at a marked crossing, reached four weeks before trial.</p>
+            <p class="case__tag">Illustrative example</p>
+          </li>
+          <li class="case reveal">
+            <p class="case__area">Employment</p>
+            <p class="case__fig">$385K</p>
+            <p class="case__desc">Resolution of a retaliation claim for a warehouse supervisor, agreed in a single day of mediation.</p>
+            <p class="case__tag">Illustrative example</p>
+          </li>
+          <li class="case reveal">
+            <p class="case__area">Estate Planning</p>
+            <p class="case__fig">7 <small>months</small></p>
+            <p class="case__desc">To settle a contested will among four siblings without a trial, preserving the family home.</p>
+            <p class="case__tag">Illustrative example</p>
+          </li>
+          <li class="case reveal">
+            <p class="case__area">Business Law</p>
+            <p class="case__fig">100<small>%</small></p>
+            <p class="case__desc">Of intellectual property retained by our client in a two-partner software company dissolution.</p>
+            <p class="case__tag">Illustrative example</p>
+          </li>
+        </ul>
+        <p class="results__disclaimer">Prior results do not guarantee a similar outcome. Every matter depends on its own facts.</p>
+      </div>
+    </section>
+
+    <!-- VI. TESTIMONIALS -->
+    <section class="section words" id="testimonials" aria-labelledby="words-title">
+      <div class="wrap">
+        <header class="sec-head sec-head--center reveal">
+          <p class="sec-num" aria-hidden="true">VI</p>
+          <p class="eyebrow">In our clients&rsquo; words</p>
+          <h2 id="words-title">What people remember is how they were treated.</h2>
+        </header>
+        <div class="words__grid">
+          <figure class="word word--feature reveal">
+            <svg class="word__mark" aria-hidden="true"><use href="#i-quote"/></svg>
+            <blockquote><p>Elena walked us through every page of the custody agreement until we both understood it. For the first time in a year, I slept through the night.</p></blockquote>
+            <figcaption><strong>Rachel T.</strong><span>Family law client</span></figcaption>
+          </figure>
+          <figure class="word reveal">
+            <svg class="word__mark" aria-hidden="true"><use href="#i-quote"/></svg>
+            <blockquote><p>Daniel told us the cost on day one and never went a dollar over. Our trust is finished and our kids know exactly where everything is.</p></blockquote>
+            <figcaption><strong>Priya &amp; Sam N.</strong><span>Estate planning clients</span></figcaption>
+          </figure>
+          <figure class="word reveal">
+            <svg class="word__mark" aria-hidden="true"><use href="#i-quote"/></svg>
+            <blockquote><p>Marcus returned every call the same day. He was calm when I was not, and the settlement covered all of my surgery.</p></blockquote>
+            <figcaption><strong>Gareth M.</strong><span>Personal injury client</span></figcaption>
+          </figure>
+        </div>
+        <p class="words__note">Demo testimonials from fictional clients.</p>
+      </div>
+    </section>
+
+    <!-- VII. CONSULTATION -->
+    <section class="section consult" id="consultation" aria-labelledby="consult-title">
+      <div class="wrap consult__grid">
+        <div class="consult__aside">
+          <header class="sec-head reveal">
+            <p class="sec-num" aria-hidden="true">VII</p>
+            <p class="eyebrow">Free consultation</p>
+            <h2 id="consult-title">Tell us a little. We will take it from there.</h2>
+          </header>
+          <p class="reveal">The first meeting is free, lasts about thirty minutes and comes with no obligation. An attorney (not an assistant) will contact you within one business day.</p>
+          <ul class="consult__points reveal">
+            <li>Everything you share is kept private.</li>
+            <li>We will tell you if we are not the right fit, and suggest who might be.</li>
+            <li>Evening and video appointments are available.</li>
+          </ul>
+          <figure class="consult__media reveal">
+            <img src="images/consult-handshake.jpg" alt="Two people shaking hands across a desk in an office" width="900" height="601" loading="lazy" decoding="async">
+          </figure>
+          <p class="consult__call reveal">Prefer to talk now? <a href="tel:+15550142290">(555) 014-2290</a></p>
+        </div>
+
+        <div class="consult__card reveal">
+          <form class="form" novalidate data-consult-form>
+            <p class="form__intro">Fields marked <span class="req" aria-hidden="true">*</span><span class="visually-hidden">with an asterisk</span> are required.</p>
+            <div class="form__row">
+              <div class="field">
+                <label for="cf-name">Full name <span class="req" aria-hidden="true">*</span></label>
+                <input id="cf-name" name="name" type="text" autocomplete="name" required aria-describedby="cf-name-err">
+                <p class="field__error" id="cf-name-err" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="cf-email">Email <span class="req" aria-hidden="true">*</span></label>
+                <input id="cf-email" name="email" type="email" autocomplete="email" required aria-describedby="cf-email-err">
+                <p class="field__error" id="cf-email-err" aria-live="polite"></p>
+              </div>
+            </div>
+            <div class="form__row">
+              <div class="field">
+                <label for="cf-phone">Phone <span class="field__hint-inline" id="cf-phone-hint">(optional)</span></label>
+                <input id="cf-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="cf-phone-hint cf-phone-err">
+                <p class="field__error" id="cf-phone-err" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="cf-area">Practice area <span class="req" aria-hidden="true">*</span></label>
+                <div class="select">
+                  <select id="cf-area" name="practice_area" required aria-describedby="cf-area-err">
+                    <option value="">Choose one&hellip;</option>
+                    <option>Family Law</option>
+                    <option>Estate Planning</option>
+                    <option>Business Law</option>
+                    <option>Real Estate</option>
+                    <option>Personal Injury</option>
+                    <option>Employment</option>
+                    <option>Not sure yet</option>
+                  </select>
+                </div>
+                <p class="field__error" id="cf-area-err" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <fieldset class="field field--radios" aria-describedby="cf-contact-err">
+              <legend>Preferred contact method <span class="req" aria-hidden="true">*</span></legend>
+              <div class="radios">
+                <label class="radio"><input type="radio" name="contact_method" value="Email" required><span>Email</span></label>
+                <label class="radio"><input type="radio" name="contact_method" value="Phone"><span>Phone call</span></label>
+                <label class="radio"><input type="radio" name="contact_method" value="Text"><span>Text message</span></label>
+              </div>
+              <p class="field__error" id="cf-contact-err" aria-live="polite"></p>
+            </fieldset>
+
+            <div class="field">
+              <label for="cf-msg">Briefly, what is happening? <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="cf-msg" name="description" rows="5" maxlength="600" required aria-describedby="cf-msg-hint cf-msg-err" placeholder="A few sentences is plenty. Please do not include sensitive details such as account numbers."></textarea>
+              <p class="field__hint" id="cf-msg-hint"><span data-count-chars>0</span> / 600 characters</p>
+              <p class="field__error" id="cf-msg-err" aria-live="polite"></p>
+            </div>
+
+            <div class="notice" role="note">
+              <svg aria-hidden="true"><use href="#i-scales"/></svg>
+              <p><strong>Please note:</strong> submitting this form does not create an attorney&ndash;client relationship. Until we have confirmed in writing that we represent you, please do not send confidential or time-sensitive information.</p>
+            </div>
+
+            <div class="field field--check">
+              <label class="check">
+                <input type="checkbox" name="acknowledgement" required aria-describedby="cf-ack-err">
+                <span class="check__box" aria-hidden="true"></span>
+                <span>I understand that this request is not confidential legal advice and does not make Whitmore &amp; Hale my attorneys. <span class="req" aria-hidden="true">*</span></span>
+              </label>
+              <p class="field__error" id="cf-ack-err" aria-live="polite"></p>
+            </div>
+
+            <!-- Honeypot: hidden from people, tempting to bots -->
+            <div class="hp" aria-hidden="true"><label for="cf-company">Company</label><input id="cf-company" name="company" type="text" tabindex="-1" autocomplete="off"></div>
+
+            <button class="btn btn--navy form__submit" type="submit" data-submit>
+              <span class="form__submit-label">Request my consultation</span>
+              <span class="spinner" aria-hidden="true"></span>
+            </button>
+            <p class="form__status visually-hidden" role="status" data-form-status></p>
+          </form>
+
+          <div class="success" hidden tabindex="-1" data-success>
+            <svg class="success__seal" viewBox="0 0 140 140" aria-hidden="true">
+              <defs><path id="seal-path-ok" d="M70,70 m-55,0 a55,55 0 1,1 110,0 a55,55 0 1,1 -110,0"/></defs>
+              <circle cx="70" cy="70" r="66" class="seal-ring"/>
+              <circle cx="70" cy="70" r="44" class="seal-ring seal-ring--thin"/>
+              <text class="seal-text"><textPath href="#seal-path-ok">REQUEST RECEIVED &#183; WHITMORE &amp; HALE &#183; WITH THANKS &#183;</textPath></text>
+              <path class="success__tick" d="M52 71l12 12 24-26"/>
+            </svg>
+            <h3 class="success__title">Thank you<span data-success-name></span>.</h3>
+            <p>Your request has been received. An attorney will contact you by <strong data-success-method>email</strong> within one business day.</p>
+            <p class="success__ref">Reference <span data-success-ref>W&amp;H-0000</span></p>
+            <button class="link-arrow" type="button" data-reset>Send another request <span aria-hidden="true">&rarr;</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIII. OFFICE -->
+    <section class="section office" id="office" aria-labelledby="office-title">
+      <figure class="office__media">
+        <img src="images/office-city-skyline.jpg" alt="Aerial view of a downtown skyline at dusk beside a wide lake" width="1400" height="861" loading="lazy" decoding="async">
+        <figcaption>The view from our 41st-floor conference room.</figcaption>
+      </figure>
+      <div class="wrap office__grid">
+        <div class="office__card reveal">
+          <header class="sec-head">
+            <p class="sec-num" aria-hidden="true">VIII</p>
+            <p class="eyebrow">Visit the office</p>
+            <h2 id="office-title">Downtown, a short walk from the courthouse.</h2>
+          </header>
+          <div class="office__cols">
+            <address>
+              <strong>Whitmore &amp; Hale LLP</strong><br>
+              1140 Harbor Exchange Avenue<br>Suite 4100<br>
+              Calder Bay, Fictional State 00000<br>
+              <a href="tel:+15550142290">(555) 014-2290</a><br>
+              <a href="mailto:hello@whitmorehale.com">hello@whitmorehale.com</a>
+            </address>
+            <div>
+              <h3 class="office__h">Office hours</h3>
+              <dl class="leaders leaders--hours">
+                <div><dt>Monday&ndash;Thursday</dt><dd>8:30&ndash;6:00</dd></div>
+                <div><dt>Friday</dt><dd>8:30&ndash;4:00</dd></div>
+                <div><dt>Evenings</dt><dd>By appointment</dd></div>
+                <div><dt>Weekends</dt><dd>Closed</dd></div>
+              </dl>
+            </div>
+          </div>
+          <p class="office__transit">Validated parking in the Harbor Exchange garage. Two blocks from Lantern Street station.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <svg class="footer-seal" viewBox="0 0 140 140" aria-hidden="true">
+            <defs><path id="seal-path-foot" d="M70,70 m-55,0 a55,55 0 1,1 110,0 a55,55 0 1,1 -110,0"/></defs>
+            <circle cx="70" cy="70" r="66" class="seal-ring"/>
+            <circle cx="70" cy="70" r="44" class="seal-ring seal-ring--thin"/>
+            <text class="seal-text"><textPath href="#seal-path-foot">WHITMORE &amp; HALE &#183; ATTORNEYS AT LAW &#183; MCMLXXXVII &#183;</textPath></text>
+            <text x="70" y="80" text-anchor="middle" class="seal-mono seal-mono--lg">W<tspan class="seal-amp">&amp;</tspan>H</text>
+          </svg>
+          <p>Clear counsel when it matters most.</p>
+        </div>
+        <nav class="site-footer__nav" aria-label="Practice areas">
+          <h2 class="site-footer__h">Practice areas</h2>
+          <ul>
+            <li><a href="#pa-family-btn" data-open="pa-family">Family Law</a></li>
+            <li><a href="#pa-estate-btn" data-open="pa-estate">Estate Planning</a></li>
+            <li><a href="#pa-business-btn" data-open="pa-business">Business Law</a></li>
+            <li><a href="#pa-realestate-btn" data-open="pa-realestate">Real Estate</a></li>
+            <li><a href="#pa-injury-btn" data-open="pa-injury">Personal Injury</a></li>
+            <li><a href="#pa-employment-btn" data-open="pa-employment">Employment</a></li>
+          </ul>
+        </nav>
+        <div class="site-footer__contact">
+          <h2 class="site-footer__h">Contact</h2>
+          <p><a href="tel:+15550142290">(555) 014-2290</a><br><a href="mailto:hello@whitmorehale.com">hello@whitmorehale.com</a></p>
+          <p>1140 Harbor Exchange Ave, Suite 4100<br>Calder Bay, Fictional State 00000</p>
+        </div>
+      </div>
+      <div class="site-footer__legal">
+        <p class="disclaimer"><strong>Attorney advertising.</strong> Prior results do not guarantee a similar outcome. The information on this website is for general information only and is not legal advice. Contacting us does not create an attorney&ndash;client relationship.</p>
+        <p>&copy; <span data-year>2026</span> Whitmore &amp; Hale LLP. A fictional firm.</p>
+        <!-- DEMO CREDIT: remove before handing this template to a client -->
+        <p class="demo-credit">Template by <a href="../../templates.html">Abel Delgadillo</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

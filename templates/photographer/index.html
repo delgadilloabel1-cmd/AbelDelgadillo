@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Ensures relative paths work at /templates/photographer without a trailing slash. Safe to remove when hosting at a domain root. -->
+  <script>if(!/\/$|\.html?$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash)</script>
+  <title>Lena Moreau · Portrait, Wedding &amp; Travel Photographer</title>
+  <meta name="description" content="Lena Moreau is an independent portrait, wedding and travel photographer based in Brooklyn and working everywhere. Light, caught honestly.">
+  <meta name="theme-color" content="#FAFAF8">
+  <meta property="og:title" content="Lena Moreau · Photographer">
+  <meta property="og:description" content="Portraits, weddings and travel. Light, caught honestly.">
+  <meta property="og:type" content="website">
+  <!-- Replace with an absolute URL (https://your-domain.com/images/hero-wedding-walk.jpg) once deployed -->
+  <meta property="og:image" content="images/hero-wedding-walk.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23FAFAF8'/%3E%3Cpath d='M4 10V4h6M22 4h6v6M28 22v6h-6M10 28H4v-6' fill='none' stroke='%23111' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='3.5' fill='%237A2E2A'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <a class="wordmark" href="#top" aria-label="Lena Moreau, home">Lena Moreau<span class="wordmark__dot" aria-hidden="true">.</span></a>
+    <p class="site-header__clock" aria-hidden="true"><span>Brooklyn</span> <time data-clock>--:--</time></p>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-btn>
+      <span class="menu-btn__label" data-menu-label>Menu</span>
+      <span class="menu-btn__icon" aria-hidden="true"><i></i><i></i></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary" data-nav>
+      <ol class="site-nav__list">
+        <li><a href="#work"><span class="site-nav__no" aria-hidden="true">01</span>Work</a></li>
+        <li><a href="#about"><span class="site-nav__no" aria-hidden="true">02</span>About</a></li>
+        <li><a href="#services"><span class="site-nav__no" aria-hidden="true">03</span>Sessions</a></li>
+        <li><a href="#inquire"><span class="site-nav__no" aria-hidden="true">04</span>Inquire</a></li>
+      </ol>
+      <p class="site-nav__foot">hello@lenamoreau.com<br>@lenamoreau.studio</p>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <p class="hero__meta label"><span>Portrait</span><span>Wedding</span><span>Travel</span></p>
+      <p class="hero__meta hero__meta--right label">Est. 2014 &mdash; Brooklyn, NY</p>
+
+      <div class="hero__title-row">
+        <h1 class="hero__title" id="hero-title">Lena<br class="br-sm"> Moreau</h1>
+        <p class="hero__tagline">Light, caught honestly.<span>Portraits, weddings and faraway places, photographed by me, slowly.</span></p>
+      </div>
+
+      <figure class="hero__frame" data-hero>
+        <div class="hero__slides">
+          <img class="hero__img is-active" src="images/hero-wedding-walk.jpg" width="1800" height="1201" fetchpriority="high"
+               alt="Black and white photo of a bride and groom walking hand in hand out of a shaded archway into daylight"
+               data-caption="No. 001 &middot; Vilnius, 2024" data-exif="f/2.0 &middot; 1/500 &middot; ISO 400">
+          <img class="hero__img" src="images/hero-lake-mist.jpg" width="1800" height="1199" loading="lazy" decoding="async"
+               alt="Still grey lake disappearing into mist, with a few reeds in the foreground"
+               data-caption="No. 002 &middot; Lake Bled, 2023" data-exif="f/8 &middot; 1/250 &middot; ISO 100">
+          <img class="hero__img" src="images/hero-sea-boat.jpg" width="1800" height="1150" loading="lazy" decoding="async"
+               alt="Dark open sea under a pale sky, with a single small boat on the horizon"
+               data-caption="No. 003 &middot; North Sea, 2024" data-exif="f/11 &middot; 1/1000 &middot; ISO 100">
+          <span class="viewfinder" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        </div>
+        <figcaption class="hero__caption">
+          <span data-hero-caption>No. 001 &middot; Vilnius, 2024</span>
+          <span class="exif" data-hero-exif>f/2.0 &middot; 1/500 &middot; ISO 400</span>
+        </figcaption>
+        <div class="hero__controls">
+          <span class="hero__progress" aria-hidden="true"><i class="is-active"></i><i></i><i></i></span>
+          <button class="hero__pause" type="button" aria-pressed="false" data-hero-pause>Pause</button>
+        </div>
+      </figure>
+
+      <a class="hero__scroll label" href="#work">Index <svg viewBox="0 0 10 16" width="10" height="16" aria-hidden="true"><path d="M5 0v15M1 11l4 4 4-4" fill="none" stroke="currentColor"/></svg></a>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="work" id="work" aria-labelledby="work-title">
+      <div class="work__side">
+        <p class="section-no label" aria-hidden="true">(01)</p>
+        <h2 class="section-title" id="work-title">Index</h2>
+        <p class="work__intro">Eighteen frames from the last few years. Mostly people, sometimes weather.</p>
+        <div class="filters" role="group" aria-label="Filter photographs by category" data-filters>
+          <button type="button" class="filter" aria-pressed="true" data-filter="all">All <sup data-count="all">18</sup></button>
+          <button type="button" class="filter" aria-pressed="false" data-filter="portraits">Portraits <sup data-count="portraits">5</sup></button>
+          <button type="button" class="filter" aria-pressed="false" data-filter="weddings">Weddings <sup data-count="weddings">5</sup></button>
+          <button type="button" class="filter" aria-pressed="false" data-filter="travel">Travel <sup data-count="travel">5</sup></button>
+          <button type="button" class="filter" aria-pressed="false" data-filter="editorial">Editorial <sup data-count="editorial">3</sup></button>
+        </div>
+        <p class="work__status label" aria-live="polite" data-filter-status>Showing 18 of 18</p>
+      </div>
+
+      <div class="masonry" data-masonry>
+        <!-- Each item: data-cat, data-full (large lightbox image), data-title, data-place, data-year, data-exif -->
+        <figure class="shot" data-cat="weddings" data-full="images/full/wedding-sidewalk-bw.jpg" data-title="The long way round" data-place="Brooklyn, NY" data-year="2025" data-exif="f/4 · 1/500 · ISO 200" style="--tone:#8d8d8b">
+          <button class="shot__btn" type="button" aria-label="Open “The long way round”, wedding, Brooklyn 2025">
+            <img src="images/wedding-sidewalk-bw.jpg" width="640" height="427" loading="lazy" decoding="async" alt="Black and white photo of a bride and groom walking hand in hand past a long concrete wall">
+          </button>
+          <figcaption class="shot__cap"><span class="shot__no">No. 014</span><span class="shot__place">Brooklyn</span><span class="exif">f/4 · 1/500 · ISO 200</span></figcaption>
+        </figure>
+        <figure class="shot" data-cat="portraits" data-full="images/full/portrait-motion-bw.jpg" data-title="Half a second of Inès" data-place="Studio, Brooklyn" data-year="2024" data-exif="f/2.8 · 1/4 · ISO 100" style="--tone:#3d3d3d">
+          <button class="shot__btn" type="button" aria-label="Open “Half a second of Inès”, portrait, 2024">
+            <img src="images/portrait-motion-bw.jpg" width="640" height="800" loading="lazy" decoding="async" alt="Black and white portrait of a woman with a long-exposure motion blur trailing behind her face">
+          </button>
+          <figcaption class="shot__cap"><span class="shot__no">No. 027</span><span class="shot__place">Studio</span><span class="exif">f/2.8 · 1/4 · ISO 100</span></figcaption>
+        </figure>
+        <figure class="shot" data-cat="travel" data-full="images/full/travel-fog-forest.jpg" data-title="Morning, before the coffee" data-place="Olympic Peninsula, WA" data-year="2023" data-exif="f/8 · 1/125 · ISO 200" style="--tone:#4a5160">
+          <button class="shot__btn" type="button" aria-label="Open “Morning, before the coffee”, travel, Olympic Peninsula 2023">
+            <img src="images/travel-fog-forest.jpg" width="640" height="960" loading="lazy" decoding="async" alt="Fog drifting through dark pine-covered hills under a pale sky with a crescent moon">
+          </button>
+          <figcaption class="shot__cap"><span class="shot__no">No. 031</span><span class="shot__place">Washington</span><span class="exif">f/8 · 1/125 · ISO 200</span></figcaption>
+        </figure>
+        <figure class="shot" data-cat="editorial" data-full="images/full/editorial-red-dress.jpg" data-title="Oxblood" data-place="For Halden Quarterly" data-year="2025" data-exif="f/4 · 1/160 · ISO 100" style="--tone:#3b1d1a">
+          <button class="shot__btn" type="button" aria-label="Open “Oxblood”, editorial, 2025">
+            <img src="images/editorial-red-dress.jpg" width="640" height="960" loading="lazy" decoding="async" alt="Woman in a red satin dress seated on a tall stool against a dark studio backdrop, eyes closed toward the light">
+          </button>
+          <figcaption class="shot__cap"><span class="shot__no">No. 038</span><span class="shot__place">Halden Qtly.</span><span class="exif">f/4 · 1/160 · ISO 100</span></figcaption>
+        </figure>
+        <figure class="shot" data-cat="weddings" data-full="images/full/wedding-string-lights.jpg" data-title="After the speeches" data-place="Hudson, NY" data-year="2024" data-exif="f/1.8 · 1/100 · ISO 1600" style="--tone:#2b2420">
+          <button class="shot__btn" type="button" aria-label="Open “After the speeches”, wedding, Hudson 2024">
+            <img src="images/wedding-string-lights.jpg" width="640" height="960" loading="lazy" decoding="async" alt="Bride and groom face to face in silhouette beneath strings of warm lights in an empty barn">
+          </button>
+          <figcaption class="shot__cap"><span class="shot__no">No. 042</span><span class="shot__place">Hudson</span><span class="exif">f/1.8 · 1/100 · ISO 1600</span></figcaption>
+        </figure>
+        <figure class="shot" data-cat="travel" data-full="images/full/travel-surfer-white.jpg" data-title="White noise" data-place="Miyazaki, Japan" data-year="2024" data-exif="f/11 · 1/1000 · ISO 100" style="--tone:#ededeb">
+          <button class="shot__btn" type="button" aria-label="Open “White noise”, travel, Miyazaki 2024">
+            <img src="images/travel-surfer-white.jpg" width="640" height="427" loading="lazy" decoding="async" alt="A lone surfer carrying a board across an almost entirely white, overexposed beach">
+          </button>
+          <figcaption class="shot__cap"><span class="shot__no">No. 049</span><span class="shot__place">Miyazaki</span><span class="exif">f/11 · 1/1000 · ISO 100</span></figcaption>
+        </figure>
+        <figure class="shot" data-cat="portraits" data-full="images/full/portrait-autumn-hat.jpg" data-title="October, mostly orange" data-place="Catskills, NY" data-year="2023" data-exif="f/2 · 1/320 · ISO 200" style="--tone:#7c5b45">
+          <button class="shot__btn" type="button" aria-label="Open “October, mostly orange”, portrait, Catskills 2023">
+            <img src="images/portrait-autumn-hat.jpg" width="640" height="800" loading="lazy" decoding="async" alt="Woman in a wide brown hat and orange sweater looking straight at the camera, holding a strand of her hair">
+          </button>
+          <figcaption class="shot__cap"><span class="shot__no">No. 053</span><span class="shot__place">Catskills</span><span class="exif">f/2 · 1/320 · ISO 200</span></figcaption>
+        </figure>
+        <figure class="shot" data-cat="weddings" data-full="images/full/wedding-kiss-veil.jpg" data-title="Under the veil" data-place="Lisbon, Portugal" data-year="2025" data-exif="f/2.2 · 1/640 · ISO 100" style="--tone:#c9c0b4">
+          <button class="shot__btn" type="button" aria-label="Open “Under the veil”, wedding, Lisbon 2025">
+            <img src="images/wedding-kiss-veil.jpg" width="640" height="427" loading="lazy" decoding="async" alt="Couple kissing beneath a sheer veil lifted by the wind, the bride holding a soft bouquet">
+          </button>
+          <figcaption class="shot__cap"><span class="shot__no">No. 060</span><span class="shot__place">Lisbon</span><span class="exif">f/2.2 · 1/640 · ISO 100</span></figcaption>
+        </figure>
+        <figure class="shot" data-cat="travel" data-full="images/full/travel-lisbon-tram.jpg" data-title="Line 28, before the crowds" data-place="Lisbon, Portugal" data-year="2025" data-exif="f/5.6 · 1/250 · ISO 400" style="--tone:#6e6a63">
+          <button class="shot__btn" type="button" aria-label="Open “Line 28, before the crowds”, travel, Lisbon 2025">
+            <img src="images/travel-lisbon-tram.jpg" width="640" height="960" loading="lazy" decoding="async" alt="Empty cobblestone street in Lisbon with curving tram tracks between pastel buildings">
+          </button>
+          <figcaption class="shot__cap"><span class="shot__no">No. 061</span><span class="shot__place">Lisbon</span><span class="exif">f/5.6 · 1/250 · ISO 400</span></figcaption>
+        </figure>
+        <figure class="shot" data-cat="portraits" data-full="images/full/portrait-shoulder-bw.jpg" data-title="Mara, unposed" data-place="Paris, France" data-year="2024" data-exif="f/2 · 1/200 · ISO 400" style="--tone:#5a5a5a">
+          <button class="shot__btn" type="button" aria-label="Open “Mara, unposed”, portrait, Paris 2024">
+            <img src="images/portrait-shoulder-bw.jpg" width="640" height="800" loading="lazy" decoding="async" alt="Black and white portrait of a young woman with her hair up, looking over her bare shoulder">
+          </button>
+          <figcaption class="shot__cap"><span class="shot__no">No. 066</span><span class="shot__place">Paris</span><span class="exif">f/2 · 1/200 · ISO 400</span></figcaption>
+        </figure>
+        <figure class="shot" data-cat="editorial" data-full="images/full/editorial-denim-night.jpg" data-title="Neon hours" data-place="For Northe Magazine" data-year="2024" data-exif="f/1.4 · 1/160 · ISO 1600" style="--tone:#36403f">
+          <button class="shot__btn" type="button" aria-label="Open “Neon hours”, editorial, 2024">
+            <img src="images/editorial-denim-night.jpg" width="640" height="800" loading="lazy" decoding="async" alt="Woman in a denim jacket and amber-tinted sunglasses posing at night against blurred city lights">
+          </button>
+          <figcaption class="shot__cap"><span class="shot__no">No. 072</span><span class="shot__place">Northe</span><span class="exif">f/1.4 · 1/160 · ISO 1600</span></figcaption>
+        </figure>
+        <figure class="shot" data-cat="weddings" data-full="images/full/wedding-hands-bw.jpg" data-title="The ring, the laugh" data-place="Montauk, NY" data-year="2025" data-exif="f/2 · 1/400 · ISO 400" style="--tone:#555">
+          <button class="shot__btn" type="button" aria-label="Open “The ring, the laugh”, wedding, Montauk 2025">
+            <img src="images/wedding-hands-bw.jpg" width="640" height="960" loading="lazy" decoding="async" alt="Black and white close-up of a laughing bride as the groom holds her hand and slides on a ring">
+          </button>
+          <figcaption class="shot__cap"><span class="shot__no">No. 077</span><span class="shot__place">Montauk</span><span class="exif">f/2 · 1/400 · ISO 400</span></figcaption>
+        </figure>
+        <figure class="shot" data-cat="travel" data-full="images/full/travel-lanzarote-sea.jpg" data-title="Three bands" data-place="Lanzarote, Spain" data-year="2024" data-exif="f/8 · 1/400 · ISO 100" style="--tone:#9aa3a6">
+          <button class="shot__btn" type="button" aria-label="Open “Three bands”, travel, Lanzarote 2024">
+            <img src="images/travel-lanzarote-sea.jpg" width="640" height="960" loading="lazy" decoding="async" alt="Minimal seascape in three bands: dark volcanic beach, grey-blue sea and a pale hazy sky">
+          </button>
+          <figcaption class="shot__cap"><span class="shot__no">No. 083</span><span class="shot__place">Lanzarote</span><span class="exif">f/8 · 1/400 · ISO 100</span></figcaption>
+        </figure>
+        <figure class="shot" data-cat="portraits" data-full="images/full/portrait-man-wall.jpg" data-title="Tomás, at home" data-place="Brooklyn, NY" data-year="2025" data-exif="f/2.8 · 1/250 · ISO 200" style="--tone:#b8b2a8">
+          <button class="shot__btn" type="button" aria-label="Open “Tomás, at home”, portrait, Brooklyn 2025">
+            <img src="images/portrait-man-wall.jpg" width="640" height="800" loading="lazy" decoding="async" alt="Bearded man in a blue t-shirt smiling softly against a whitewashed brick wall">
+          </button>
+          <figcaption class="shot__cap"><span class="shot__no">No. 088</span><span class="shot__place">Brooklyn</span><span class="exif">f/2.8 · 1/250 · ISO 200</span></figcaption>
+        </figure>
+        <figure class="shot" data-cat="travel" data-full="images/full/travel-desert-fog.jpg" data-title="Weather coming in" data-place="High Atlas, Morocco" data-year="2023" data-exif="f/8 · 1/320 · ISO 200" style="--tone:#a68d73">
+          <button class="shot__btn" type="button" aria-label="Open “Weather coming in”, travel, High Atlas 2023">
+            <img src="images/travel-desert-fog.jpg" width="640" height="427" loading="lazy" decoding="async" alt="Low cloud rolling over dry, rust-coloured mountain slopes">
+          </button>
+          <figcaption class="shot__cap"><span class="shot__no">No. 091</span><span class="shot__place">High Atlas</span><span class="exif">f/8 · 1/320 · ISO 200</span></figcaption>
+        </figure>
+        <figure class="shot" data-cat="weddings" data-full="images/full/wedding-veil-bw.jpg" data-title="Before the vows" data-place="Philadelphia, PA" data-year="2024" data-exif="f/2.8 · 1/320 · ISO 400" style="--tone:#6a6a6a">
+          <button class="shot__btn" type="button" aria-label="Open “Before the vows”, wedding, Philadelphia 2024">
+            <img src="images/wedding-veil-bw.jpg" width="640" height="960" loading="lazy" decoding="async" alt="Black and white photo of a bride with a bouquet of tulips leaning close to the groom in a tuxedo">
+          </button>
+          <figcaption class="shot__cap"><span class="shot__no">No. 096</span><span class="shot__place">Philadelphia</span><span class="exif">f/2.8 · 1/320 · ISO 400</span></figcaption>
+        </figure>
+        <figure class="shot" data-cat="editorial" data-full="images/full/editorial-studio-white.jpg" data-title="White room" data-place="For Maison Vert" data-year="2025" data-exif="f/5.6 · 1/125 · ISO 100" style="--tone:#e9e9e7">
+          <button class="shot__btn" type="button" aria-label="Open “White room”, editorial, 2025">
+            <img src="images/editorial-studio-white.jpg" width="640" height="960" loading="lazy" decoding="async" alt="Model in black shorts and boots sitting on a white cube in an all-white studio">
+          </button>
+          <figcaption class="shot__cap"><span class="shot__no">No. 102</span><span class="shot__place">Maison Vert</span><span class="exif">f/5.6 · 1/125 · ISO 100</span></figcaption>
+        </figure>
+        <figure class="shot" data-cat="portraits" data-full="images/full/portrait-window-bw.jpg" data-title="Window light, Nadia" data-place="Queens, NY" data-year="2024" data-exif="f/1.8 · 1/250 · ISO 400" style="--tone:#4b4b4b">
+          <button class="shot__btn" type="button" aria-label="Open “Window light, Nadia”, portrait, Queens 2024">
+            <img src="images/portrait-window-bw.jpg" width="640" height="791" loading="lazy" decoding="async" alt="Black and white portrait of a woman leaning on a table by a window, hand in her hair">
+          </button>
+          <figcaption class="shot__cap"><span class="shot__no">No. 108</span><span class="shot__place">Queens</span><span class="exif">f/1.8 · 1/250 · ISO 400</span></figcaption>
+        </figure>
+
+        <div class="masonry__empty" hidden data-empty>
+          <svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true"><path d="M8 20V8h12M44 8h12v12M56 44v12H44M20 56H8V44" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="32" cy="32" r="3" fill="#7A2E2A"/></svg>
+          <p>Nothing in this drawer yet.<span>The frames are still drying. <button type="button" class="link" data-filter-reset>See everything</button></span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about" aria-labelledby="about-title">
+      <figure class="about__photo reveal">
+        <img src="images/about-lena.jpg" width="533" height="800" loading="lazy" decoding="async" alt="Lena Moreau standing among trees in a white shirt, looking down at the film camera in her hands">
+        <figcaption class="label">Self-portrait, 10-second timer, 2025</figcaption>
+      </figure>
+      <div class="about__text reveal">
+        <p class="section-no label" aria-hidden="true">(02)</p>
+        <h2 class="section-title" id="about-title">About</h2>
+        <p class="about__lead">I&rsquo;m Lena. I photograph people when they forget I&rsquo;m there.</p>
+        <p>I grew up between Marseille and a borrowed darkroom, and have spent twelve years learning to stand very still. Now I work from a small studio in Brooklyn and travel wherever the light is interesting, which is most places.</p>
+        <p>I don&rsquo;t pose much. I watch, wait, and press the shutter when something true happens. Every gallery is edited by me, by hand, frame by frame.</p>
+        <dl class="about__facts">
+          <div><dt>Cameras</dt><dd>Leica M6, Canon R5</dd></div>
+          <div><dt>Film</dt><dd>Portra 400, Tri-X</dd></div>
+          <div><dt>Based</dt><dd>Brooklyn, NY</dd></div>
+          <div><dt>Travels</dt><dd>Anywhere, gladly</dd></div>
+        </dl>
+        <svg class="signature" viewBox="0 0 180 48" width="150" height="40" role="img" aria-label="Signed, Lena"><path d="M6 36c10-4 16-22 14-28-3-6-8 14-6 26 1 6 8 5 14-2 5-6 9-7 8-2-1 6 8 6 12 0 3-5 2 4 6 4 4 0 6-8 9-8s1 8 4 8 6-6 9-7 2 6 6 6c6 0 14-4 22-10M70 40c30-3 60-6 104-12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services" aria-labelledby="services-title">
+      <div class="services__head reveal">
+        <p class="section-no label" aria-hidden="true">(03)</p>
+        <h2 class="section-title" id="services-title">Sessions</h2>
+        <p class="services__note">Three ways to work together. Every session includes a private online gallery and the full-resolution files, yours to keep.</p>
+      </div>
+      <ol class="tiers">
+        <li class="tier reveal">
+          <p class="tier__no">I.</p>
+          <h3 class="tier__name">Portrait</h3>
+          <p class="tier__price"><span class="leader" aria-hidden="true"></span>from $450</p>
+          <p class="tier__desc">Two unhurried hours at your home, studio or a place that means something.</p>
+          <ul class="tier__list">
+            <li>25 edited images</li>
+            <li>One location, any outfit changes</li>
+            <li>Gallery in 10 days</li>
+          </ul>
+          <a class="tier__link" href="#inquire" data-session="Portrait session">Inquire <span aria-hidden="true">&rarr;</span></a>
+        </li>
+        <li class="tier tier--featured reveal">
+          <p class="tier__no">II.</p>
+          <h3 class="tier__name">Wedding Day</h3>
+          <p class="tier__price"><span class="leader" aria-hidden="true"></span>from $3,800</p>
+          <p class="tier__desc">From getting ready to the last song. I take twelve weddings a year so each one gets my full attention.</p>
+          <ul class="tier__list">
+            <li>8 hours, a second shooter on request</li>
+            <li>500+ edited images</li>
+            <li>Linen-bound print book</li>
+          </ul>
+          <a class="tier__link" href="#inquire" data-session="Wedding">Check my dates <span aria-hidden="true">&rarr;</span></a>
+        </li>
+        <li class="tier reveal">
+          <p class="tier__no">III.</p>
+          <h3 class="tier__name">Travel &amp; Editorial</h3>
+          <p class="tier__price"><span class="leader" aria-hidden="true"></span>$1,400 / day</p>
+          <p class="tier__desc">Commissions for magazines, hotels and brands that would rather feel real than look perfect.</p>
+          <ul class="tier__list">
+            <li>Half and full days</li>
+            <li>Usage licensing included</li>
+            <li>Worldwide, travel billed at cost</li>
+          </ul>
+          <a class="tier__link" href="#inquire" data-session="Travel or editorial commission">Start a brief <span aria-hidden="true">&rarr;</span></a>
+        </li>
+      </ol>
+    </section>
+
+    <!-- CLIENTS + TESTIMONIAL -->
+    <section class="press" aria-labelledby="press-title">
+      <h2 class="label press__title" id="press-title">Published in &amp; commissioned by</h2>
+      <ul class="press__list">
+        <li class="wm wm--1">Halden Quarterly</li>
+        <li class="wm wm--2">NORTHE</li>
+        <li class="wm wm--3">le petit atlas</li>
+        <li class="wm wm--4">Maison Vert</li>
+        <li class="wm wm--5">SLOW/COAST</li>
+        <li class="wm wm--6">The Fieldhouse Review</li>
+      </ul>
+    </section>
+
+    <section class="quote" aria-label="Testimonial">
+      <figure class="reveal">
+        <blockquote>
+          <p>We barely noticed Lena all day. Then the photographs arrived, and we saw our wedding for the first time.</p>
+        </blockquote>
+        <figcaption><span class="label">Priya &amp; Daniel K.</span><span class="label quote__where">Married in Hudson, NY &middot; 2024</span></figcaption>
+      </figure>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="inquire" id="inquire" aria-labelledby="inquire-title">
+      <div class="inquire__intro reveal">
+        <p class="section-no label" aria-hidden="true">(04)</p>
+        <h2 class="section-title" id="inquire-title">Inquire</h2>
+        <p>Tell me a little about you, and what you&rsquo;d like to remember. I answer every note myself within two days.</p>
+        <ul class="inquire__contact">
+          <li><span class="label">Email</span><a href="mailto:hello@lenamoreau.com">hello@lenamoreau.com</a></li>
+          <li><span class="label">Phone</span><a href="tel:+15550142290">(555) 014-2290</a></li>
+          <li><span class="label">Studio</span>Unit 4, 118 Fictional Wharf St, Brooklyn</li>
+          <li><span class="label">Booking</span><span><span class="status-dot" aria-hidden="true"></span>Spring &amp; summer 2027</span></li>
+        </ul>
+      </div>
+
+      <form class="form reveal" novalidate data-form>
+        <div class="field">
+          <label for="f-name">Your name</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err">
+          <p class="field__err" id="f-name-err"></p>
+        </div>
+        <div class="field">
+          <label for="f-email">Email</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="f-email-err">
+          <p class="field__err" id="f-email-err"></p>
+        </div>
+        <div class="field field--half">
+          <label for="f-type">Session type</label>
+          <select id="f-type" name="session" required aria-describedby="f-type-err">
+            <option value="">Choose one</option>
+            <option>Portrait session</option>
+            <option>Wedding</option>
+            <option>Travel or editorial commission</option>
+            <option>Something else</option>
+          </select>
+          <p class="field__err" id="f-type-err"></p>
+        </div>
+        <div class="field field--half">
+          <label for="f-date">Date <span class="opt">(if you have one)</span></label>
+          <input id="f-date" name="date" type="date" aria-describedby="f-date-err">
+          <p class="field__err" id="f-date-err"></p>
+        </div>
+        <div class="field">
+          <label for="f-msg">Message</label>
+          <textarea id="f-msg" name="message" rows="4" required aria-describedby="f-msg-err" placeholder="Where, who, and what the light might be doing."></textarea>
+          <p class="field__err" id="f-msg-err"></p>
+        </div>
+        <button class="submit" type="submit" data-submit><span data-submit-label>Send inquiry</span> <span class="submit__shutter" aria-hidden="true"></span></button>
+        <div class="form__success" hidden tabindex="-1" data-success>
+          <svg viewBox="0 0 64 64" width="48" height="48" aria-hidden="true"><path class="ap" d="M8 20V8h12M44 8h12v12M56 44v12H44M20 56H8V44" fill="none" stroke="currentColor" stroke-width="1.5"/><path class="tick" d="M22 33l7 7 14-16" fill="none" stroke="#7A2E2A" stroke-width="2"/></svg>
+          <p class="form__success-title" data-success-title>Thank you.</p>
+          <p>Your note is in. I&rsquo;ll write back within two days, usually from somewhere with good coffee.</p>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer__big" aria-hidden="true">Lena Moreau<span>.</span></p>
+    <div class="footer__row">
+      <a class="footer__ig" href="https://instagram.com/" rel="noopener">
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        @lenamoreau.studio <span class="visually-hidden">on Instagram</span>
+      </a>
+      <a href="mailto:hello@lenamoreau.com">hello@lenamoreau.com</a>
+      <p>&copy; 2026 Lena Moreau. All frames by me.</p>
+      <a href="#top" class="footer__top">Back to top &uarr;</a>
+    </div>
+    <!-- DEMO CREDIT: remove before handing this template to a client -->
+    <p class="demo-credit">Template by <a href="../../templates.html">Abel Delgadillo</a></p>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-title" hidden data-lightbox>
+    <div class="lightbox__top">
+      <p class="lightbox__count" aria-live="polite"><span data-lb-current>01</span> <span class="slash">/</span> <span data-lb-total>18</span></p>
+      <p class="lightbox__cat label" data-lb-cat></p>
+      <button class="lightbox__close" type="button" data-lb-close>Close <span aria-hidden="true">&times;</span></button>
+    </div>
+    <div class="lightbox__stage" data-lb-stage>
+      <img class="lightbox__img" alt="" data-lb-img>
+      <button class="lightbox__nav lightbox__nav--prev" type="button" aria-label="Previous photograph" data-lb-prev>
+        <svg viewBox="0 0 40 16" width="40" height="16" aria-hidden="true"><path d="M40 8H2M8 2L2 8l6 6" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+      </button>
+      <button class="lightbox__nav lightbox__nav--next" type="button" aria-label="Next photograph" data-lb-next>
+        <svg viewBox="0 0 40 16" width="40" height="16" aria-hidden="true"><path d="M0 8h38M32 2l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+      </button>
+    </div>
+    <div class="lightbox__foot">
+      <div class="lightbox__caption">
+        <p class="lightbox__no label" data-lb-no></p>
+        <h2 class="lightbox__title" id="lb-title" data-lb-title></h2>
+        <p class="lightbox__place" data-lb-place></p>
+        <p class="exif" data-lb-exif></p>
+      </div>
+      <div class="filmstrip" aria-hidden="true" data-lb-strip></div>
+    </div>
+  </div>
+
+  <div class="crosshair" aria-hidden="true" data-crosshair><span class="crosshair__label" data-crosshair-label>View</span></div>
+</body>
+</html>
